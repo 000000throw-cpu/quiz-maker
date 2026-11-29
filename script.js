@@ -172,16 +172,6 @@ psychologieAdo1: {
             ],
             type: "text-multiple"
         },
-        {
-            question: "Nommez les 4 facteurs examinés dans le problème classique du pendule de Piaget.",
-            correctAnswer: [
-                "Longueur de la corde",
-                "Poids de l'objet",
-                "Force appliquée",
-                "Hauteur"
-            ],
-            type: "text-multiple"
-        },
 ]
 },
         psychologieAdo2: {
