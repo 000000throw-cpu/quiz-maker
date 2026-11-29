@@ -2152,6 +2152,30 @@ psychologieAdo1: {
             }
 
             const answers = selections[currentQuestion];
+            bank.addEventListener("dragover", event => {
+    if (submitted[currentQuestion]) return;
+
+    event.preventDefault();
+    event.dataTransfer.dropEffect = "move";
+});
+
+bank.addEventListener("drop", event => {
+    event.preventDefault();
+
+    if (submitted[currentQuestion]) return;
+
+    const answerId = Number(
+        event.dataTransfer.getData("text/plain")
+    );
+
+    answers.forEach((id, index) => {
+        if (id === answerId) {
+            answers[index] = null;
+        }
+    });
+
+    renderQuiz();
+});
 
             const answerItems = question.pairs.map(pair => ({
                 id: pair.id,
@@ -2208,6 +2232,17 @@ psychologieAdo1: {
                 const assignedId = answers[index];
                 const assigned = question.pairs.find(p => p.id === assignedId);
                 if (assigned && !submitted[currentQuestion]) {zone.classList.add("filled-answer")}
+                if (assigned && !submitted[currentQuestion]) {
+    zone.draggable = true;
+
+    zone.addEventListener("dragstart", event => {
+        event.dataTransfer.setData(
+            "text/plain",
+            String(assignedId)
+        );
+        event.dataTransfer.effectAllowed = "move";
+    });
+}
 
                 zone.textContent = assigned ?
                     assigned.answer :
