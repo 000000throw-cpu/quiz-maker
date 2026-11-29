@@ -182,7 +182,12 @@ psychologieAdo1: {
             ],
             type: "text-multiple"
         },
-
+]
+},
+        psychologieAdo2: {
+    title: "Psychologie - Adolescence - Test 2",
+    description: "Le développement physique et cognitif à l'adolescence. (2)",
+    questions: [
         // ========================================
         // RADIO (10 questions)
         // ========================================
