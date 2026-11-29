@@ -1326,3 +1326,14 @@ body {
     color: #172033;
     border-radius: 10px;
 }
+.drag-bank {
+    min-height: 60px;
+}
+
+.drop-zone.filled-answer:not(:disabled) {
+    cursor: grab;
+}
+
+.drop-zone.filled-answer:not(:disabled):active {
+    cursor: grabbing;
+}
