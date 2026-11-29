@@ -1320,3 +1320,9 @@ body {
 .answer-card.missed-answer .answer-text {
     color: #172033;
 }
+.drop-zone.filled-answer {
+    background-color: #e8f2ff;
+    border: 1px solid #93b8e8;
+    color: #172033;
+    border-radius: 10px;
+}
