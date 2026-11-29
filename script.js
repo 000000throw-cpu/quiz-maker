@@ -53,6 +53,458 @@
     ======================================== */
 
     const quizBanks = {
+        
+psychologieAdo1: {
+    title: "Psychologie - Adolescence - Test 1",
+    description: "Le développement physique et cognitif à l'adolescence.",
+    questions: [
+
+        // ========================================
+        // TEXT (12 questions)
+        // ========================================
+
+        {
+            question: "Je suis une période de transition développementale qui comporte des changements physiques, cognitifs, affectifs et sociaux.",
+            correctAnswer: ["Adolescence", "L'adolescence"],
+            type: "text"
+        },
+        {
+            question: "Je suis une étape du développement physique au terme de laquelle l'individu devient apte à procréer.",
+            correctAnswer: ["Puberté", "La puberté"],
+            type: "text"
+        },
+        {
+            question: "Quel système déclenche la puberté?",
+            correctAnswer: ["Système endocrinien", "Le système endocrinien"],
+            type: "text"
+        },
+        {
+            question: "Je suis un trouble psychologique caractérisé par un refus de maintenir un poids corporel minimal normal pour l'âge et la taille ainsi que par une peur extrême de prendre du poids.",
+            correctAnswer: ["Anorexie mentale", "Anorexie"],
+            type: "text"
+        },
+        {
+            question: "Je suis un trouble psychologique caractérisé par de brèves crises de frénésie alimentaire suivies de comportements compensatoires.",
+            correctAnswer: ["Boulimie", "La boulimie"],
+            type: "text"
+        },
+        {
+            question: "Selon Piaget, quel stade du développement cognitif apparaît habituellement à l'adolescence?",
+            correctAnswer: [
+                "Pensée formelle",
+                "Opérations formelles",
+                "Stade de la pensée formelle",
+                "Stade des opérations formelles"
+            ],
+            type: "text"
+        },
+        {
+            question: "Je suis la capacité de raisonner sur des objets non tangibles, des expériences non vécues et des métaphores.",
+            correctAnswer: ["Pensée abstraite", "La pensée abstraite"],
+            type: "text"
+        },
+        {
+            question: "Je suis la capacité de formuler des hypothèses pour expliquer des événements et d'envisager diverses solutions à un problème.",
+            correctAnswer: [
+                "Raisonnement hypothético-déductif",
+                "Raisonnement hypothéticodéductif"
+            ],
+            type: "text"
+        },
+        {
+            question: "Je consiste à entretenir des pensées négatives à propos d'un événement passé, ce qui peut provoquer de l'anxiété.",
+            correctAnswer: ["Rumination", "La rumination"],
+            type: "text"
+        },
+        {
+            question: "Je consiste à s'évader par la pensée et l'imaginaire.",
+            correctAnswer: ["Rêverie", "La rêverie"],
+            type: "text"
+        },
+        {
+            question: "Je suis une forme de pensée qui consiste à envisager des possibilités selon le principe « si... alors... ».",
+            correctAnswer: ["Spéculation", "La spéculation"],
+            type: "text"
+        },
+        {
+            question: "Je suis la capacité d'explorer son monde intérieur et de s'autoanalyser afin de participer à son propre développement.",
+            correctAnswer: ["Introspection", "L'introspection"],
+            type: "text"
+        },
+
+        // ========================================
+        // TEXT-MULTIPLE (5 questions)
+        // ========================================
+
+        {
+            question: "Nommez les 4 dimensions du développement qui subissent des changements durant l'adolescence.",
+            correctAnswer: [
+                "Physique",
+                "Cognitive",
+                "Affective",
+                "Sociale"
+            ],
+            type: "text-multiple"
+        },
+        {
+            question: "Nommez les 3 substances les plus populaires auprès des adolescents selon les notes de cours.",
+            correctAnswer: [
+                "Alcool",
+                "Marijuana",
+                "Tabac"
+            ],
+            type: "text-multiple"
+        },
+        {
+            question: "Nommez les 3 manifestations de la dépression chez les adolescents mentionnées dans les notes de cours, autres que la tristesse.",
+            correctAnswer: [
+                "Irritabilité",
+                "Ennui",
+                "Incapacité à ressentir du plaisir"
+            ],
+            type: "text-multiple"
+        },
+        {
+            question: "Nommez les 2 principales causes de décès chez les adolescents selon les notes de cours.",
+            correctAnswer: [
+                "Accidents",
+                "Suicide"
+            ],
+            type: "text-multiple"
+        },
+        {
+            question: "Nommez les 4 facteurs examinés dans le problème classique du pendule de Piaget.",
+            correctAnswer: [
+                "Longueur de la corde",
+                "Poids de l'objet",
+                "Force appliquée",
+                "Hauteur"
+            ],
+            type: "text-multiple"
+        },
+
+        // ========================================
+        // RADIO (10 questions)
+        // ========================================
+
+        {
+            question: "Quel facteur semble être lié au moment du déclenchement de la puberté chez les filles?",
+            choices: [
+                "Le niveau adipeux",
+                "Le niveau de développement cognitif",
+                "Le nombre d'années d'études",
+                "Le développement moral"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        },
+        {
+            question: "Quelles hormones sont liées à la poussée de croissance pubertaire?",
+            choices: [
+                "Les hormones thyroïdiennes uniquement",
+                "Les hormones sexuelles uniquement",
+                "Les hormones de croissance et sexuelles",
+                "Les hormones de croissance uniquement"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        },
+        {
+            question: "Vers quel âge commence habituellement la poussée de croissance pubertaire chez les filles?",
+            choices: [
+                "7 ans",
+                "10 ans",
+                "12 ou 13 ans",
+                "15 ans"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        },
+        {
+            question: "Vers quel âge commence habituellement la poussée de croissance pubertaire chez les garçons?",
+            choices: [
+                "8 ans",
+                "10 ans",
+                "12 ou 13 ans",
+                "16 ou 17 ans"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        },
+        {
+            question: "Combien de temps dure approximativement la poussée de croissance pubertaire?",
+            choices: [
+                "6 mois",
+                "1 an",
+                "2 ans",
+                "5 ans"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        },
+        {
+            question: "Selon les notes de cours, quel groupe était davantage touché par le surplus de poids chez les adolescents québécois?",
+            choices: [
+                "Les filles",
+                "Les garçons",
+                "Les deux groupes dans la même proportion"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        },
+        {
+            question: "Selon les notes de cours, entre quels âges survient généralement le premier épisode dépressif chez la plupart des personnes qui souffrent de dépression?",
+            choices: [
+                "5 et 10 ans",
+                "10 et 12 ans",
+                "15 et 18 ans",
+                "25 et 30 ans"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        },
+        {
+            question: "Dans le problème du pendule, un enfant tente diverses solutions sans établir de lien logique entre celles-ci. À quel stade se trouve-t-il?",
+            choices: [
+                "Stade sensorimoteur",
+                "Stade préopératoire",
+                "Stade des opérations concrètes",
+                "Stade des opérations formelles"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        },
+        {
+            question: "Dans le problème du pendule, un enfant comprend que plusieurs facteurs peuvent avoir un effet, mais il est incapable de les tester systématiquement. À quel stade se trouve-t-il?",
+            choices: [
+                "Stade sensorimoteur",
+                "Stade préopératoire",
+                "Stade des opérations concrètes",
+                "Stade des opérations formelles"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        },
+        {
+            question: "Dans le problème du pendule, un adolescent fait varier un seul facteur à la fois afin de comparer les effets de chacun. À quel stade se trouve-t-il?",
+            choices: [
+                "Stade sensorimoteur",
+                "Stade préopératoire",
+                "Stade des opérations concrètes",
+                "Stade des opérations formelles"
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        },
+
+        // ========================================
+        // CHECKBOXES (8 questions)
+        // ========================================
+
+        {
+            question: "Quels sont les risques associés à un mode de vie sédentaire selon les notes de cours?",
+            choices: [
+                "Obésité",
+                "Diabète de type 2",
+                "Diminution du risque de maladies coronariennes",
+                "Maladies coronariennes à l'âge adulte",
+                "Cancer à l'âge adulte",
+                "Amélioration de la santé physique"
+            ],
+            correctAnswer: [0, 1, 3, 4],
+            type: "checkboxes"
+        },
+        {
+            question: "Quels énoncés concernant la santé physique et mentale des adolescents sont vrais selon les notes de cours?",
+            choices: [
+                "Le manque de sommeil est répandu chez les adolescents.",
+                "Le taux d'obésité et de surplus de poids a doublé entre 1981 et 2011 chez les adolescents québécois.",
+                "La dépression se manifeste nécessairement par de la tristesse.",
+                "Les garçons présentent un plus grand nombre de décès par suicide.",
+                "Les filles font davantage de tentatives de suicide.",
+                "Les filles étaient davantage touchées par le surplus de poids que les garçons."
+            ],
+            correctAnswer: [0, 1, 3, 4],
+            type: "checkboxes"
+        },
+        {
+            question: "Quelles stratégies d'intervention sont appropriées pour accompagner les adolescents durant la puberté?",
+            choices: [
+                "Rassurer et soutenir les adolescents ayant un développement précoce ou tardif.",
+                "Faire de la prévention et de l'éducation sexuelle.",
+                "Donner davantage de responsabilités aux adolescents ayant un développement précoce.",
+                "Apprendre aux adolescents à respecter les différences.",
+                "Sensibiliser les adolescents à l'impact des médias.",
+                "Encourager la comparaison avec des modèles physiques irréalistes.",
+                "Encourager l'acceptation de soi."
+            ],
+            correctAnswer: [0, 1, 3, 4, 6],
+            type: "checkboxes"
+        },
+        {
+            question: "Quels énoncés concernant le stade de la pensée formelle sont vrais?",
+            choices: [
+                "Tous les individus atteignent nécessairement ce stade.",
+                "Il apparaît habituellement vers 11 ou 12 ans.",
+                "Son acquisition est favorisée par le nombre d'années d'études.",
+                "Il se développe lorsqu'il est utilisé.",
+                "Il se limite au raisonnement sur des objets concrets.",
+                "Son acquisition se fait progressivement."
+            ],
+            correctAnswer: [1, 2, 3, 5],
+            type: "checkboxes"
+        },
+        {
+            question: "Quelles capacités sont associées à la pensée abstraite?",
+            choices: [
+                "Raisonner sur des objets non tangibles.",
+                "Comprendre des métaphores.",
+                "Raisonner sur des expériences non vécues.",
+                "Se limiter uniquement aux expériences vécues.",
+                "Envisager plusieurs solutions à un problème.",
+                "Imaginer des mondes possibles en dehors du monde réel."
+            ],
+            correctAnswer: [0, 1, 2, 4, 5],
+            type: "checkboxes"
+        },
+        {
+            question: "Quelles sont les répercussions des changements cognitifs sur le développement du langage à l'adolescence?",
+            choices: [
+                "Capacité de définir des concepts abstraits.",
+                "Utilisation de termes exprimant des relations logiques.",
+                "Diminution de la capacité à comprendre les métaphores.",
+                "Compréhension des différents sens d'un mot.",
+                "Capacité de tenir compte du point de vue de l'autre.",
+                "Incapacité d'adapter son discours au niveau de connaissances de l'interlocuteur."
+            ],
+            correctAnswer: [0, 1, 3, 4],
+            type: "checkboxes"
+        },
+        {
+            question: "Quelles sont les répercussions des changements cognitifs à l'adolescence?",
+            choices: [
+                "Intérêt pour les pensées et les besoins des autres.",
+                "Intérêt pour les matières théoriques et les concepts abstraits.",
+                "Capacité de se projeter dans le futur.",
+                "Disparition complète de l'égocentrisme.",
+                "Accès à l'introspection.",
+                "Développement moral.",
+                "Disparition de la capacité à imaginer différentes solutions."
+            ],
+            correctAnswer: [0, 1, 2, 4, 5],
+            type: "checkboxes"
+        },
+        {
+            question: "Quelles stratégies d'intervention et de communication sont appropriées pour accompagner le développement cognitif de l'adolescent?",
+            choices: [
+                "Reconnaître l'importance du développement de la pensée critique.",
+                "Critiquer l'adolescent devant ses amis.",
+                "Comprendre que la pensée formelle s'acquiert progressivement.",
+                "Encourager les discussions sur les principes plutôt que sur la décision.",
+                "Prendre systématiquement les décisions à la place de l'adolescent.",
+                "Soutenir l'adolescent dans ses prises de décision.",
+                "L'aider à comprendre qu'une solution parfaite n'existe pas toujours."
+            ],
+            correctAnswer: [0, 2, 3, 5, 6],
+            type: "checkboxes"
+        },
+
+        // ========================================
+        // FILL-BLANK (3 questions)
+        // ========================================
+
+        {
+            question: "Selon Piaget, le stade de l'intelligence {{sensorimotrice|sensorimoteur}} se déroule de 0 à 2 ans, le stade de la pensée {{préopératoire}} de 2 à 7 ans, le stade de la pensée {{concrète|des opérations concrètes}} de 7 à 11 ou 12 ans et le stade de la pensée {{formelle|des opérations formelles}} de 11 ou 12 à 15 ans.",
+            type: "fill-blank"
+        },
+        {
+            question: "Un adolescent qui se croit à l'abri de tous les dangers présente une {{illusion d'invincibilité}}. Un adolescent qui croit avoir un destin privilégié et qui se sent unique présente des {{fabulations personnelles|fabulation personnelle}}. Un adolescent qui croit que les autres s'intéressent autant à ses actions que lui-même présente un {{auditoire imaginaire|conscience de soi excessive}}.",
+            type: "fill-blank"
+        },
+        {
+            question: "Un adolescent incapable de prendre une décision concernant une situation simple présente de l'{{indécision}}. Un adolescent qui prône certaines valeurs, mais qui agit à l'encontre de celles-ci présente une {{hypocrisie apparente}}. Un adolescent qui imagine un monde parfait, très différent du monde réel, fait preuve d'{{idéalisme}}. Un adolescent qui juge sévèrement les figures d'autorité exerce son {{esprit critique}}.",
+            type: "fill-blank"
+        },
+
+        // ========================================
+        // DRAGDROP (2 questions)
+        // ========================================
+
+        {
+            question: "Associez chaque mise en situation à la manifestation de l'égocentrisme correspondante.",
+            type: "dragdrop",
+            pairs: [
+                {
+                    prompt: "Un adolescent conduit dangereusement parce qu'il croit qu'aucun accident ne peut lui arriver.",
+                    answer: "Illusion d'invincibilité"
+                },
+                {
+                    prompt: "Une adolescente croit qu'elle est destinée à accomplir quelque chose d'exceptionnel et que personne ne vit les mêmes émotions qu'elle.",
+                    answer: "Fabulations personnelles"
+                },
+                {
+                    prompt: "Un adolescent croit que tous ses camarades remarquent le bouton qu'il a sur le visage.",
+                    answer: "Auditoire imaginaire"
+                },
+                {
+                    prompt: "Une adolescente passe 30 minutes à essayer de choisir les vêtements qu'elle portera à l'école.",
+                    answer: "Indécision"
+                },
+                {
+                    prompt: "Un adolescent affirme que la protection de l'environnement est importante, mais jette ses déchets par terre.",
+                    answer: "Hypocrisie apparente"
+                },
+                {
+                    prompt: "Une adolescente imagine une société dans laquelle il n'existerait aucune injustice.",
+                    answer: "Idéalisme"
+                },
+                {
+                    prompt: "Un adolescent remet constamment en question les compétences et les décisions de ses parents.",
+                    answer: "Esprit critique"
+                },
+                {
+                    prompt: "Une adolescente profite de chaque occasion pour débattre et présenter différents points de vue.",
+                    answer: "Propension à la discussion et à l'argumentation"
+                }
+            ]
+        },
+        {
+            question: "Associez chaque mise en situation au concept cognitif correspondant.",
+            type: "dragdrop",
+            pairs: [
+                {
+                    prompt: "Un adolescent repense constamment à une dispute passée, ce qui augmente son anxiété.",
+                    answer: "Rumination"
+                },
+                {
+                    prompt: "Une adolescente s'évade dans son imagination en rêvant à une vie différente.",
+                    answer: "Rêverie"
+                },
+                {
+                    prompt: "Un adolescent se demande ce qui arriverait s'il changeait de programme d'études.",
+                    answer: "Spéculation"
+                },
+                {
+                    prompt: "Une adolescente analyse ses émotions, ses motivations et ses comportements pour mieux se comprendre.",
+                    answer: "Introspection"
+                },
+                {
+                    prompt: "Un adolescent réfléchit aux concepts de liberté, de justice et d'égalité.",
+                    answer: "Pensée abstraite"
+                },
+                {
+                    prompt: "Une adolescente formule plusieurs hypothèses pour expliquer ses difficultés scolaires et les vérifie méthodiquement.",
+                    answer: "Raisonnement hypothético-déductif"
+                },
+                {
+                    prompt: "Un adolescent adapte ses habitudes d'étude afin d'atteindre son objectif professionnel.",
+                    answer: "Capacité de se projeter dans le futur"
+                }
+            ]
+        }
+
+    ]
+},
   corpsHumain181: {
     title: "Corps humain chapitre 8 - Test 1",
     description: "Premier test du chapitre 8",
