@@ -2207,6 +2207,7 @@ psychologieAdo1: {
 
                 const assignedId = answers[index];
                 const assigned = question.pairs.find(p => p.id === assignedId);
+                if (assigned && !submitted[currentQuestion]) {zone.classList.add("filled-answer")}
 
                 zone.textContent = assigned ?
                     assigned.answer :
