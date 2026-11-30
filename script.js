@@ -707,6 +707,399 @@ psychoAdo21: {
     }]
 },
 
+psychoAdo22: {
+    title: "Psychologie - Adolescence - Les pôles (Test 2)",
+    description: "Associez les concepts, les caractéristiques et les mises en situation.",
+    questions: [{
+        question: "Associez chaque catégorie au concept correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Pôle positif",
+            answer: "Identité"
+        }, {
+            prompt: "Pôle négatif",
+            answer: "Confusion des rôles"
+        }, {
+            prompt: "Intégration des deux pôles",
+            answer: "Fidélité"
+        }, {
+            prompt: "Mésadaptation",
+            answer: "Fanatisme"
+        }, {
+            prompt: "Inadaptation",
+            answer: "Répudiation"
+        }]
+    }, {
+        question: "Associez chaque caractéristique au concept correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Connaissance de ses rôles, de ses croyances et de ses aspirations.",
+            answer: "Identité"
+        }, {
+            prompt: "Incapacité à faire des choix et difficulté à s'engager.",
+            answer: "Confusion des rôles"
+        }, {
+            prompt: "Possession d'une identité forte, mais souple.",
+            answer: "Fidélité"
+        }, {
+            prompt: "Rigidité face à ses croyances et incapacité à changer d'opinion.",
+            answer: "Fanatisme"
+        }, {
+            prompt: "Développement d'une identité négative et rejet de l'altérité.",
+            answer: "Répudiation"
+        }]
+    }, {
+        question: "Associez chaque mise en situation au concept correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Je connais mes valeurs et j'ai choisi mon orientation professionnelle.",
+            answer: "Identité"
+        }, {
+            prompt: "Je ne sais pas ce que je veux et je laisse les événements déterminer mon avenir.",
+            answer: "Confusion des rôles"
+        }, {
+            prompt: "Je demeure loyal à mes valeurs, tout en étant capable de me remettre en question.",
+            answer: "Fidélité"
+        }, {
+            prompt: "Je considère que mes croyances sont supérieures à celles des autres.",
+            answer: "Fanatisme"
+        }, {
+            prompt: "Je me définis principalement par ce que je ne veux pas être.",
+            answer: "Répudiation"
+        }]
+    }, {
+        question: "Associez chaque manifestation au concept correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Avoir un sentiment d'appartenance à un groupe culturel et connaître ses aspirations.",
+            answer: "Identité"
+        }, {
+            prompt: "Éprouver de la difficulté à s'engager sur le plan professionnel ou idéologique.",
+            answer: "Confusion des rôles"
+        }, {
+            prompt: "Faire preuve d'ouverture d'esprit face à la différence tout en restant loyal à soi-même.",
+            answer: "Fidélité"
+        }, {
+            prompt: "Adopter une vision extrémiste et catégorique.",
+            answer: "Fanatisme"
+        }, {
+            prompt: "Éprouver des difficultés d'intégration sociale et être incapable d'établir des relations intimes et vraies.",
+            answer: "Répudiation"
+        }]
+    }, {
+        question: "Associez chaque mise en situation à la catégorie correspondante.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Juliette connaît ses idéaux, ses opinions et ses objectifs professionnels.",
+            answer: "Pôle positif"
+        }, {
+            prompt: "Antoine accepte de ne pas encore savoir ce qu'il veut faire dans la vie et demeure ouvert à différentes possibilités.",
+            answer: "Aspect constructif du pôle négatif"
+        }, {
+            prompt: "Sophie est fidèle à ses convictions, mais accepte de modifier certaines de ses opinions à la suite de nouvelles expériences.",
+            answer: "Intégration des deux pôles"
+        }, {
+            prompt: "Mathieu refuse d'écouter les opinions différentes des siennes et se considère comme supérieur aux autres.",
+            answer: "Mésadaptation"
+        }, {
+            prompt: "Gabriel repousse les personnes ayant une forte identité, puisqu'elles lui rappellent sa propre confusion identitaire.",
+            answer: "Inadaptation"
+        }]
+    }]
+},
+
+psychoAdo23: {
+    title: "Psychologie - Adolescence - Les états d'identité de Marcia (Test 1)",
+    description: "Questions théoriques et mises en situation sur les quatre états d'identité de Marcia.",
+    questions: [{
+        question: "Selon Marcia, la formation de l'identité résulte de l'interaction entre quels deux éléments?",
+        choices: [
+            "L'autonomie et la fidélité",
+            "Le questionnement et l'engagement",
+            "L'estime de soi et la confiance",
+            "La maturation et la socialisation"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité se caractérise par un faible questionnement et un faible engagement?",
+        choices: [
+            "Identité en moratoire",
+            "Identité en réalisation",
+            "Identité diffuse",
+            "Identité surdéterminée"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité se caractérise par un faible questionnement et un engagement élevé?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité diffuse",
+            "Identité en réalisation",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité se caractérise par un questionnement élevé et un faible engagement?",
+        choices: [
+            "Identité diffuse",
+            "Identité surdéterminée",
+            "Identité en réalisation",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité se caractérise par un questionnement élevé et un engagement élevé?",
+        choices: [
+            "Identité en moratoire",
+            "Identité en réalisation",
+            "Identité diffuse",
+            "Identité surdéterminée"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à des relations superficielles, à une faible mobilisation et à une faible coopération?",
+        choices: [
+            "Identité en réalisation",
+            "Identité en moratoire",
+            "Identité diffuse",
+            "Identité surdéterminée"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à un niveau élevé d'autoritarisme, à une pensée stéréotypée et à l'obéissance à l'autorité?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité diffuse",
+            "Identité en moratoire",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à une réflexion intérieure active, à de l'anxiété et à une crainte de réussir?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité diffuse",
+            "Identité en réalisation",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à l'autonomie, à l'ouverture d'esprit et à la capacité d'établir des relations intimes?",
+        choices: [
+            "Identité diffuse",
+            "Identité en réalisation",
+            "Identité surdéterminée",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à un faible sentiment de donner un sens à sa vie et à un faible développement du raisonnement moral?",
+        choices: [
+            "Identité en réalisation",
+            "Identité en moratoire",
+            "Identité diffuse",
+            "Identité surdéterminée"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à des relations dépendantes, à un faible niveau d'anxiété et à un sentiment de confiance?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité diffuse",
+            "Identité en moratoire",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à un bon développement du raisonnement moral et de l'estime de soi, ainsi qu'à une réflexion intérieure active?",
+        choices: [
+            "Identité diffuse",
+            "Identité surdéterminée",
+            "Identité en réalisation",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Quel état d'identité est associé à un bon sens de l'humour, à une bonne estime de soi et à la capacité de bien fonctionner sous pression?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité en réalisation",
+            "Identité diffuse",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Alexandre ne sait pas quelle profession il souhaite exercer. Il ne cherche pas à découvrir les différentes possibilités et ne se pose aucune question concernant son avenir. Quel est son état d'identité?",
+        choices: [
+            "Identité en moratoire",
+            "Identité surdéterminée",
+            "Identité diffuse",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Sarah décide de devenir médecin parce que ses parents souhaitent qu'elle exerce cette profession. Elle s'engage dans ses études sans avoir envisagé d'autres possibilités. Quel est son état d'identité?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité en réalisation",
+            "Identité diffuse",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Thomas hésite entre plusieurs programmes d'études. Il participe à des journées portes ouvertes et rencontre des conseillers d'orientation, mais n'a pas encore pris de décision. Quel est son état d'identité?",
+        choices: [
+            "Identité diffuse",
+            "Identité en réalisation",
+            "Identité surdéterminée",
+            "Identité en moratoire"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Emma a exploré plusieurs professions, évalué ses intérêts et réfléchi à ses valeurs. Après cette période de questionnement, elle décide de poursuivre des études en soins infirmiers. Quel est son état d'identité?",
+        choices: [
+            "Identité surdéterminée",
+            "Identité en réalisation",
+            "Identité en moratoire",
+            "Identité diffuse"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Samuel adopte les valeurs de sa famille sans jamais les remettre en question. Il obéit facilement à l'autorité et possède une personnalité conventionnelle. Quel est son état d'identité?",
+        choices: [
+            "Identité diffuse",
+            "Identité en moratoire",
+            "Identité surdéterminée",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Léa remet activement en question ses croyances et ses valeurs. Elle envisage différentes possibilités, mais cette période de réflexion lui cause de l'anxiété puisqu'elle n'a pas encore pris d'engagement. Quel est son état d'identité?",
+        choices: [
+            "Identité en moratoire",
+            "Identité diffuse",
+            "Identité surdéterminée",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Olivier a pris des engagements après avoir exploré différentes possibilités. Il connaît ses forces et ses faiblesses, fait preuve d'autonomie et réfléchit avant de passer à l'action. Quel est son état d'identité?",
+        choices: [
+            "Identité diffuse",
+            "Identité surdéterminée",
+            "Identité en moratoire",
+            "Identité en réalisation"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }]
+},
+
+psychoAdo24: {
+    title: "Psychologie - Adolescence - Les états d'identité de Marcia (Test 2)",
+    description: "Associez les états d'identité à leurs caractéristiques, à leurs impacts et aux mises en situation.",
+    questions: [{
+        question: "Associez chaque combinaison de questionnement et d'engagement à l'état d'identité correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Questionnement faible et engagement faible.",
+            answer: "Identité diffuse"
+        }, {
+            prompt: "Questionnement faible et engagement élevé.",
+            answer: "Identité surdéterminée"
+        }, {
+            prompt: "Questionnement élevé et engagement faible.",
+            answer: "Identité en moratoire"
+        }, {
+            prompt: "Questionnement élevé et engagement élevé.",
+            answer: "Identité en réalisation"
+        }]
+    }, {
+        question: "Associez chaque description à l'état d'identité correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Ne s'engage pas, n'envisage pas les différentes possibilités et ne se pose pas de questions.",
+            answer: "Identité diffuse"
+        }, {
+            prompt: "Possède une personnalité conventionnelle et s'engage sans remettre ses choix en question.",
+            answer: "Identité surdéterminée"
+        }, {
+            prompt: "Envisage les différentes possibilités et est en voie de s'engager.",
+            answer: "Identité en moratoire"
+        }, {
+            prompt: "Prend un engagement à la suite d'une période de questionnement.",
+            answer: "Identité en réalisation"
+        }]
+    }, {
+        question: "Associez chaque ensemble d'impacts psychologiques à l'état d'identité correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Absence de sens à la vie, faible bien-être et faible développement du raisonnement moral.",
+            answer: "Identité diffuse"
+        }, {
+            prompt: "Faible niveau d'anxiété, bien-être élevé et sentiment de confiance.",
+            answer: "Identité surdéterminée"
+        }, {
+            prompt: "Anxiété, crainte de réussir et réflexion intérieure active.",
+            answer: "Identité en moratoire"
+        }, {
+            prompt: "Bonne estime de soi, bon sens de l'humour et capacité à bien fonctionner sous pression.",
+            answer: "Identité en réalisation"
+        }]
+    }, {
+        question: "Associez chaque ensemble de caractéristiques à l'état d'identité correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Relations superficielles, faible mobilisation et faible coopération.",
+            answer: "Identité diffuse"
+        }, {
+            prompt: "Relations dépendantes, autoritarisme, pensée stéréotypée et obéissance à l'autorité.",
+            answer: "Identité surdéterminée"
+        }, {
+            prompt: "Bon développement du raisonnement moral et de l'estime de soi, accompagné d'une réflexion intérieure active.",
+            answer: "Identité en moratoire"
+        }, {
+            prompt: "Autonomie, ouverture d'esprit et capacité d'établir des relations intimes.",
+            answer: "Identité en réalisation"
+        }]
+    }, {
+        question: "Associez chaque mise en situation à l'état d'identité correspondant.",
+        type: "dragdrop",
+        pairs: [{
+            prompt: "Juliette n'a aucun projet professionnel. Elle ne cherche pas à connaître ses intérêts et ne réfléchit pas à son avenir.",
+            answer: "Identité diffuse"
+        }, {
+            prompt: "Antoine décide de reprendre l'entreprise familiale sans avoir envisagé d'autres professions. Il suit les attentes de ses parents.",
+            answer: "Identité surdéterminée"
+        }, {
+            prompt: "Sophie explore plusieurs programmes d'études, réfléchit à ses intérêts et remet ses choix en question. Elle n'a pas encore pris de décision.",
+            answer: "Identité en moratoire"
+        }, {
+            prompt: "Mathieu a exploré plusieurs possibilités professionnelles et réfléchi à ses valeurs avant de choisir une carrière qui lui convient.",
+            answer: "Identité en réalisation"
+        }]
+    }]
+},
+
   corpsHumain181: {
     title: "Corps humain chapitre 8 - Test 1",
     description: "Premier test du chapitre 8",
