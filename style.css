@@ -1,7 +1,5 @@
 
-/* ========================================
-   GLOBAL STYLES
-======================================== */
+/* GLOBAL STYLES */
 
 * {
   box-sizing: border-box;
@@ -16,9 +14,7 @@ body {
   color: rgb(23, 32, 51);
 }
 
-/* ========================================
-   MAIN CONTAINER
-======================================== */
+/* MAIN CONTAINER */
 
 #container {
   width: 100%;
@@ -36,9 +32,7 @@ body {
   box-shadow: none;
 }
 
-/* ========================================
-   QUIZ TITLE
-======================================== */
+/* QUIZ TITLE */
 
 #title {
   text-align: center;
@@ -62,21 +56,17 @@ body {
   color: #667085;
 }
 
-/* ========================================
-   QUIZ CONTENT
-======================================== */
+/* QUIZ CONTENT */
 
 #quiz {
-  display: block;
+  display: none;
   width: 100%;
   margin: 0 auto;
   text-indent: 0;
   text-align: center;
 }
 
-/* ========================================
-   QUESTION TEXT
-======================================== */
+/* QUESTION TEXT */
 
 #quiz h2,
 #quiz h3,
@@ -92,9 +82,7 @@ body {
   text-align: center;
 }
 
-/* ========================================
-   QUESTION DESCRIPTION / EXAMPLE
-======================================== */
+/* QUESTION DESCRIPTION / EXAMPLE */
 
 #quiz p {
   margin: 25px auto 55px;
@@ -107,116 +95,7 @@ body {
   text-align: center;
 }
 
-/* ========================================
-   ANSWER GRID
-======================================== */
-
-#quiz ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 17px;
-
-  list-style-type: none;
-  padding: 0;
-  margin: 0;
-
-  text-align: left;
-}
-
-#quiz li {
-  margin: 0;
-  padding: 0;
-  list-style-type: none;
-  min-width: 0;
-}
-
-/* ========================================
-   ANSWER BUTTONS
-======================================== */
-
-#quiz li label {
-  background-color: rgb(255, 255, 255);
-  color: rgb(23, 32, 51);
-  font-size: clamp(14.5px, 1.05vw, 16px);
-  display: block;
-  line-height: 1.45;
-  font-weight: 400;
-  clear: both;
-
-  box-shadow: rgba(173, 168, 168, 0.1) 0px 1px 1px;
-  text-shadow: none;
-
-  border-width: 1px;
-  border-style: solid;
-  border-color: rgb(222, 216, 204);
-  border-image: none;
-
-  padding: 20px 18px;
-  margin: 10px 0px;
-
-  transition: 0.2s ease-in;
-  border-radius: 10px;
-  font-synthesis: none;
-
-  width: 100%;
-  min-height: 60px;
-  box-sizing: border-box;
-
-  cursor: pointer;
-  text-align: left;
-}
-
-/* ========================================
-   RADIO BUTTONS
-======================================== */
-
-#quiz input[type="radio"],
-#quiz input[type="checkbox"] {
-  width: 13px;
-  height: 13px;
-
-  margin: 0 8px 0 0;
-  vertical-align: middle;
-
-  accent-color: rgb(23, 32, 51);
-  cursor: pointer;
-}
-
-/* ========================================
-   ANSWER HOVER EFFECT
-======================================== */
-
-#quiz li label:hover {
-  background-color: rgb(248, 250, 255);
-  border-color: rgb(169, 189, 219);
-
-  box-shadow: rgba(100, 138, 194, 0.12)
-    0px 2px 6px;
-}
-
-/* ========================================
-   SELECTED ANSWER
-======================================== */
-
-#quiz li label:has(input:checked) {
-  background-color: rgb(237, 244, 255);
-  border-color: rgb(100, 138, 194);
-
-  box-shadow: 0 0 0 1px rgb(100, 138, 194);
-}
-
-/* ========================================
-   KEYBOARD ACCESSIBILITY
-======================================== */
-
-#quiz li label:has(input:focus-visible) {
-  outline: 3px solid rgb(147, 180, 229);
-  outline-offset: 3px;
-}
-
-/* ========================================
-   QUIZ NAVIGATION
-======================================== */
+/* QUIZ NAVIGATION */
 
 .quiz-navigation {
   display: flex;
@@ -229,9 +108,7 @@ body {
   margin-top: 45px;
 }
 
-/* ========================================
-   NAVIGATION BUTTONS
-======================================== */
+/* NAVIGATION BUTTONS */
 
 .button {
   display: inline-flex;
@@ -285,9 +162,7 @@ body {
   text-decoration: none;
 }
 
-/* ========================================
-   NEXT BUTTON
-======================================== */
+/* NEXT BUTTON */
 
 #next {
   background-color: rgb(23, 32, 51);
@@ -300,25 +175,21 @@ body {
   border-color: #30415e;
 }
 
-/* ========================================
-   PREVIOUS BUTTON
-======================================== */
+/* PREVIOUS BUTTON */
 
-#prev {
+#prev,
+#next,
+#start {
   display: none;
 }
 
-/* ========================================
-   START OVER BUTTON
-======================================== */
+/* START OVER BUTTON */
 
 #start {
   display: none;
 }
 
-/* ========================================
-   TABLET RESPONSIVENESS
-======================================== */
+/* TABLET RESPONSIVENESS */
 
 @media (max-width: 768px) {
 
@@ -345,19 +216,9 @@ body {
     margin-bottom: 35px;
   }
 
-  #quiz ul {
-    column-gap: 12px;
-  }
-
-  #quiz li label {
-    padding: 17px 14px;
-    min-height: 55px;
-  }
 }
 
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 520px) {
 
@@ -395,21 +256,6 @@ body {
     margin: 20px auto 30px;
   }
 
-  /* One-column answers on mobile */
-
-  #quiz ul {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  #quiz li label {
-    min-height: 55px;
-    padding: 16px 14px;
-    margin: 6px 0;
-
-    font-size: 14.5px;
-  }
-
   /* Navigation */
 
   .quiz-navigation {
@@ -424,9 +270,7 @@ body {
   }
 }
 
-/* ========================================
-   REDUCED MOTION ACCESSIBILITY
-======================================== */
+/* REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -435,7 +279,6 @@ body {
     transition: none;
   }
 }
-
 
 /* ===== ANSWER GRID ===== */
 
@@ -483,7 +326,8 @@ body {
 
 /* ===== RADIO BUTTONS ===== */
 
-#quiz ul li input[type="radio"] {
+#quiz ul li input[type="radio"],
+#quiz ul li input[type="checkbox"] {
   width: 14px;
   height: 14px;
   margin: 0 10px 0 0;
@@ -537,7 +381,7 @@ body {
     min-height: 55px;
   }
 }
- 
+
 /* Check Answer button */
 
 #check-answer {
@@ -566,10 +410,7 @@ body {
   background-color: #30415e;
 }
 
-
-/* ========================================
-   ANSWER CARD LAYOUT
-======================================== */
+/* ANSWER CARD LAYOUT */
 
 #quiz ul li.answer-card {
   display: block;
@@ -633,9 +474,7 @@ body {
   accent-color: #172033;
 }
 
-/* ========================================
-   CORRECT ANSWER - GREEN
-======================================== */
+/* CORRECT ANSWER - GREEN */
 
 #quiz ul li.answer-card.correct-answer,
 #quiz ul li.answer-card.correct-answer:hover,
@@ -646,9 +485,7 @@ body {
   box-shadow: 0 2px 4px rgba(0, 120, 62, 0.15);
 }
 
-/* ========================================
-   WRONG ANSWER - RED
-======================================== */
+/* WRONG ANSWER - RED */
 
 #quiz ul li.answer-card.wrong-answer,
 #quiz ul li.answer-card.wrong-answer:hover,
@@ -659,9 +496,7 @@ body {
   box-shadow: 0 2px 4px rgba(183, 31, 45, 0.15);
 }
 
-/* ========================================
-   WHITE TEXT ON COLORED CARDS
-======================================== */
+/* WHITE TEXT ON COLORED CARDS */
 
 #quiz ul li.answer-card.correct-answer label.answer-label,
 #quiz ul li.answer-card.wrong-answer label.answer-label,
@@ -681,9 +516,7 @@ body {
   color: #ffffff;
 }
 
-/* ========================================
-   CHECKMARK AND X ICONS
-======================================== */
+/* CHECKMARK AND X ICONS */
 
 #quiz .answer-card .feedback-icon {
   display: inline-flex;
@@ -700,9 +533,7 @@ body {
   line-height: 1;
 }
 
-/* ========================================
-   WHITE RADIO BUTTONS
-======================================== */
+/* WHITE RADIO BUTTONS */
 
 #quiz .answer-card.correct-answer input,
 #quiz .answer-card.wrong-answer input {
@@ -710,27 +541,21 @@ body {
   opacity: 1;
 }
 
-/* ========================================
-   DISABLED ANSWERS
-======================================== */
+/* DISABLED ANSWERS */
 
 #quiz .answer-card:has(input:disabled),
 #quiz .answer-card:has(input:disabled) label {
   cursor: default;
 }
 
-/* ========================================
-   NORMAL HOVER
-======================================== */
+/* NORMAL HOVER */
 
 #quiz ul li.answer-card:not(.correct-answer):not(.wrong-answer):hover {
   background: #f8faff;
   border-color: #a9bddb;
 }
 
-/* ========================================
-   MOBILE
-======================================== */
+/* MOBILE */
 
 @media (max-width: 520px) {
   #quiz ul li.answer-card label.answer-label {
@@ -738,7 +563,6 @@ body {
     padding: 16px 14px;
   }
 }
-
 
 /* Drag-and-drop answer bank */
 
@@ -748,6 +572,7 @@ body {
   justify-content: center;
   gap: 10px;
   margin: 25px 0;
+  min-height: 60px;
   padding: 18px;
   border: 1px dashed #ded8cc;
   border-radius: 10px;
@@ -824,7 +649,6 @@ body {
     gap: 8px;
   }
 }
-
 
 /* ===== FINAL GRADE ===== */
 
@@ -920,37 +744,7 @@ body {
   }
 }
 
-/* Ensure quiz and results are visible */
-
-#quiz {
-  display: block;
-  visibility: visible;
-  opacity: 1;
-}
-
-#quiz .quiz-results {
-  display: block;
-  visibility: visible;
-  opacity: 1;
-  width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-#quiz .grade-percentage {
-  display: block;
-  font-size: 72px;
-  font-weight: 700;
-  line-height: 1.2;
-  color: #172033;
-  margin: 25px 0;
-}
-
-
-/* ========================================
-   QUIZ SELECTION
-======================================== */
+/* QUIZ SELECTION */
 
 #quiz-selection {
   text-align: center;
@@ -1065,10 +859,7 @@ body {
   }
 }
 
-
-/* ========================================
-   TEXT ANSWER QUESTIONS
-======================================== */
+/* TEXT ANSWER QUESTIONS */
 
 #quiz .text-question {
   max-width: 650px;
@@ -1153,10 +944,7 @@ body {
   background: #30415e;
 }
 
-
-/* ========================================
-   TOP BACK TO QUIZZES BUTTON
-======================================== */
+/* TOP BACK TO QUIZZES BUTTON */
 
 #quiz-top-navigation {
   display: flex;
@@ -1209,25 +997,7 @@ body {
   font-size: 18px;
 }
 
-
-/* Correct multiple-text answers */
-.text-answer-input.correct-answer {
-  border: 2px solid #16a34a;
-  background-color: #f0fdf4;
-  color: #166534;
-}
-
-/* Incorrect multiple-text answers */
-.text-answer-input.wrong-answer {
-  border: 2px solid #dc2626;
-  background-color: #fef2f2;
-  color: #991b1b;
-}
-
-
-/* ========================================
-   FILL IN THE BLANKS
-======================================== */
+/* FILL IN THE BLANKS */
 
 .fill-blank-sentence {
   font-size: 18px;
@@ -1267,9 +1037,7 @@ body {
   color: #991b1b;
 }
 
-/* ========================================
-   QUESTION IMAGES
-======================================== */
+/* QUESTION IMAGES */
 
 .question-image-wrapper {
   display: flex;
@@ -1301,7 +1069,6 @@ body {
   }
 }
 
-
 /* Correct checkbox that was NOT selected */
 .answer-card.missed-answer {
     background-color: #ffffff !important;
@@ -1320,14 +1087,11 @@ body {
 .answer-card.missed-answer .answer-text {
     color: #172033;
 }
-.drop-zone.filled-answer {
+#quiz .drop-zone.filled-answer {
     background-color: #e8f2ff;
     border: 1px solid #93b8e8;
     color: #172033;
     border-radius: 10px;
-}
-.drag-bank {
-    min-height: 60px;
 }
 
 .drop-zone.filled-answer:not(:disabled) {
@@ -1338,119 +1102,58 @@ body {
     cursor: grabbing;
 }
 
-
-/* Subject heading */
-
-.subject-heading {
-    font-size: 24px;
-    font-weight: 600;
-    margin: 20px 0;
-    text-align: center;
-}
-
-/* Subject selection cards */
-
-.subject-card {
-    width: 100%;
-    min-height: 110px;
-    padding: 20px 22px;
-    text-align: left;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 10px;
-}
-
-.subject-card strong {
-    font-size: 20px;
-    font-weight: 500;
-    margin: 0;
-}
-
-.subject-card small {
-    font-size: 13px;
-    margin: 0;
-    color: #4878bd;
-}
-
-.subject-card:hover {
-    background-color: #e8f2ff;
-    border-color: #93b8e8;
-}
-
-/* Back to subjects button */
-.back-to-subjects {
-    grid-column: 1 / -1;
-    justify-self: start;
-}
-.back-to-subjects {
-    display: block;
-    width: fit-content;
-    background-color: #ffffff;
-    color: #172033;
-    border: 1px solid #ded8cc;
-    border-radius: 8px;
-    padding: 10px 16px;
-    margin: 10px 0 20px;
-    font-size: 14px;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.back-to-subjects:hover {
-    background-color: #e8f2ff;
-    border-color: #93b8e8;
-}
-
+/* Subject navigation: works with either header placement */
 #quiz-selection-header {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    margin-bottom: 24px;
-    gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 850px;
+  margin: 0 auto 24px;
 }
-
-#quiz-selection-header .subject-heading {
-    width: 100%;
-    margin: 0;
-    text-align: center;
-    font-size: 24px;
-    font-weight: 600;
+#quiz-selection-header:empty { display: none; }
+#quiz-selection .subject-heading {
+  grid-column: 1 / -1;
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
 }
-
-#quiz-selection-header .back-to-subjects {
-    align-self: flex-start;
-    margin: 0;
+#quiz-list .quiz-selection-card.subject-card {
+  min-height: 110px;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
 }
-
-#quiz-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-    width: 100%;
+#quiz-list .subject-card strong { font-size: 20px; }
+#quiz-list .subject-card small { margin: 0; font-size: 13px; }
+#quiz-list .subject-card:hover {
+  background: #e8f2ff;
+  border-color: #93b8e8;
 }
-
-#quiz-list .subject-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 12px;
-    min-height: 110px;
-    height: auto;
-    margin: 0;
-    box-sizing: border-box;
+#quiz-selection .back-to-subjects {
+  grid-column: 1 / -1;
+  justify-self: start;
+  align-self: flex-start;
+  width: fit-content;
+  background: #fff;
+  color: #172033;
+  border: 1px solid #ded8cc;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
 }
-
-#quiz-list .subject-card strong,
-#quiz-list .subject-card small {
-    margin: 0;
+#quiz-selection .back-to-subjects:hover {
+  background: #e8f2ff;
+  border-color: #93b8e8;
 }
-
-@media (max-width: 600px) {
-    #quiz-list {
-        grid-template-columns: 1fr;
-    }
+#quiz .answer-card:has(input:focus-visible),
+#quiz-selection button:focus-visible {
+  outline: 3px solid #93b4e5;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+  #quiz-list .quiz-selection-card:hover { transform: none; }
 }
