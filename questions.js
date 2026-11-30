@@ -2996,3 +2996,16 @@ const quizBanks = {
   },
 };
 
+// Automatically assign subjects to quiz banks
+
+Object.entries(quizBanks).forEach(([id, bank]) => {
+    const key = id.toLowerCase();
+
+    if (key.startsWith("psycho")) {
+        bank.subject = "Psychologie";
+    } else if (key.startsWith("corpshumain")) {
+        bank.subject = "Corps humain";
+    } else {
+        bank.subject = bank.subject || "Autres";
+    }
+});
