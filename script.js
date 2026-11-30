@@ -500,6 +500,213 @@ psychologieAdo1: {
 
     ]
 },
+        
+psychoAdo21: {
+    title: "Psychologie - Adolescence - Les pôles (Test 1)",
+    description: "Questions théoriques et mises en situation sur le développement identitaire.",
+    questions: [{
+        question: "Quel est le pôle positif du développement identitaire à l'adolescence?",
+        choices: [
+            "La fidélité",
+            "L'identité",
+            "La confusion des rôles",
+            "Le fanatisme"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quel est le pôle négatif du développement identitaire à l'adolescence?",
+        choices: [
+            "La répudiation",
+            "Le fanatisme",
+            "La confusion des rôles",
+            "L'identité"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quelle force adaptative résulte de l'intégration des deux pôles?",
+        choices: [
+            "La fidélité",
+            "L'autonomie",
+            "L'identité",
+            "La répudiation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Quelle est la mésadaptation associée au développement identitaire à l'adolescence?",
+        choices: [
+            "La confusion des rôles",
+            "La répudiation",
+            "La fidélité",
+            "Le fanatisme"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Quelle est l'inadaptation associée au développement identitaire à l'adolescence?",
+        choices: [
+            "Le fanatisme",
+            "La répudiation",
+            "La confusion des rôles",
+            "La fidélité"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quelle caractéristique correspond au pôle positif?",
+        choices: [
+            "L'incapacité à faire des choix",
+            "Le rejet des personnes différentes de soi",
+            "La connaissance de ses croyances et de ses aspirations",
+            "L'incapacité à changer d'opinion"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quelle caractéristique correspond au pôle négatif?",
+        choices: [
+            "La difficulté à s'engager",
+            "La rigidité face à ses croyances",
+            "La loyauté envers ses valeurs",
+            "Le sentiment de supériorité"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Quel est un aspect constructif du pôle négatif?",
+        choices: [
+            "L'incapacité à changer d'opinion",
+            "Le rejet de l'altérité",
+            "La rigidité identitaire",
+            "La capacité à tolérer l'indécision"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Quelle caractéristique représente le mieux l'intégration des deux pôles?",
+        choices: [
+            "Avoir une identité forte et rigide",
+            "Avoir une identité forte, mais souple",
+            "Avoir une identité définie uniquement par les autres",
+            "Être incapable de s'engager"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Quelle caractéristique est associée au fanatisme?",
+        choices: [
+            "La capacité à se remettre en question",
+            "La tolérance de l'indécision",
+            "L'intolérance envers les opinions différentes",
+            "La difficulté à choisir une orientation professionnelle"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Quelle caractéristique est associée à la répudiation?",
+        choices: [
+            "Le développement d'une identité négative",
+            "La loyauté envers ses choix",
+            "La capacité à se redéfinir",
+            "La connaissance de ses aspirations"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Alexandre sait quelle profession il souhaite exercer et connaît ses valeurs et ses aspirations. Quel pôle cette situation illustre-t-elle principalement?",
+        choices: [
+            "Le fanatisme",
+            "La répudiation",
+            "La confusion des rôles",
+            "L'identité"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Sarah est incapable de choisir une orientation professionnelle. Elle éprouve de la difficulté à s'engager et se laisse diriger par les événements. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "La fidélité",
+            "La confusion des rôles",
+            "Le fanatisme",
+            "L'identité"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Thomas demeure loyal à ses valeurs, mais accepte que les autres aient des opinions différentes. Il est également capable de remettre ses croyances en question. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "La répudiation",
+            "Le fanatisme",
+            "La fidélité",
+            "La confusion des rôles"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Emma considère que ses valeurs sont supérieures à celles des autres. Elle refuse de considérer tout point de vue différent du sien. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "Le fanatisme",
+            "La fidélité",
+            "La confusion des rôles",
+            "La répudiation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Samuel rejette les personnes qui possèdent une identité bien définie, car elles lui rappellent sa propre confusion identitaire. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "L'identité",
+            "La fidélité",
+            "Le fanatisme",
+            "La répudiation"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }, {
+        question: "Léa ne sait pas encore quelle profession choisir, mais elle accepte cette incertitude et demeure ouverte à la possibilité de modifier son parcours. Quel aspect cette situation illustre-t-elle?",
+        choices: [
+            "La mésadaptation",
+            "Un aspect constructif du pôle négatif",
+            "L'inadaptation",
+            "La rigidité identitaire"
+        ],
+        correctAnswer: 1,
+        type: "radio"
+    }, {
+        question: "Olivier se définit principalement par ce qu'il ne veut pas être plutôt que par ses propres valeurs et aspirations. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "La fidélité",
+            "L'identité",
+            "La répudiation",
+            "Le fanatisme"
+        ],
+        correctAnswer: 2,
+        type: "radio"
+    }, {
+        question: "Camille possède des convictions bien définies, mais refuse catégoriquement de changer d'opinion, même lorsqu'elle est confrontée à de nouveaux arguments. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "Le fanatisme",
+            "La fidélité",
+            "La confusion des rôles",
+            "La répudiation"
+        ],
+        correctAnswer: 0,
+        type: "radio"
+    }, {
+        question: "Nathan éprouve un sentiment d'infériorité lié à sa confusion identitaire. Il repousse les autres, devient marginal et éprouve de la difficulté à établir des relations intimes et authentiques. Quel concept cette situation illustre-t-elle?",
+        choices: [
+            "La fidélité",
+            "Le fanatisme",
+            "L'identité",
+            "La répudiation"
+        ],
+        correctAnswer: 3,
+        type: "radio"
+    }]
+},
+
   corpsHumain181: {
     title: "Corps humain chapitre 8 - Test 1",
     description: "Premier test du chapitre 8",
