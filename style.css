@@ -1352,21 +1352,27 @@ body {
 
 .subject-card {
     width: 100%;
-    padding: 24px 20px;
+    min-height: 110px;
+    padding: 20px 22px;
     text-align: left;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
 }
 
 .subject-card strong {
-    display: block;
     font-size: 20px;
-    margin-bottom: 8px;
+    font-weight: 500;
+    margin: 0;
 }
 
 .subject-card small {
-    display: block;
-    font-size: 14px;
-    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+    color: #4878bd;
 }
 
 .subject-card:hover {
@@ -1375,7 +1381,10 @@ body {
 }
 
 /* Back to subjects button */
-
+.back-to-subjects {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
 .back-to-subjects {
     display: block;
     width: fit-content;
