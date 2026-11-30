@@ -79,7 +79,7 @@
     const quizSelection = document.getElementById("quiz-selection");
     const quizList = document.getElementById("quiz-list");
 
-
+    let selectedSubject = null;
     /* ========================================
        HELPERS
     ======================================== */
@@ -268,51 +268,125 @@
             selectedIndexes.every(index => correctIndexes.includes(index))
         );
     }
+        
+function renderQuizSelection() {
+    selectedQuizId = null;
+    completed = false;
+    topNavigation.style.display = "none";
 
+    quiz.replaceChildren();
+    quiz.style.display = "none";
 
-    function renderQuizSelection() {
-        selectedQuizId = null;
-        completed = false;
-        topNavigation.style.display = "none";
+    nextBtn.style.display = "none";
+    prevBtn.style.display = "none";
+    restartBtn.style.display = "none";
 
-        quiz.replaceChildren();
-        quiz.style.display = "none";
+    quizSelection.style.display = "block";
+    quizList.replaceChildren();
 
-        nextBtn.style.display = "none";
-        prevBtn.style.display = "none";
-        restartBtn.style.display = "none";
+    // Group quiz banks by subject
+    const groupedBanks = {};
 
-        quizSelection.style.display = "block";
-        quizList.replaceChildren();
+    Object.entries(quizBanks).forEach(([id, bank]) => {
+        const subject = bank.subject || "Autres";
 
-        Object.entries(quizBanks).forEach(([id, bank]) => {
+        if (!groupedBanks[subject]) {
+            groupedBanks[subject] = [];
+        }
+
+        groupedBanks[subject].push([id, bank]);
+    });
+
+    // Display the subject selection menu
+    if (selectedSubject === null) {
+
+        const heading = document.createElement("h2");
+        heading.textContent = "Choisissez une matière";
+        heading.className = "subject-heading";
+
+        quizList.appendChild(heading);
+
+        Object.entries(groupedBanks).forEach(([subject, banks]) => {
+
             const card = document.createElement("button");
 
             card.type = "button";
-            card.className = "quiz-selection-card";
+            card.className = "quiz-selection-card subject-card";
 
             const title = document.createElement("strong");
-            title.textContent = bank.title;
-
-            const description = document.createElement("span");
-            description.textContent = bank.description;
+            title.textContent = subject;
 
             const count = document.createElement("small");
-            count.textContent = `${bank.questions.length} questions`;
+            count.textContent = `${banks.length} questionnaires`;
 
-            card.append(title, description, count);
+            card.append(title, count);
 
             card.addEventListener("click", () => {
-                selectedQuizId = id;
-                quizSelection.style.display = "none";
-                quiz.style.display = "block";
-
-                initializeQuiz();
+                selectedSubject = subject;
+                renderQuizSelection();
             });
 
             quizList.appendChild(card);
         });
+
+        return;
     }
+
+    // Back to subjects button
+    const backButton = document.createElement("button");
+
+    backButton.type = "button";
+    backButton.className = "back-to-subjects";
+    backButton.textContent = "← Retour aux matières";
+
+    backButton.addEventListener("click", () => {
+        selectedSubject = null;
+        renderQuizSelection();
+    });
+
+    quizList.appendChild(backButton);
+
+    // Display selected subject name
+    const heading = document.createElement("h2");
+
+    heading.className = "subject-heading";
+    heading.textContent = selectedSubject;
+
+    quizList.appendChild(heading);
+
+    // Display only the quizzes in the selected subject
+    const banks = groupedBanks[selectedSubject] || [];
+
+    banks.forEach(([id, bank]) => {
+
+        const card = document.createElement("button");
+
+        card.type = "button";
+        card.className = "quiz-selection-card";
+
+        const title = document.createElement("strong");
+        title.textContent = bank.title;
+
+        const description = document.createElement("span");
+        description.textContent = bank.description;
+
+        const count = document.createElement("small");
+        count.textContent = `${bank.questions.length} questions`;
+
+        card.append(title, description, count);
+
+        card.addEventListener("click", () => {
+            selectedQuizId = id;
+
+            quizSelection.style.display = "none";
+            quiz.style.display = "block";
+
+            initializeQuiz();
+        });
+
+        quizList.appendChild(card);
+    });
+}
 
 
     /* ========================================
