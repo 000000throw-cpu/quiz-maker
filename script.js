@@ -1100,6 +1100,422 @@ psychoAdo24: {
     }]
 },
 
+psychoAdo25: {
+    title: "Psychologie - Adolescence - Impacts de la maladie (Test 1)",
+    description: "Questions théoriques et mises en situation sur les impacts de la maladie et les stratégies d'intervention.",
+    questions: [
+
+        // DÉVELOPPEMENT PUBERTAIRE
+
+        {
+            question: "Quel est un impact possible de la maladie sur le développement pubertaire de l'adolescent?",
+            choices: [
+                "Une augmentation de l'autonomie",
+                "Un retard pubertaire et de croissance",
+                "Une diminution du raisonnement moral",
+                "Une augmentation de l'intellectualisation"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Pourquoi la maladie peut-elle accentuer les inquiétudes de l'adolescent concernant sa normalité physique?",
+            choices: [
+                "Elle augmente son sentiment d'invincibilité.",
+                "Elle favorise son autonomie.",
+                "Elle accentue l'écart entre son développement physique et celui de ses pairs.",
+                "Elle améliore son image corporelle."
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Un adolescent malade éprouve de la difficulté à accepter son apparence physique et ressent un écart entre son moi idéal et la réalité de son corps. Quel aspect de son développement est principalement touché?",
+            choices: [
+                "Développement pubertaire",
+                "Développement cognitif",
+                "Développement social",
+                "Développement moral"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        }, {
+            question: "Quel comportement peut être associé aux impacts de la maladie sur le développement sexuel de l'adolescent?",
+            choices: [
+                "Une augmentation du rendement scolaire",
+                "Une plus grande capacité à se projeter dans l'avenir",
+                "Une augmentation de l'autonomie professionnelle",
+                "Des conduites de repli et d'évitement"
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        },
+
+        // DÉVELOPPEMENT COGNITIF
+
+        {
+            question: "Quel impact la maladie peut-elle avoir sur le niveau de scolarité de l'adolescent?",
+            choices: [
+                "Un niveau de scolarité supérieur à ce que son QI lui permettrait",
+                "Un niveau de scolarité inférieur à ce que son QI lui permettrait",
+                "Une augmentation systématique de son QI",
+                "Une diminution systématique de son QI"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Un adolescent malade éprouve de la difficulté à imaginer son avenir et la place qu'il occupera dans la société. Quel aspect de son développement est principalement touché?",
+            choices: [
+                "Développement pubertaire",
+                "Développement affectif",
+                "Développement cognitif",
+                "Développement sexuel"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Un adolescent croit que les complications de sa maladie ne peuvent pas lui arriver. Il ne respecte donc pas son traitement. Quel concept explique principalement son comportement?",
+            choices: [
+                "Sentiment d'invincibilité",
+                "Intellectualisation",
+                "Régression",
+                "Retournement contre soi"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        }, {
+            question: "Un adolescent souhaite tout connaître sur sa maladie, ses symptômes, ses traitements et ses complications. Quel mécanisme cette situation illustre-t-elle?",
+            choices: [
+                "Déni",
+                "Régression",
+                "Retournement contre soi",
+                "Intellectualisation"
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        },
+
+        // DÉVELOPPEMENT IDENTITAIRE
+
+        {
+            question: "Quel est un enjeu du développement identitaire chez l'adolescent malade?",
+            choices: [
+                "L'augmentation du sentiment d'invincibilité",
+                "L'intégration d'une image de soi comprenant un corps malade",
+                "La diminution du niveau de scolarité",
+                "L'augmentation de la dépendance envers ses amis"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Une adolescente doit revoir son choix de carrière en raison des limitations imposées par sa maladie. Selon les catégories du cours, quel aspect de son développement est touché?",
+            choices: [
+                "Développement pubertaire",
+                "Développement affectif",
+                "Développement identitaire",
+                "Développement social"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Un adolescent doit intégrer les conséquences de sa maladie dans ses projets de vie, notamment dans son projet de fonder une famille. Quel aspect de son développement est principalement concerné?",
+            choices: [
+                "Développement identitaire",
+                "Développement pubertaire",
+                "Développement cognitif",
+                "Développement affectif"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        },
+
+        // DÉVELOPPEMENT SOCIAL
+
+        {
+            question: "Pourquoi la maladie peut-elle favoriser l'isolement social chez l'adolescent?",
+            choices: [
+                "Elle augmente nécessairement son autonomie.",
+                "Elle améliore sa capacité à établir des relations.",
+                "Elle augmente son nombre d'activités avec ses pairs.",
+                "Elle peut limiter sa participation aux activités sociales."
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        }, {
+            question: "Quel impact la dépendance envers les parents peut-elle avoir sur le développement social de l'adolescent malade?",
+            choices: [
+                "Elle favorise la distanciation avec les parents.",
+                "Elle peut entraver l'établissement de relations sociales.",
+                "Elle augmente nécessairement le nombre d'amis.",
+                "Elle élimine le sentiment de rejet."
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Un adolescent malade présente un retard pubertaire qui accentue les différences physiques entre lui et ses pairs. Quelle conséquence sociale peut en découler?",
+            choices: [
+                "Une augmentation du sentiment d'appartenance",
+                "Une amélioration systématique de ses relations",
+                "Un repli sur soi ou un rejet par ses pairs",
+                "Une diminution de la dépendance envers ses parents"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Quelle préférence relationnelle peut être observée chez l'adolescent malade, selon la théorie du cours?",
+            choices: [
+                "Privilégier les relations avec un ou deux amis",
+                "Privilégier exclusivement les grands groupes",
+                "Établir uniquement des relations avec des adultes",
+                "Rechercher constamment de nouvelles relations"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        },
+
+        // DÉVELOPPEMENT AFFECTIF
+
+        {
+            question: "Un adolescent malade ne souhaite plus développer son autonomie et préfère que ses parents prennent en charge tous ses besoins. Quel mécanisme cette situation illustre-t-elle?",
+            choices: [
+                "Intellectualisation",
+                "Déni",
+                "Retournement contre soi",
+                "Régression"
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        }, {
+            question: "Une adolescente refuse de reconnaître la réalité de sa maladie malgré les informations fournies par son médecin. Quel mécanisme cette situation illustre-t-elle?",
+            choices: [
+                "Régression",
+                "Déni",
+                "Intellectualisation",
+                "Retournement contre soi"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Un adolescent dirige sa colère et sa haine contre la partie malade de son corps. Quel mécanisme cette situation illustre-t-elle?",
+            choices: [
+                "Déni",
+                "Régression",
+                "Retournement contre soi",
+                "Intellectualisation"
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Quel pourcentage d'adolescents malades est associé au développement de troubles anxieux dans les notes de cours?",
+            choices: [
+                "20 %",
+                "10 %",
+                "40 %",
+                "60 %"
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        }, {
+            question: "Un adolescent doit progressivement accepter que sa maladie ne guérira pas. Quel enjeu affectif cette situation illustre-t-elle?",
+            choices: [
+                "Le sentiment d'invincibilité",
+                "L'intégration sociale",
+                "Le retard pubertaire",
+                "Le deuil de la guérison"
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        },
+
+        // STRATÉGIES D'INTERVENTION ET DE COMMUNICATION
+
+        {
+            question: "Lors d'une intervention auprès d'un adolescent malade accompagné de ses parents, à qui l'infirmière devrait-elle s'adresser en premier?",
+            choices: [
+                "Aux parents",
+                "À l'adolescent",
+                "Au médecin traitant",
+                "À l'ensemble de la famille sans distinction"
+            ],
+            correctAnswer: 1,
+            type: "radio"
+        }, {
+            question: "Quelle intervention favorise l'autonomie de l'adolescent malade?",
+            choices: [
+                "Demander aux parents de prendre toutes les décisions.",
+                "Éviter de lui expliquer les soins qu'il reçoit.",
+                "Le soutenir afin qu'il prenne en charge sa maladie et les soins qu'elle requiert.",
+                "Limiter sa participation aux décisions concernant sa santé."
+            ],
+            correctAnswer: 2,
+            type: "radio"
+        }, {
+            question: "Un adolescent exprime de la colère, du désespoir et de l'angoisse concernant sa maladie. Quelle intervention est la plus appropriée?",
+            choices: [
+                "L'écouter avec empathie et lui permettre d'exprimer ses émotions.",
+                "Changer de sujet pour éviter les émotions négatives.",
+                "Lui demander de cesser de penser à sa maladie.",
+                "Minimiser ses inquiétudes pour le rassurer."
+            ],
+            correctAnswer: 0,
+            type: "radio"
+        }, {
+            question: "L'infirmière remarque un changement de comportement chez un adolescent malade. Quelle intervention correspond à son rôle selon les notes de cours?",
+            choices: [
+                "Ignorer le changement de comportement.",
+                "Attendre que les parents interviennent.",
+                "Éviter de discuter de ses inquiétudes.",
+                "Être attentive au changement et le référer au médecin traitant au besoin."
+            ],
+            correctAnswer: 3,
+            type: "radio"
+        }
+    ]
+},
+
+psychoAdo26: {
+    title: "Psychologie - Adolescence - Impacts de la maladie (Test 2)",
+    description: "Questions d'association sur les impacts de la maladie et les stratégies d'intervention.",
+    questions: [
+
+        // DÉVELOPPEMENT PUBERTAIRE
+
+        {
+            question: "Associez chaque mise en situation à l'impact de la maladie sur le développement pubertaire correspondant.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent constate que sa maturation physique est plus lente que celle de ses pairs.",
+                answer: "Retard pubertaire et de croissance"
+            }, {
+                prompt: "Une adolescente se demande si son développement physique est normal comparativement à celui des autres.",
+                answer: "Inquiétude face à la normalité"
+            }, {
+                prompt: "Un adolescent éprouve de la difficulté à accepter la différence entre son apparence souhaitée et son apparence réelle.",
+                answer: "Écart entre le moi idéal et la réalité"
+            }, {
+                prompt: "Une adolescente a l'impression de ne plus reconnaître son propre corps depuis l'apparition de sa maladie.",
+                answer: "Sentiment que son corps lui devient étranger"
+            }, {
+                prompt: "Un adolescent évite les situations liées à la sexualité en raison de ses inquiétudes.",
+                answer: "Conduites de repli et d'évitement"
+            }]
+        },
+
+        // DÉVELOPPEMENT COGNITIF
+
+        {
+            question: "Associez chaque mise en situation à l'impact de la maladie sur le développement cognitif correspondant.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent présente un retard scolaire malgré des capacités intellectuelles qui lui permettraient d'atteindre un niveau supérieur.",
+                answer: "Niveau de scolarité inférieur à son potentiel"
+            }, {
+                prompt: "Une adolescente éprouve de la difficulté à imaginer sa vie adulte et sa place dans la société.",
+                answer: "Difficulté à se projeter dans le futur"
+            }, {
+                prompt: "Un adolescent croit qu'il ne subira aucune complication et ne respecte pas son traitement.",
+                answer: "Sentiment d'invincibilité"
+            }, {
+                prompt: "Une adolescente cherche à tout connaître sur sa maladie et ses traitements.",
+                answer: "Intellectualisation"
+            }]
+        },
+
+        // DÉVELOPPEMENT IDENTITAIRE
+
+        {
+            question: "Associez chaque mise en situation à l'enjeu du développement identitaire correspondant.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent doit apprendre à se définir en tenant compte de la présence de sa maladie dans sa vie.",
+                answer: "Intégration d'une image d'un corps malade"
+            }, {
+                prompt: "Une adolescente doit revoir ses aspirations professionnelles en raison de ses limitations physiques.",
+                answer: "Conséquences sur le choix de carrière"
+            }, {
+                prompt: "Un adolescent s'interroge sur la possibilité d'avoir des enfants et de réaliser son projet familial.",
+                answer: "Conséquences sur la capacité à fonder une famille"
+            }]
+        },
+
+        // DÉVELOPPEMENT SOCIAL
+
+        {
+            question: "Associez chaque mise en situation à l'impact de la maladie sur le développement social correspondant.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent participe à moins d'activités avec ses amis en raison de sa maladie.",
+                answer: "Isolement social"
+            }, {
+                prompt: "Une adolescente doit constamment être accompagnée par ses parents, ce qui complique ses relations avec ses pairs.",
+                answer: "Dépendance envers les parents"
+            }, {
+                prompt: "Un adolescent est exclu de son groupe d'amis en raison des différences physiques causées par sa maladie.",
+                answer: "Rejet par les pairs"
+            }, {
+                prompt: "Une adolescente préfère entretenir des relations avec seulement deux amis proches.",
+                answer: "Préférence pour un ou deux amis"
+            }, {
+                prompt: "Un adolescent a l'impression que les autres portent un regard négatif sur lui en raison de sa maladie.",
+                answer: "Sentiment d'être jugé"
+            }, {
+                prompt: "Une adolescente développe une maturité plus tôt que ses pairs à travers ses expériences liées à la maladie.",
+                answer: "Maturité précoce"
+            }]
+        },
+
+        // DÉVELOPPEMENT AFFECTIF
+
+        {
+            question: "Associez chaque mise en situation à l'impact de la maladie sur le développement affectif correspondant.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent doit accepter progressivement qu'il ne retrouvera pas l'état de santé qu'il avait auparavant.",
+                answer: "Deuil de la guérison"
+            }, {
+                prompt: "Une adolescente ne souhaite plus être autonome et demande à ses parents de prendre en charge tous ses besoins.",
+                answer: "Régression"
+            }, {
+                prompt: "Un adolescent refuse de reconnaître la réalité de sa maladie.",
+                answer: "Déni"
+            }, {
+                prompt: "Une adolescente dirige sa haine contre la partie malade de son corps.",
+                answer: "Retournement contre soi"
+            }, {
+                prompt: "Un adolescent investit énormément de temps et d'énergie dans l'analyse et la compréhension de sa maladie.",
+                answer: "Intellectualisation"
+            }]
+        },
+
+        // STRATÉGIES D'INTERVENTION ET DE COMMUNICATION
+
+        {
+            question: "Associez chaque mise en situation à la stratégie d'intervention et de communication la plus appropriée.",
+            type: "dragdrop",
+            pairs: [{
+                prompt: "Un adolescent est accompagné de ses parents lors d'une consultation.",
+                answer: "S'adresser d'abord à l'adolescent, puis aux parents."
+            }, {
+                prompt: "Une adolescente souhaite apprendre à gérer elle-même ses traitements.",
+                answer: "Soutenir la prise en charge de sa maladie et de ses soins."
+            }, {
+                prompt: "Un adolescent souhaite discuter de ses inquiétudes en fin de soirée.",
+                answer: "Saisir le moment présent et être à l'écoute."
+            }, {
+                prompt: "Une adolescente présente un changement de comportement préoccupant.",
+                answer: "Être attentif au changement et la référer au médecin traitant au besoin."
+            }, {
+                prompt: "Un adolescent exprime de la colère et du désespoir.",
+                answer: "Permettre l'expression des émotions et faire preuve d'empathie."
+            }, {
+                prompt: "Une adolescente demeure silencieuse après avoir discuté de sa maladie.",
+                answer: "Respecter les périodes de silence."
+            }, {
+                prompt: "Un adolescent semble inquiet de l'évolution de sa maladie, mais n'aborde pas spontanément le sujet.",
+                answer: "Lui poser des questions sur ses craintes et ses inquiétudes."
+            }]
+        }
+    ]
+},
+
   corpsHumain181: {
     title: "Corps humain chapitre 8 - Test 1",
     description: "Premier test du chapitre 8",
