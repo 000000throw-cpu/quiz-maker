@@ -38,6 +38,113 @@
     ======================================== */
 
 const quizBanks = {
+    soinsInfirmiersEC21: {
+    subject: "Soins Infirmiers",
+    title: "Examen clinique #2 - Pouls 1",
+    description: "Localisez les pouls",
+    questions: [
+      {
+        question: "Nommez le A",
+        correctAnswer: ["Pouls temporale","Temporale"],
+        type: "checkboxes",
+      },      {
+        question: "Nommez le B",
+        correctAnswer: ["Pouls carotidienne","Carotidienne"],
+        type: "text",
+      },      {
+        question: "Nommez le C",
+        correctAnswer: ["Pouls apicale","Apicale"],
+        type: "text",
+      },      {
+        question: "Nommez le D",
+        correctAnswer: ["Pouls brachiale","Brachiale"],
+        type: "text",
+      },      {
+        question: "Nommez le E",
+        correctAnswer: ["Pouls radiale","Radiale"],
+        type: "text",
+      },      {
+        question: "Nommez le F",
+        correctAnswer: ["Pouls ulnaire","Ulnaire"],
+        type: "text",
+      },      {
+        question: "Nommez le G",
+        correctAnswer: ["Pouls fémorale","Fémorale"],
+        type: "text",
+      },      {
+        question: "Nommez le H",
+        correctAnswer: ["Pouls tibiale postérieure","Tibiale postérieure"],
+        type: "text",
+      },      {
+        question: "Nommez le I",
+        correctAnswer: ["Pouls pédieuse","Pédieuse"],
+        type: "text",
+      },{
+        question: "Nommez le J",
+        correctAnswer: ["Pouls poplitée","Poplitée"],
+        type: "text",
+      },
+      
+    ],
+  },
+    soinsInfirmiersEC22: {
+    subject: "Soins Infirmiers",
+    title: "Examen clinique #2 - Pouls 2",
+    description: "Questions qui suis-je sur l'utilite des pouls.",
+    questions: [
+      {
+        question: "Permet de prendre le pouls de l'enfant ; facile d'accès.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[0],
+        type: "radio",
+      },      {
+        question: "Permet de prendre le pouls d'une personne en état de choc physiologique ou en arrêt cardiaque; facile d'accès.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[1],
+        type: "radio",
+      },      {
+        question: "Permet d'entendre le pouls facilement au stéthoscope. Il est plus précis, surtout lorsque le rythme est irrégulier.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[2],
+        type: "radio",
+      },      {
+        question: "Pouls entendu lorsqu'on mesure la P.A. Permet d'évaluer l'état de la circulation dans l'avant-bras. Utile chez le nourrisson et le jeune enfant.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[3],
+        type: "radio",
+      },      {
+        question: "Sert normalement à prendre le pouls périphérique et à évaluer l'état circulatoire de la main; facile d'accès.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[4],
+        type: "radio",
+      },      {
+        question: "Sert à évaluer l'état de la circulation dans le bras; permet également d'effectuer le test d'Allen modifié pour évaluer l'efficacité de la circulation collatérale avant d'installer un cathéter dans l'artère radiale.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[5],
+        type: "radio",
+      },      {
+        question: "Permet de prendre le pouls pendant un choc physiologique ou un arrêt cardiaque lorsque les autres pouls ne peuvent être palpés; permet également d'évaluer la circulation dans les jambes.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[6],
+        type: "radio",
+      },      {
+        question: "Sert à évaluer l'état de la circulation du membre inférieur.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[7],
+        type: "radio",
+      },      {
+        question: "Permet d'évaluer l'état de la circulation dans le pied et le tiers inférieur de la jambe.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[8],
+        type: "radio",
+      },{
+        question: "Permet d'évaluer l'état de la circulation dans le pied.",
+        correctAnswer: ["Temporale", "Carotidienne", "Apicale", "Brachiale", "Radiale", "Ulnaire", "Fémorale", "Poplitée", "Tibiale postérieure", "Pédieuse"],
+        correctAnswer:[9],
+        type: "radio",
+      },
+    ],
+  },
   psychologieAdo1: {
     title: "Psychologie - Adolescence - Test 1",
     description: "Le développement physique et cognitif à l'adolescence.",
