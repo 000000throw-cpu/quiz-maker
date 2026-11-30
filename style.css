@@ -1403,3 +1403,54 @@ body {
     background-color: #e8f2ff;
     border-color: #93b8e8;
 }
+
+#quiz-selection-header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+#quiz-selection-header .subject-heading {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#quiz-selection-header .back-to-subjects {
+    align-self: flex-start;
+    margin: 0;
+}
+
+#quiz-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+#quiz-list .subject-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 110px;
+    height: auto;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#quiz-list .subject-card strong,
+#quiz-list .subject-card small {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    #quiz-list {
+        grid-template-columns: 1fr;
+    }
+}
