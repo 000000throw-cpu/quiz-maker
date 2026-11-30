@@ -15,7 +15,7 @@
     /* ========================================
        DOM ELEMENTS
     ======================================== */
-
+    const quizSelectionHeader = document.getElementById("quiz-selection-header");
     const quiz = document.getElementById("quiz");
     const nextBtn = document.getElementById("next");
     const prevBtn = document.getElementById("prev");
@@ -283,6 +283,7 @@ function renderQuizSelection() {
 
     quizSelection.style.display = "block";
     quizList.replaceChildren();
+    quizSelectionHeader.replaceChildren();
 
     // Group quiz banks by subject
     const groupedBanks = {};
@@ -304,7 +305,8 @@ function renderQuizSelection() {
         heading.textContent = "Choisissez une matière";
         heading.className = "subject-heading";
 
-        quizList.appendChild(heading);
+        quizSelectionHeader.appendChild(backButton);
+        quizSelectionHeader.appendChild(heading);
 
         Object.entries(groupedBanks).forEach(([subject, banks]) => {
 
@@ -352,7 +354,8 @@ function renderQuizSelection() {
     heading.className = "subject-heading";
     heading.textContent = selectedSubject;
 
-    quizList.appendChild(heading);
+    quizSelectionHeader.appendChild(backButton);
+    quizSelectionHeader.appendChild(heading);
 
     // Display only the quizzes in the selected subject
     const banks = groupedBanks[selectedSubject] || [];
