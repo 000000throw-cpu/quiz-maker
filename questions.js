@@ -145,6 +145,155 @@ const quizBanks = {
       },
     ],
   },
+    soinsInfirmiersEC23: {
+    subject: "Soins Infirmiers",
+    title: "Examen clinique #2 - Pouls 2",
+    description: "Questions qui suis-je sur l'utilite des pouls.",
+    questions: [
+      {
+        question:
+          "Quel est le bruit normal lors d’une auscultation pulmonaire?",
+        correctAnswer: "Murmure vésiculaire",
+        type: "text",
+      },
+      {
+        question:
+          "Quels sont les bruits anormaux lors d’une auscultation pulmonaire?",
+        correctAnswer: ["Ronchis", "Crépitants", "Sibilants"],
+        type: "text-multiple",
+      },
+      {
+        question:
+          "Quelle face faut-il commencer l'auscultation pulmonaire?",
+        correctAnswer: ["Face postérieure", "Postérieure"],
+        type: "text",
+      },
+      {
+        question:
+          "Quelles sont les étapes de l'évaluation abdominale?",
+        correctAnswer: ["Inspection", "Auscultation", "Percussion" , "Palpation"],
+        type: "text-multiple",
+      },
+            {
+        question:
+          "Quel est le bruit normal lors d’une auscultation abdominale?",
+        correctAnswer: ["Gargouillis", "Borborygmes"],
+        type: "text",
+      },
+      {
+        question:
+          "Quelle est la fréquence normale de bruits abdominaux?",
+        correctAnswer: ["5 à 35 fois/min", "5 à 35"],
+        type: "text",
+      },
+      {
+        question:
+          "Après combien de temps que l'absence de bruits intestinaux est confirmée?",
+        correctAnswer: ["2 minutes", "2 min"],
+        type: "text",
+      },
+      {
+        question:
+          "Quels sont les bruits normaux lors d’une percussion abdominale?",
+        correctAnswer: ["Tympanisme", "Matité"],
+        type: "text-multiple",
+      },
+      {
+        question: "Quel est la forme de cet abdomen?",
+        correctAnswer: ["Plat"],
+        type: "text",
+        image: "/images/abdo1.png",
+      },
+      {
+        question: "Quel est la forme de cet abdomen?",
+        correctAnswer: ["Concave","Scaphoïde"],
+        type: "text",
+        image: "/images/abdo2.png",
+      },
+      {
+        question: "Quel est la forme de cet abdomen?",
+        correctAnswer: ["Convexe", "Rond"],
+        type: "text",
+        image: "/images/abdo3.png",
+      },
+      {
+        question: "Quel est la forme de cet abdomen?",
+        correctAnswer: ["Protubérant"],
+        type: "text",
+        image: "/images/abdo4.png",
+      },
+      {
+        question: "Nommez les risques d'un IMC/tour de taille élevé",
+        correctAnswer: ["Maladie cardiovasculaire","Diabète","Hypertension arterielle","Certains formes de cancer" || "cancer"],
+        type: "text-multiple",
+      },
+      {
+            question: "Dans quelles situations une évaluation pulmonaire est-elle indiquée?",
+            choices: [
+                "Lors de la prise des signes vitaux de routine",
+                "Lors d'une diminution isolée de l'amplitude articulaire",
+                "Lors d'une complication respiratoire postopératoire",
+                "Lors de l'apparition d'une rougeur localisée au talon"
+            ],
+            correctAnswer: [0, 2],
+            type: "checkboxes"
+        }, {
+            question: "Une infirmière effectue sa tournée auprès de plusieurs patients. Quelles observations justifient une évaluation pulmonaire?",
+            choices: [
+                "Un patient présente une douleur au genou lors de la mobilisation",
+                "Un patient présente une toux persistante depuis ce matin",
+                "Un patient présente une diminution de l'acuité visuelle",
+                "Un patient devient essoufflé lors d'un déplacement habituellement bien toléré"
+            ],
+            correctAnswer: [1, 3],
+            type: "checkboxes"
+        }, {
+            question: "Quels changements dans l'état clinique d'un patient nécessitent une évaluation pulmonaire rapide?",
+            choices: [
+                "L'apparition d'une coloration bleutée des lèvres",
+                "L'apparition d'une difficulté respiratoire après un épisode d'étouffement",
+                "L'apparition d'une ecchymose localisée au site d'une injection",
+                "L'apparition d'une douleur localisée au poignet lors de sa mobilisation"
+            ],
+            correctAnswer: [0, 1],
+            type: "checkboxes"
+        },
+
+        // ÉVALUATION ABDOMINALE
+
+        {
+            question: "Lors de la collecte de données, quelles situations justifient une évaluation abdominale?",
+            choices: [
+                "Un patient présente une diminution de la force musculaire à la main droite",
+                "Un patient présente une absence de selles inhabituelle depuis plusieurs jours",
+                "Un patient revient d'une intervention chirurgicale abdominale",
+                "Un patient présente une rougeur persistante au niveau du sacrum"
+            ],
+            correctAnswer: [1, 2],
+            type: "checkboxes"
+        }, {
+            question: "Quelles manifestations rapportées par un patient nécessitent une évaluation abdominale?",
+            choices: [
+                "Une sensation de brûlure localisée au site d'une injection",
+                "Des douleurs intermittentes au ventre accompagnées de crampes",
+                "Une sensation de picotement aux extrémités des doigts",
+                "Des nausées persistantes depuis le dernier repas"
+            ],
+            correctAnswer: [1, 3],
+            type: "checkboxes"
+        }, {
+            question: "Une infirmière constate des changements dans l'état de santé de plusieurs patients. Lesquels justifient une évaluation abdominale?",
+            choices: [
+                "Un patient présente plusieurs épisodes de vomissements depuis son réveil",
+                "Un patient présente un œdème localisé à la cheville après une entorse",
+                "Un patient présente une augmentation inhabituelle de la fréquence de ses selles, qui sont liquides",
+                "Un patient présente une diminution de la sensibilité cutanée au niveau de l'avant-bras"
+            ],
+            correctAnswer: [0, 2],
+            type: "checkboxes"
+        }
+    ],
+  },
   psychologieAdo1: {
     title: "Psychologie - Adolescence - Test 1",
     description: "Le développement physique et cognitif à l'adolescence.",
