@@ -38,6 +38,102 @@
     ======================================== */
 
 const quizBanks = {
+     {
+  question: "Quelles sont les cinq étapes de la pharmacocinétique selon le modèle LADME?",
+  choices: [
+    "Libération, absorption, distribution, métabolisme et excrétion",
+    "Absorption, libération, distribution, métabolisme et excrétion",
+    "Libération, distribution, absorption, excrétion et métabolisme",
+    "Libération, absorption, métabolisme, distribution et excrétion"
+  ],
+  correctAnswer: 0,
+  type: "radio"
+},
+{
+  question: "Qu'est-ce que la libération?",
+  choices: [
+    "Le passage du médicament dans la circulation sanguine",
+    "La transformation chimique du médicament",
+    "La libération du principe actif de sa forme pharmaceutique",
+    "La répartition du médicament dans les tissus"
+  ],
+  correctAnswer: 2,
+  type: "radio"
+},
+{
+  question: "Quelle est la première étape de la pharmacocinétique selon le modèle LADME?",
+  choices: [
+    "Absorption",
+    "Libération",
+    "Distribution",
+    "Métabolisme"
+  ],
+  correctAnswer: 1,
+  type: "radio"
+},
+{
+  question: "Associez chaque étape de la pharmacocinétique à sa définition.",
+  type: "dragdrop",
+  pairs: [
+    {
+      prompt: "Libération du principe actif de sa forme pharmaceutique",
+      answer: "Libération"
+    },
+    {
+      prompt: "Passage du médicament vers la circulation sanguine",
+      answer: "Absorption"
+    },
+    {
+      prompt: "Répartition du médicament dans les tissus et les organes",
+      answer: "Distribution"
+    },
+    {
+      prompt: "Transformation chimique du médicament",
+      answer: "Métabolisme"
+    },
+    {
+      prompt: "Élimination du médicament ou de ses métabolites hors de l'organisme",
+      answer: "Excrétion"
+    }
+  ]
+},
+{
+  question: "Nommez les cinq étapes de la pharmacocinétique.",
+  correctAnswer: [
+    "Libération",
+    "Absorption",
+    "Distribution",
+    "Métabolisme",
+    "Excrétion"
+  ],
+  type: "text-multiple"
+},
+{
+  question: "Quels facteurs peuvent influencer la libération du principe actif d'un comprimé?",
+  choices: [
+    "L'enrobage du comprimé",
+    "La filtration glomérulaire",
+    "La forme pharmaceutique",
+    "La liaison aux protéines plasmatiques"
+  ],
+  correctAnswer: [0, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels processus peuvent intervenir lors de la libération du principe actif d'un comprimé classique?",
+  choices: [
+    "La filtration rénale",
+    "La désintégration du comprimé",
+    "La dissolution du principe actif",
+    "La liaison aux protéines plasmatiques"
+  ],
+  correctAnswer: [1, 2],
+  type: "checkboxes"
+},
+{
+  question: "La libération permet au {{principe actif}} de se dégager de sa {{forme pharmaceutique}} afin de devenir disponible pour l'{{absorption}}.",
+  type: "fill-blank"
+},
      ordonnance1: {
   subject: "Soins infirmiers",
   title: "Ordonnance et étiquette - Test 1",
