@@ -38,7 +38,274 @@
     ======================================== */
 
 const quizBanks = {
-     
+demarcheSoins1: {
+  subject: "Soins infirmiers",
+  title: "Démarche de soins - Test 1",
+  description: "Niveau facile : reconnaissance des étapes et des concepts.",
+  questions: [
+    {
+      question: "Qu'est-ce que la démarche de soins selon McGill?",
+      choices: [
+        "Un processus de diagnostic médical",
+        "Un processus systématique, dynamique et collaboratif visant à promouvoir la santé",
+        "Une méthode de classification des maladies",
+        "Un ensemble de traitements prescrits par le médecin"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Quel est l'objectif principal de la démarche de soins selon McGill?",
+      choices: [
+        "Éliminer tous les problèmes de santé",
+        "Prendre les décisions à la place de la personne",
+        "Assurer uniquement le confort physique",
+        "Promouvoir la santé et développer le potentiel de la personne et de sa famille"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Quelle est la première étape de la démarche de soins?",
+      choices: [
+        "Collecte de données",
+        "Planification",
+        "Intervention",
+        "Analyse et interprétation"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "À quelle étape l'infirmière détermine-t-elle les besoins, les problèmes et les forces de la personne?",
+      choices: [
+        "Collecte de données",
+        "Évaluation",
+        "Analyse et interprétation",
+        "Intervention"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "À quelle étape l'infirmière établit-elle les objectifs de soins?",
+      choices: [
+        "Évaluation",
+        "Planification",
+        "Collecte de données",
+        "Intervention"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "À quelle étape l'infirmière met-elle en œuvre les soins planifiés?",
+      choices: [
+        "Planification",
+        "Analyse et interprétation",
+        "Collecte de données",
+        "Intervention"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "À quelle étape l'infirmière vérifie-t-elle l'atteinte des objectifs de soins?",
+      choices: [
+        "Évaluation",
+        "Planification",
+        "Intervention",
+        "Collecte de données"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Avec qui l'infirmière établit-elle les objectifs de soins selon McGill?",
+      choices: [
+        "Uniquement avec le médecin",
+        "Uniquement avec les autres infirmières",
+        "Avec la personne et sa famille",
+        "Elle les établit seule"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Associez chaque étape de la démarche de soins à sa fonction.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Recueillir les renseignements concernant la personne et sa famille",
+          answer: "Collecte de données"
+        },
+        {
+          prompt: "Déterminer les besoins, les problèmes et les forces",
+          answer: "Analyse et interprétation"
+        },
+        {
+          prompt: "Établir les objectifs et choisir les interventions",
+          answer: "Planification"
+        },
+        {
+          prompt: "Mettre en œuvre les soins planifiés",
+          answer: "Intervention"
+        },
+        {
+          prompt: "Vérifier l'atteinte des objectifs",
+          answer: "Évaluation"
+        }
+      ]
+    },
+    {
+      question: "Associez chaque dimension de la collecte de données à sa définition.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "État de santé, manifestations et perception de la santé",
+          answer: "Situation de santé"
+        },
+        {
+          prompt: "Conséquences de la situation de santé sur la vie quotidienne",
+          answer: "Impacts"
+        },
+        {
+          prompt: "Efforts et stratégies pour faire face à la situation",
+          answer: "Coping"
+        },
+        {
+          prompt: "Milieu de vie, relations familiales et ressources disponibles",
+          answer: "Contextes familial et environnemental"
+        }
+      ]
+    }
+  ]
+},
+     demarcheSoins2: {
+  subject: "Soins infirmiers",
+  title: "Démarche de soins - Test 2",
+  description: "Niveau intermédiaire : compréhension et mémorisation.",
+  questions: [
+    {
+      question: "La démarche de soins selon McGill est un processus {{systématique}}, {{dynamique}} et {{collaboratif}} qui vise à promouvoir la santé de la personne et de sa famille.",
+      type: "fill-blank"
+    },
+    {
+      question: "Quels éléments caractérisent la démarche de soins selon McGill?",
+      choices: [
+        "La mobilisation des forces et des ressources de la personne",
+        "La détermination des objectifs uniquement par l'infirmière",
+        "La collaboration avec la personne et sa famille",
+        "Une attention exclusivement portée aux problèmes de santé"
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles activités appartiennent à la collecte de données?",
+      choices: [
+        "Déterminer les interventions à réaliser",
+        "Recueillir les manifestations de la maladie",
+        "Vérifier l'atteinte des objectifs de soins",
+        "Explorer les stratégies de coping de la personne"
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles activités appartiennent à l'analyse et à l'interprétation des données?",
+      choices: [
+        "Déterminer les besoins de la personne à partir des renseignements recueillis",
+        "Identifier les facteurs qui facilitent ou entravent le coping",
+        "Mettre en œuvre les interventions planifiées",
+        "Mesurer les résultats obtenus après les interventions"
+      ],
+      correctAnswer: [0, 1],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles activités appartiennent à la planification des soins?",
+      choices: [
+        "Recueillir les antécédents de santé",
+        "Vérifier les progrès réalisés après les interventions",
+        "Établir des objectifs en collaboration avec la personne",
+        "Choisir les interventions permettant d'atteindre les objectifs"
+      ],
+      correctAnswer: [2, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles activités appartiennent à l'évaluation des résultats?",
+      choices: [
+        "Vérifier l'efficacité des interventions",
+        "Déterminer les objectifs initiaux de soins",
+        "Vérifier si les objectifs ont été atteints",
+        "Effectuer l'enseignement initial à la personne"
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Associez chaque caractéristique de la démarche de soins à sa signification.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Suit des étapes structurées et organisées",
+          answer: "Systématique"
+        },
+        {
+          prompt: "Évolue selon les changements de la situation",
+          answer: "Dynamique"
+        },
+        {
+          prompt: "Repose sur un partenariat avec la personne et sa famille",
+          answer: "Collaborative"
+        },
+        {
+          prompt: "Est adaptée à la situation unique de la personne",
+          answer: "Individualisée"
+        },
+        {
+          prompt: "Favorise l'acquisition de connaissances et d'habiletés",
+          answer: "Éducative"
+        },
+        {
+          prompt: "Nécessite une réévaluation régulière",
+          answer: "Continue"
+        },
+        {
+          prompt: "Mobilise les capacités et les ressources existantes",
+          answer: "Centrée sur les forces"
+        }
+      ]
+    },
+    {
+      question: "Nommez les quatre dimensions à explorer lors de la collecte de données selon McGill.",
+      correctAnswer: [
+        "Situation de santé",
+        "Impacts",
+        "Coping",
+        "Contextes familial et environnemental"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les cinq catégories de facteurs influençant le coping de la personne et de sa famille.",
+      correctAnswer: [
+        "Forces",
+        "Croyances",
+        "Motivation",
+        "Readiness",
+        "Défis"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Complétez les étapes de la démarche de soins dans l'ordre : {{collecte de données}}, {{analyse et interprétation|analyse et interprétation des données}}, {{planification|planification des soins}}, {{intervention|exécution des interventions}} et {{évaluation|évaluation des résultats}}.",
+      type: "fill-blank"
+    }
+  ]
+},
 mcgill1: {
   subject: "Soins infirmiers",
   title: "Modèle McGill - Test 1",
