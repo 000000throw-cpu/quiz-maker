@@ -38,101 +38,277 @@
     ======================================== */
 
 const quizBanks = {
-     {
-  question: "Quelles sont les cinq étapes de la pharmacocinétique selon le modèle LADME?",
-  choices: [
-    "Libération, absorption, distribution, métabolisme et excrétion",
-    "Absorption, libération, distribution, métabolisme et excrétion",
-    "Libération, distribution, absorption, excrétion et métabolisme",
-    "Libération, absorption, métabolisme, distribution et excrétion"
-  ],
-  correctAnswer: 0,
-  type: "radio"
-},
-{
-  question: "Qu'est-ce que la libération?",
-  choices: [
-    "Le passage du médicament dans la circulation sanguine",
-    "La transformation chimique du médicament",
-    "La libération du principe actif de sa forme pharmaceutique",
-    "La répartition du médicament dans les tissus"
-  ],
-  correctAnswer: 2,
-  type: "radio"
-},
-{
-  question: "Quelle est la première étape de la pharmacocinétique selon le modèle LADME?",
-  choices: [
-    "Absorption",
-    "Libération",
-    "Distribution",
-    "Métabolisme"
-  ],
-  correctAnswer: 1,
-  type: "radio"
-},
-{
-  question: "Associez chaque étape de la pharmacocinétique à sa définition.",
-  type: "dragdrop",
-  pairs: [
+     pharmacocinetique1: {
+  subject: "Soins infirmiers",
+  title: "Pharmacocinétique - Test 1",
+  description: "Niveau facile : reconnaissance des définitions et des étapes du modèle LADME.",
+  questions: [
     {
-      prompt: "Libération du principe actif de sa forme pharmaceutique",
-      answer: "Libération"
+      question: "Qu'est-ce que la pharmacocinétique?",
+      choices: [
+        "L'étude des effets thérapeutiques des médicaments",
+        "L'étude du devenir du médicament dans l'organisme",
+        "L'étude des mécanismes d'action des médicaments",
+        "L'étude des effets indésirables des médicaments"
+      ],
+      correctAnswer: 1,
+      type: "radio"
     },
     {
-      prompt: "Passage du médicament vers la circulation sanguine",
-      answer: "Absorption"
+      question: "Quelles sont les cinq étapes de la pharmacocinétique?",
+      choices: [
+        "Absorption, libération, distribution, métabolisme et excrétion",
+        "Libération, distribution, absorption, métabolisme et excrétion",
+        "Libération, absorption, métabolisme, distribution et excrétion",
+        "Libération, absorption, distribution, métabolisme et excrétion"
+      ],
+      correctAnswer: 3,
+      type: "radio"
     },
     {
-      prompt: "Répartition du médicament dans les tissus et les organes",
-      answer: "Distribution"
+      question: "Qu'est-ce que la libération?",
+      choices: [
+        "La libération du principe actif de sa forme pharmaceutique",
+        "Le passage du médicament dans la circulation sanguine",
+        "La transformation chimique du médicament",
+        "La répartition du médicament dans les tissus"
+      ],
+      correctAnswer: 0,
+      type: "radio"
     },
     {
-      prompt: "Transformation chimique du médicament",
-      answer: "Métabolisme"
+      question: "Qu'est-ce que l'absorption?",
+      choices: [
+        "La dissolution du principe actif",
+        "La transformation du médicament en métabolites",
+        "Le passage du médicament de son site d'administration vers la circulation sanguine",
+        "La répartition du médicament dans les organes"
+      ],
+      correctAnswer: 2,
+      type: "radio"
     },
     {
-      prompt: "Élimination du médicament ou de ses métabolites hors de l'organisme",
-      answer: "Excrétion"
+      question: "Qu'est-ce que la distribution?",
+      choices: [
+        "La transformation chimique du médicament",
+        "La répartition du médicament dans les tissus et les organes",
+        "La libération du principe actif",
+        "L'élimination du médicament dans les urines"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Qu'est-ce que le métabolisme?",
+      choices: [
+        "La dissolution du principe actif",
+        "Le passage du médicament dans le sang",
+        "La répartition du médicament dans les tissus",
+        "La transformation chimique du médicament par l'organisme"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Qu'est-ce que l'excrétion?",
+      choices: [
+        "L'élimination du médicament ou de ses métabolites hors de l'organisme",
+        "La transformation du médicament par les enzymes",
+        "La liaison du médicament aux protéines plasmatiques",
+        "Le passage du médicament vers la circulation sanguine"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Quels sont les principaux organes responsables du métabolisme et de l'excrétion de nombreux médicaments, respectivement?",
+      choices: [
+        "Les reins et le foie",
+        "L'estomac et les intestins",
+        "Le foie et les reins",
+        "Les poumons et le pancréas"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Associez chaque étape de la pharmacocinétique à sa définition.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Libération du principe actif de sa forme pharmaceutique",
+          answer: "Libération"
+        },
+        {
+          prompt: "Passage du médicament de son site d'administration vers la circulation sanguine",
+          answer: "Absorption"
+        },
+        {
+          prompt: "Répartition du médicament dans les tissus et les organes",
+          answer: "Distribution"
+        },
+        {
+          prompt: "Transformation chimique du médicament",
+          answer: "Métabolisme"
+        },
+        {
+          prompt: "Élimination du médicament ou de ses métabolites hors de l'organisme",
+          answer: "Excrétion"
+        }
+      ]
+    },
+    {
+      question: "Associez chaque principe pharmacocinétique à sa définition.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Fraction de la dose administrée qui atteint la circulation systémique sous forme inchangée",
+          answer: "Biodisponibilité"
+        },
+        {
+          prompt: "Temps nécessaire pour que la concentration plasmatique du médicament diminue de moitié",
+          answer: "Demi-vie"
+        },
+        {
+          prompt: "Métabolisation du médicament par le foie avant son arrivée dans la circulation systémique",
+          answer: "Effet de premier passage hépatique"
+        },
+        {
+          prompt: "Concentration plasmatique maximale atteinte par le médicament",
+          answer: "Pic de concentration"
+        }
+      ]
     }
   ]
 },
-{
-  question: "Nommez les cinq étapes de la pharmacocinétique.",
-  correctAnswer: [
-    "Libération",
-    "Absorption",
-    "Distribution",
-    "Métabolisme",
-    "Excrétion"
-  ],
-  type: "text-multiple"
-},
-{
-  question: "Quels facteurs peuvent influencer la libération du principe actif d'un comprimé?",
-  choices: [
-    "L'enrobage du comprimé",
-    "La filtration glomérulaire",
-    "La forme pharmaceutique",
-    "La liaison aux protéines plasmatiques"
-  ],
-  correctAnswer: [0, 2],
-  type: "checkboxes"
-},
-{
-  question: "Quels processus peuvent intervenir lors de la libération du principe actif d'un comprimé classique?",
-  choices: [
-    "La filtration rénale",
-    "La désintégration du comprimé",
-    "La dissolution du principe actif",
-    "La liaison aux protéines plasmatiques"
-  ],
-  correctAnswer: [1, 2],
-  type: "checkboxes"
-},
-{
-  question: "La libération permet au {{principe actif}} de se dégager de sa {{forme pharmaceutique}} afin de devenir disponible pour l'{{absorption}}.",
-  type: "fill-blank"
+     pharmacocinetique2: {
+  subject: "Soins infirmiers",
+  title: "Pharmacocinétique - Test 2",
+  description: "Niveau intermédiaire : mémorisation, mécanismes et facteurs d'influence.",
+  questions: [
+    {
+      question: "La pharmacocinétique est l'étude du {{devenir}} du {{médicament}} dans l'{{organisme|corps}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Nommez les cinq étapes de la pharmacocinétique.",
+      correctAnswer: [
+        "Libération",
+        "Absorption",
+        "Distribution",
+        "Métabolisme",
+        "Excrétion"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Quels processus peuvent intervenir lors de la libération du principe actif d'un comprimé classique?",
+      choices: [
+        "La désintégration du comprimé",
+        "La filtration glomérulaire",
+        "La dissolution du principe actif",
+        "La liaison aux protéines plasmatiques"
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs peuvent influencer la libération du principe actif d'un médicament?",
+      choices: [
+        "La fonction rénale",
+        "La forme pharmaceutique",
+        "La concentration d'albumine dans le sang",
+        "L'enrobage du comprimé"
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs peuvent influencer l'absorption d'un médicament administré par voie orale?",
+      choices: [
+        "La présence d'aliments dans le tube digestif",
+        "La motilité gastro-intestinale",
+        "La filtration glomérulaire",
+        "La liaison du médicament aux protéines plasmatiques après son absorption"
+      ],
+      correctAnswer: [0, 1],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs influencent principalement la distribution d'un médicament?",
+      choices: [
+        "L'enrobage du comprimé",
+        "La dissolution du principe actif dans l'estomac",
+        "La vascularisation des tissus",
+        "La liaison aux protéines plasmatiques"
+      ],
+      correctAnswer: [2, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs peuvent influencer le métabolisme hépatique d'un médicament?",
+      choices: [
+        "La fonction hépatique",
+        "La couleur du comprimé",
+        "L'activité des enzymes hépatiques",
+        "La quantité de comprimés dans le contenant"
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs peuvent influencer directement l'excrétion rénale d'un médicament?",
+      choices: [
+        "L'enrobage du comprimé",
+        "La filtration glomérulaire",
+        "La désintégration du comprimé",
+        "La perfusion rénale"
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels énoncés concernant la biodisponibilité sont exacts?",
+      choices: [
+        "Elle est de 100 % lors d'une administration intraveineuse.",
+        "Elle est toujours de 100 % lors d'une administration orale.",
+        "Elle représente le temps nécessaire pour diminuer la concentration du médicament de moitié.",
+        "Elle peut être diminuée par l'effet de premier passage hépatique."
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Associez chaque situation à sa conséquence pharmacocinétique possible.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Présence d'un enrobage conçu pour retarder la mise à disposition du principe actif",
+          answer: "Retard de la libération"
+        },
+        {
+          prompt: "Ralentissement de la vidange gastrique",
+          answer: "Retard de l'absorption intestinale"
+        },
+        {
+          prompt: "Diminution du débit sanguin vers un tissu",
+          answer: "Ralentissement de la distribution vers ce tissu"
+        },
+        {
+          prompt: "Diminution de l'activité des enzymes responsables de la biotransformation",
+          answer: "Ralentissement du métabolisme"
+        },
+        {
+          prompt: "Diminution de la filtration glomérulaire",
+          answer: "Diminution possible de l'excrétion rénale"
+        },
+        {
+          prompt: "Métabolisation importante avant l'arrivée dans la circulation systémique",
+          answer: "Diminution de la biodisponibilité"
+        }
+      ]
+    }
+  ]
 },
      ordonnance1: {
   subject: "Soins infirmiers",
