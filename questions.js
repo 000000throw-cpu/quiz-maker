@@ -38,6 +38,340 @@
     ======================================== */
 
 const quizBanks = {
+     
+mcgill1: {
+  subject: "Soins infirmiers",
+  title: "Modèle McGill - Test 1",
+  description: "Niveau facile : reconnaissance des concepts.",
+  questions: [
+    {
+      question: "Qu'est-ce qu'un modèle conceptuel?",
+      choices: [
+        "Un outil de diagnostic médical",
+        "Un cadre de référence théorique qui guide la pratique infirmière",
+        "Une méthode de classification des maladies",
+        "Un ensemble de techniques de soins"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Dans quel paradigme professionnel s'inscrit le modèle McGill?",
+      choices: [
+        "La catégorisation",
+        "La transformation",
+        "L'intégration",
+        "La spécialisation"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Quels sont les quatre concepts du métaparadigme professionnel?",
+      choices: [
+        "Personne, santé, environnement et soins",
+        "Personne, maladie, traitement et autonomie",
+        "Santé, coping, apprentissage et développement",
+        "Personne, famille, forces et ressources"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Selon le modèle McGill, comment définit-on la santé?",
+      choices: [
+        "L'absence complète de maladie",
+        "Le fonctionnement normal des organes",
+        "La capacité de vivre sans assistance",
+        "Un processus dynamique d'apprentissage et de développement"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Selon McGill, qui constitue l'unité de soins?",
+      choices: [
+        "La personne uniquement",
+        "La personne et sa famille",
+        "La famille uniquement",
+        "L'équipe interprofessionnelle"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Qu'est-ce que le coping?",
+      choices: [
+        "L'ensemble des symptômes d'une maladie",
+        "La capacité de diagnostiquer un problème",
+        "Les efforts déployés pour faire face à une situation difficile",
+        "L'élimination complète des stresseurs"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Quel est l'objectif principal des soins selon McGill?",
+      choices: [
+        "Promouvoir la santé et développer le potentiel de la personne et de sa famille",
+        "Éliminer toute forme de dépendance",
+        "Prendre les décisions à la place de la personne",
+        "Se concentrer uniquement sur les problèmes physiques"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Sur quoi repose principalement la relation entre l'infirmière et la personne/famille?",
+      choices: [
+        "L'autorité",
+        "La dépendance",
+        "L'obéissance",
+        "La collaboration"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Associez chaque notion à sa définition.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Cadre théorique qui guide la pratique infirmière",
+          answer: "Modèle conceptuel"
+        },
+        {
+          prompt: "Vision générale de la discipline infirmière",
+          answer: "Paradigme professionnel"
+        },
+        {
+          prompt: "Ensemble des quatre concepts fondamentaux de la discipline",
+          answer: "Métaparadigme professionnel"
+        }
+      ]
+    },
+    {
+      question: "Associez chaque dimension de la collecte de données à sa description.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Problèmes de santé, manifestations et perception de la santé",
+          answer: "Situation de santé"
+        },
+        {
+          prompt: "Conséquences de la situation sur la vie quotidienne",
+          answer: "Impacts"
+        },
+        {
+          prompt: "Stratégies utilisées pour faire face à la situation",
+          answer: "Coping"
+        },
+        {
+          prompt: "Relations familiales, milieu de vie et ressources disponibles",
+          answer: "Contextes familial et environnemental"
+        }
+      ]
+    }
+  ]
+},
+
+mcgill2: {
+  subject: "Soins infirmiers",
+  title: "Modèle McGill - Test 2",
+  description: "Niveau intermédiaire : mémorisation des concepts et des rôles.",
+  questions: [
+    {
+      question: "Le modèle McGill s'inscrit dans le paradigme de l'{{intégration}}. L'infirmière agit principalement {{avec}} la personne plutôt qu'à sa place.",
+      type: "fill-blank"
+    },
+    {
+      question: "Quels énoncés correspondent au modèle McGill?",
+      choices: [
+        "La personne et sa famille possèdent des forces et des ressources.",
+        "La santé correspond uniquement à l'absence de maladie.",
+        "L'apprentissage favorise le développement de la santé.",
+        "L'infirmière doit déterminer seule les objectifs de soins."
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Associez chaque concept du métaparadigme à sa définition selon McGill.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Unité de soins possédant des forces et un potentiel de développement",
+          answer: "Personne"
+        },
+        {
+          prompt: "Processus dynamique d'apprentissage et de développement",
+          answer: "Santé"
+        },
+        {
+          prompt: "Contexte dans lequel la personne évolue, interagit et apprend",
+          answer: "Environnement"
+        },
+        {
+          prompt: "Processus de collaboration favorisant la santé",
+          answer: "Soins"
+        }
+      ]
+    },
+    {
+      question: "Associez chaque rôle de l'infirmière à sa fonction.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Travaille en partenariat avec la personne et sa famille",
+          answer: "Collaboratrice"
+        },
+        {
+          prompt: "Facilite l'accès aux ressources et crée des conditions favorables à l'apprentissage",
+          answer: "Facilitatrice"
+        },
+        {
+          prompt: "Encourage et accompagne la personne dans l'atteinte de ses objectifs",
+          answer: "Coach"
+        },
+        {
+          prompt: "Utilise ses connaissances et son jugement clinique",
+          answer: "Experte"
+        },
+        {
+          prompt: "Démontre des comportements et des attitudes que la personne peut reproduire",
+          answer: "Modèle de rôle"
+        },
+        {
+          prompt: "Prodigue des soins répondant aux besoins de la personne",
+          answer: "Soignante"
+        }
+      ]
+    },
+    {
+      question: "Quels éléments font partie de la collecte de données selon McGill?",
+      choices: [
+        "Les stratégies d'adaptation de la personne",
+        "Uniquement les manifestations physiques de la maladie",
+        "Les conséquences de la situation de santé sur la famille",
+        "Uniquement les interventions prescrites par le médecin"
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Je représente les capacités, les qualités et les habiletés sur lesquelles la personne peut s'appuyer pour faire face à une situation. Qui suis-je?",
+      correctAnswer: ["Forces", "Les forces"],
+      type: "text"
+    },
+    {
+      question: "Je représente les efforts cognitifs et comportementaux déployés par la personne pour faire face à une situation difficile. Qui suis-je?",
+      correctAnswer: ["Coping", "Le coping"],
+      type: "text"
+    },
+    {
+      question: "Les facteurs influençant le coping comprennent les {{forces}}, les {{croyances}}, la {{motivation}}, la disposition à s'engager ({{readiness}}) et les {{défis|stresseurs}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Une infirmière demande à un patient ce qu'il fait habituellement lorsqu'il se sent anxieux. Quelle dimension de la collecte de données explore-t-elle?",
+      correctAnswer: ["Coping", "Le coping"],
+      type: "text"
+    },
+    {
+      question: "Une infirmière demande à une patiente comment sa maladie affecte son sommeil, ses loisirs et ses activités quotidiennes. Quelle dimension explore-t-elle?",
+      correctAnswer: ["Impacts", "Les impacts"],
+      type: "text"
+    }
+  ]
+},
+
+mcgill3: {
+  subject: "Soins infirmiers",
+  title: "Modèle McGill - Test 3",
+  description: "Niveau difficile : rappel actif et application clinique.",
+  questions: [
+    {
+      question: "Nommez les quatre concepts du métaparadigme professionnel.",
+      correctAnswer: [
+        "Personne",
+        "Santé",
+        "Environnement",
+        "Soins"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les trois grands paradigmes professionnels de la discipline infirmière.",
+      correctAnswer: [
+        "Catégorisation",
+        "Intégration",
+        "Transformation"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les six rôles de l'infirmière selon le modèle McGill.",
+      correctAnswer: [
+        "Collaboratrice",
+        "Facilitatrice",
+        "Coach",
+        "Experte",
+        "Modèle de rôle",
+        "Soignante"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les quatre dimensions à explorer lors de la collecte de données selon McGill.",
+      correctAnswer: [
+        "Situation de santé",
+        "Impacts",
+        "Coping",
+        "Contextes familial et environnemental"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les cinq catégories de facteurs influençant le coping de la personne et de sa famille.",
+      correctAnswer: [
+        "Forces",
+        "Croyances",
+        "Motivation",
+        "Readiness",
+        "Défis"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Nommez les cinq étapes générales de la démarche de soins.",
+      correctAnswer: [
+        "Collecte de données",
+        "Analyse et interprétation",
+        "Planification",
+        "Intervention",
+        "Évaluation"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Complétez les définitions. Le {{métaparadigme professionnel|métaparadigme}} représente les concepts fondamentaux de la discipline infirmière. Le {{paradigme professionnel|paradigme}} représente sa vision générale. Le {{modèle conceptuel}} constitue un cadre de référence théorique qui guide la pratique infirmière.",
+      type: "fill-blank"
+    },
+    {
+      question: "Identifiez les rôles de l'infirmière. Lorsqu'elle établit des objectifs conjointement avec la personne, elle agit comme {{collaboratrice}}. Lorsqu'elle mobilise les ressources nécessaires à l'apprentissage, elle agit comme {{facilitatrice}}. Lorsqu'elle encourage la personne à persévérer malgré ses difficultés, elle agit comme {{coach}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Identifiez les rôles de l'infirmière. Lorsqu'elle utilise son jugement clinique pour interpréter des manifestations, elle agit comme {{experte}}. Lorsqu'elle démontre un comportement que la personne peut reproduire, elle agit comme {{modèle de rôle}}. Lorsqu'elle prodigue des soins d'hygiène et de confort, elle agit comme {{soignante}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Une résidente en CHSLD vit difficilement la détérioration de l'état de santé de son mari. Identifiez les dimensions explorées par les questions suivantes. « Comment percevez-vous votre état de santé actuellement? » : {{situation de santé}}. « Quelles sont les conséquences de cette situation sur votre sommeil? » : {{impacts|impact}}. « Que faites-vous pour diminuer votre anxiété? » : {{coping}}. « Quelles personnes sont disponibles pour vous soutenir? » : {{contextes familial et environnemental|contexte familial et environnemental}}.",
+      type: "fill-blank"
+    }
+  ]
+},
+
     soinsInfirmiersEC21: {
     subject: "Soins Infirmiers",
     title: "Examen clinique #2 - Pouls 1",
