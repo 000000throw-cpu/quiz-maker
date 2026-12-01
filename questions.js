@@ -259,11 +259,6 @@ mcgill2: {
       type: "checkboxes"
     },
     {
-      question: "Je représente les capacités, les qualités et les habiletés sur lesquelles la personne peut s'appuyer pour faire face à une situation. Qui suis-je?",
-      correctAnswer: ["Forces", "Les forces"],
-      type: "text"
-    },
-    {
       question: "Je représente les efforts cognitifs et comportementaux déployés par la personne pour faire face à une situation difficile. Qui suis-je?",
       correctAnswer: ["Coping", "Le coping"],
       type: "text"
