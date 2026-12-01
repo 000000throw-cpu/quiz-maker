@@ -264,10 +264,6 @@ mcgill2: {
       type: "text"
     },
     {
-      question: "Les facteurs influençant le coping comprennent les {{forces}}, les {{croyances}}, la {{motivation}}, la disposition à s'engager ({{readiness}}) et les {{défis|stresseurs}}.",
-      type: "fill-blank"
-    },
-    {
       question: "Une infirmière demande à un patient ce qu'il fait habituellement lorsqu'il se sent anxieux. Quelle dimension de la collecte de données explore-t-elle?",
       correctAnswer: ["Coping", "Le coping"],
       type: "text"
