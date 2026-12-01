@@ -38,6 +38,284 @@
     ======================================== */
 
 const quizBanks = {
+     ordonnance1: {
+  subject: "Soins infirmiers",
+  title: "Ordonnance et étiquette - Test 1",
+  description: "Niveau facile : terminologie et abréviations.",
+  questions: [
+    {
+      question: "Que signifie l'abréviation PO dans une ordonnance?",
+      choices: [
+        "Par voie intraveineuse",
+        "Par voie orale",
+        "Par voie sous-cutanée",
+        "Par voie intramusculaire"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Que signifie l'abréviation PRN?",
+      choices: [
+        "Avant les repas",
+        "Au coucher",
+        "Tous les jours",
+        "Au besoin"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Que signifie l'abréviation BID?",
+      choices: [
+        "Deux fois par jour",
+        "Une fois par jour",
+        "Trois fois par jour",
+        "Toutes les deux heures"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Que signifie l'abréviation TID?",
+      choices: [
+        "Toutes les trois heures",
+        "Deux fois par jour",
+        "Trois fois par jour",
+        "Quatre fois par jour"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Que signifie l'abréviation QID?",
+      choices: [
+        "Toutes les quatre heures",
+        "Quatre fois par jour",
+        "Une fois par jour",
+        "Toutes les 24 heures"
+      ],
+      correctAnswer: 1,
+      type: "radio"
+    },
+    {
+      question: "Que signifie le terme STAT dans une ordonnance?",
+      choices: [
+        "Au besoin",
+        "Au coucher",
+        "Avant les repas",
+        "Immédiatement"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
+    {
+      question: "Sur une étiquette de médicament, que représente la mention 500 mg/comprimé?",
+      choices: [
+        "La quantité de médicament contenue dans chaque comprimé",
+        "Le nombre de comprimés dans le contenant",
+        "La dose quotidienne maximale",
+        "La fréquence d'administration"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Sur une étiquette pharmaceutique, que signifie DIN?",
+      choices: [
+        "Dose infirmière normalisée",
+        "Durée initiale nécessaire",
+        "Numéro d'identification du médicament",
+        "Dose intraveineuse nominale"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Associez chaque abréviation à sa voie d'administration.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "PO",
+          answer: "Orale"
+        },
+        {
+          prompt: "IV",
+          answer: "Intraveineuse"
+        },
+        {
+          prompt: "IM",
+          answer: "Intramusculaire"
+        },
+        {
+          prompt: "SC",
+          answer: "Sous-cutanée"
+        },
+        {
+          prompt: "SL",
+          answer: "Sublinguale"
+        },
+        {
+          prompt: "PR",
+          answer: "Rectale"
+        }
+      ]
+    },
+    {
+      question: "Associez chaque élément d'une ordonnance à sa signification.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "Quantité de médicament à administrer",
+          answer: "Dose"
+        },
+        {
+          prompt: "Nombre de fois où le médicament doit être administré",
+          answer: "Fréquence"
+        },
+        {
+          prompt: "Chemin par lequel le médicament est administré",
+          answer: "Voie d'administration"
+        },
+        {
+          prompt: "Période pendant laquelle le traitement doit être suivi",
+          answer: "Durée"
+        },
+        {
+          prompt: "Raison pour laquelle le médicament est administré",
+          answer: "Indication"
+        }
+      ]
+    }
+  ]
+},
+     ordonnance2: {
+  subject: "Soins infirmiers",
+  title: "Ordonnance et étiquette - Test 2",
+  description: "Niveau intermédiaire : décodage et interprétation.",
+  questions: [
+    {
+      question: "Associez chaque abréviation à sa signification.",
+      type: "dragdrop",
+      pairs: [
+        {
+          prompt: "BID",
+          answer: "Deux fois par jour"
+        },
+        {
+          prompt: "TID",
+          answer: "Trois fois par jour"
+        },
+        {
+          prompt: "QID",
+          answer: "Quatre fois par jour"
+        },
+        {
+          prompt: "PRN",
+          answer: "Au besoin"
+        },
+        {
+          prompt: "STAT",
+          answer: "Immédiatement"
+        },
+        {
+          prompt: "q4h",
+          answer: "Toutes les quatre heures"
+        },
+        {
+          prompt: "q6h",
+          answer: "Toutes les six heures"
+        },
+        {
+          prompt: "q8h",
+          answer: "Toutes les huit heures"
+        },
+        {
+          prompt: "q12h",
+          answer: "Toutes les douze heures"
+        }
+      ]
+    },
+    {
+      question: "Ordonnance : Acétaminophène 500 mg PO q6h PRN si douleur. Quels énoncés sont exacts?",
+      choices: [
+        "La dose prescrite est de 500 mg.",
+        "Le médicament doit être administré par voie intraveineuse.",
+        "Le médicament peut être administré au besoin pour soulager la douleur, en respectant un intervalle de six heures.",
+        "Le médicament doit obligatoirement être administré toutes les six heures."
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Ordonnance : Amoxicilline 500 mg PO TID pendant 7 jours. Quels énoncés sont exacts?",
+      choices: [
+        "Le médicament doit être administré deux fois par jour.",
+        "La dose prescrite est de 500 mg par administration.",
+        "La durée du traitement est de trois jours.",
+        "Le médicament doit être administré par voie orale."
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels renseignements permettent de vérifier la validité et l'identification d'une ordonnance?",
+      choices: [
+        "L'identification de la personne",
+        "Le numéro de chambre uniquement",
+        "La couleur du contenant du médicament",
+        "L'identification du prescripteur autorisé"
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels renseignements permettent de vérifier la traçabilité et la péremption d'un médicament?",
+      choices: [
+        "Le numéro de chambre du patient",
+        "Le numéro de lot",
+        "La date de péremption",
+        "Le nom de l'infirmière responsable"
+      ],
+      correctAnswer: [1, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Étiquette : Acétaminophène 325 mg/comprimé, contenant de 100 comprimés. Quels énoncés sont exacts?",
+      choices: [
+        "Chaque comprimé contient 325 mg d'acétaminophène.",
+        "La dose prescrite au patient est nécessairement de 325 mg.",
+        "Le contenant renferme 100 comprimés.",
+        "Chaque comprimé contient 100 mg d'acétaminophène."
+      ],
+      correctAnswer: [0, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Ordonnance : Furosémide 20 mg PO BID. Le nom du médicament est {{furosémide}}, la dose est de {{20 mg|20mg}}, la voie d'administration est {{orale|PO}} et la fréquence est de {{deux fois par jour|2 fois par jour}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Ordonnance : Amoxicilline 250 mg PO q8h pendant 10 jours. La dose est de {{250 mg|250mg}}, l'intervalle entre les administrations est de {{8 heures|8 h|8h}} et la durée du traitement est de {{10 jours|dix jours}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "Étiquette : Tylenol — Acétaminophène 500 mg/comprimé. Le nom commercial est {{Tylenol}}, le nom générique est {{acétaminophène}} et la teneur est de {{500 mg|500mg}} par comprimé.",
+      type: "fill-blank"
+    },
+    {
+      question: "Ordonnance : Acétaminophène 500 mg PO q6h PRN si douleur. Quelle est l'indication justifiant l'administration du médicament?",
+      correctAnswer: [
+        "Douleur",
+        "La douleur",
+        "Présence de douleur",
+        "Soulagement de la douleur"
+      ],
+      type: "text"
+    }
+  ]
+},
+     
 demarcheSoins1: {
   subject: "Soins infirmiers",
   title: "Démarche de soins - Test 1",
