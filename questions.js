@@ -38,6 +38,209 @@
     ======================================== */
 
 const quizBanks = {
+     preventionInfections1: {
+  subject: "Soins infirmiers",
+  title: "Prévention et contrôle des infections - Terminologie",
+  description: "Identifier les termes associés à la prévention et au contrôle des infections à partir de leurs définitions.",
+  questions: [
+    {
+      question: "Je fais partie de l'un des quatre grands types suivants : bactéries, virus, mycètes et parasites. Je suis susceptible de provoquer une infection. Qui suis-je?",
+      correctAnswer: [
+        "Agent pathogène",
+        "Agent infectieux",
+        "Agent pathogène infectieux"
+      ],
+      type: "text"
+    },
+    {
+      question: "Substance chimique applicable sur les tissus vivants qui tue les microbes ou les empêche de se développer ou de se multiplier. À distinguer des désinfectants utilisés sur les objets et les surfaces.",
+      correctAnswer: [
+        "Antiseptique",
+        "Un antiseptique"
+      ],
+      type: "text"
+    },
+    {
+      question: "Absence de microorganismes pathogènes.",
+      correctAnswer: [
+        "Asepsie",
+        "L'asepsie"
+      ],
+      type: "text"
+    },
+    {
+      question: "Regroupement de deux ou plusieurs bénéficiaires colonisés ou infectés par le même microorganisme, qui sont isolés physiquement des autres bénéficiaires non colonisés ou non infectés par ce microorganisme.",
+      correctAnswer: [
+        "Cohorte",
+        "Une cohorte"
+      ],
+      type: "text"
+    },
+    {
+      question: "Présence de microorganismes dans ou sur un hôte, qui se développent et se multiplient sans envahir les tissus ni altérer les cellules.",
+      correctAnswer: [
+        "Colonisation",
+        "La colonisation"
+      ],
+      type: "text"
+    },
+    {
+      question: "Présence d'agents infectieux sur les surfaces extérieures du corps, sur ou dans les vêtements, la literie, les instruments médicaux, les objets inanimés, l'eau ou les aliments. Ce terme s'applique aux objets comme aux êtres vivants.",
+      correctAnswer: [
+        "Contamination",
+        "La contamination"
+      ],
+      type: "text"
+    },
+    {
+      question: "Destruction de la plupart des microbes pathogènes par des procédés mécaniques, physiques ou chimiques.",
+      correctAnswer: [
+        "Désinfection",
+        "La désinfection"
+      ],
+      type: "text"
+    },
+    {
+      question: "Terme désignant les microorganismes qui résident normalement dans le corps et qui n'entraînent pas de maladie.",
+      correctAnswer: [
+        "Flore",
+        "La flore",
+        "Flore normale",
+        "Flore microbienne",
+        "Microbiote"
+      ],
+      type: "text"
+    },
+    {
+      question: "Personne qui souffre d'immunodéficience, c'est-à-dire d'une incapacité à produire une réponse immunologique adéquate en présence d'un antigène ou d'un agent.",
+      correctAnswer: [
+        "Immunosupprimé",
+        "Immunosupprimée",
+        "Immunodéprimé",
+        "Immunodéprimée",
+        "Personne immunosupprimée",
+        "Personne immunodéprimée"
+      ],
+      type: "text"
+    },
+    {
+      question: "Situation dans laquelle des agents pathogènes se multiplient dans un organisme. Lorsqu'ils occasionnent des manifestations cliniques, elle est dite symptomatique.",
+      correctAnswer: [
+        "Infection",
+        "L'infection"
+      ],
+      type: "text"
+    },
+    {
+      question: "Infection acquise à l'hôpital ou dans un autre établissement de santé.",
+      correctAnswer: [
+        "Infection nosocomiale",
+        "Une infection nosocomiale"
+      ],
+      type: "text"
+    },
+    {
+      question: "Procédure consistant à séparer les personnes infectées de celles qui ne le sont pas pendant la période de contagiosité d'une maladie donnée.",
+      correctAnswer: [
+        "Isolement",
+        "L'isolement"
+      ],
+      type: "text"
+    },
+    {
+      question: "Ensemble des signes et des symptômes présentés par une personne.",
+      correctAnswer: [
+        "Manifestations cliniques",
+        "Les manifestations cliniques"
+      ],
+      type: "text"
+    },
+    {
+      question: "Entité microscopique appartenant notamment aux bactéries, aux champignons microscopiques, aux virus ou à certains protozoaires. Ce terme tend à remplacer celui de microbe.",
+      correctAnswer: [
+        "Microorganisme",
+        "Micro-organisme",
+        "Microorganismes",
+        "Micro-organismes"
+      ],
+      type: "text"
+    },
+    {
+      question: "Mot provenant de « micro », qui signifie petit, et de « bios », qui signifie vie. Il possède le même sens que le terme microorganisme.",
+      correctAnswer: [
+        "Microbe",
+        "Un microbe"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quel est le sigle de la prévention et du contrôle des infections?",
+      correctAnswer: [
+        "PCI",
+        "P.C.I."
+      ],
+      type: "text"
+    },
+    {
+      question: "Personne colonisée par un microorganisme donné dans une ou plusieurs localisations, dont la culture est positive, mais qui ne présente aucun signe ni symptôme d'infection.",
+      correctAnswer: [
+        "Porteur",
+        "Porteuse",
+        "Porteur sain",
+        "Porteuse saine",
+        "Porteur asymptomatique",
+        "Porteuse asymptomatique"
+      ],
+      type: "text"
+    },
+    {
+      question: "Interventions visant à réduire le risque de transmission de microorganismes entre les bénéficiaires et les travailleurs de la santé.",
+      correctAnswer: [
+        "Précautions",
+        "Les précautions"
+      ],
+      type: "text"
+    },
+    {
+      question: "Phénomène par lequel des microbes deviennent insensibles à l'action de médicaments destinés à les combattre, notamment les antibiotiques.",
+      correctAnswer: [
+        "Résistance",
+        "La résistance",
+        "Résistance microbienne",
+        "Résistance aux antimicrobiens",
+        "Résistance aux antibiotiques",
+        "Antibiorésistance"
+      ],
+      type: "text"
+    },
+    {
+      question: "Donnée objective qui peut être observée ou mesurée, comme un œdème ou un pouls à 100 battements par minute.",
+      correctAnswer: [
+        "Signe",
+        "Un signe",
+        "Signe clinique"
+      ],
+      type: "text"
+    },
+    {
+      question: "Degré de résistance personnelle à une infection.",
+      correctAnswer: [
+        "Susceptibilité",
+        "La susceptibilité"
+      ],
+      type: "text"
+    },
+    {
+      question: "Donnée subjective ressentie et rapportée par le bénéficiaire, comme la douleur.",
+      correctAnswer: [
+        "Symptôme",
+        "Symptômes",
+        "Un symptôme"
+      ],
+      type: "text"
+    }
+  ]
+},
      pharmacocinetique1: {
   subject: "Soins infirmiers",
   title: "Pharmacocinétique - Test 1",
