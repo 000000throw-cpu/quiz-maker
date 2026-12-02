@@ -38,6 +38,304 @@
     ======================================== */
 
 const quizBanks = {
+     preventionInfections2: {
+  subject: "Soins infirmiers",
+  title: "Prévention et contrôle des infections - Microorganismes",
+  description: "Connaître les réservoirs, les portes de sortie, les modes de transmission, les portes d'entrée, les facteurs de risque, les équipements et les sites de culture.",
+  questions: [
+    // SARM - Plaie
+
+    {
+      question: "Quel est le réservoir du SARM dans le cas d'une infection cutanée avec écoulement?",
+      correctAnswer: [
+        "Plaie",
+        "La plaie",
+        "Une plaie"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelle est la porte de sortie du SARM lorsque son réservoir est une plaie?",
+      correctAnswer: [
+        "Écoulement de la plaie",
+        "L'écoulement de la plaie",
+        "Écoulement",
+        "Sécrétions de la plaie"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les modes de transmission du SARM lorsque son réservoir est une plaie?",
+      correctAnswer: [
+        "Contact direct et indirect",
+        "Contact indirect et direct",
+        "Contacts directs et indirects",
+        "Contact direct et contact indirect"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les trois portes d'entrée du SARM lorsque son réservoir est une plaie?",
+      correctAnswer: [
+        "Nez, bouche, plaie",
+        "Nez-bouche-plaie",
+        "Nez, bouche et plaie",
+        "Le nez, la bouche et la plaie"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelle classe de médicaments anti-inflammatoires constitue un facteur de risque du SARM selon les notes de cours?",
+      correctAnswer: [
+        "Corticostéroïde",
+        "Corticostéroïdes",
+        "Anti-inflammatoire corticostéroïde",
+        "Anti-inflammatoires corticostéroïdes",
+        "Corticoïdes"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les deux équipements de protection individuelle indiqués dans les notes de cours pour le SARM lorsque son réservoir est une plaie?",
+      correctAnswer: [
+        "Gants et blouse",
+        "Blouse et gants",
+        "Gants et jaquette",
+        "Jaquette et gants"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les sites de prélèvement pour la culture de dépistage du SARM indiqués dans les notes de cours?",
+      correctAnswer: [
+        "Nasal et ailes",
+        "Nez et ailes du nez",
+        "Narine et ailes du nez",
+        "Narines et ailes du nez",
+        "Prélèvement nasal et ailes du nez"
+      ],
+      type: "text"
+    },
+
+    // SARM - Système respiratoire
+
+    {
+      question: "Quel est le réservoir du SARM lorsque les portes de sortie comprennent la toux et les expectorations?",
+      correctAnswer: [
+        "Système respiratoire",
+        "Le système respiratoire",
+        "Appareil respiratoire",
+        "Voies respiratoires"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les trois portes de sortie du SARM lorsque son réservoir est le système respiratoire?",
+      correctAnswer: [
+        "Écoulement nasal, toux, expectoration",
+        "Écoulement nasal, toux et expectoration",
+        "Écoulements nasaux, toux et expectorations",
+        "Écoulement nasal, toux et expectorations"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les trois modes de transmission du SARM lorsque son réservoir est le système respiratoire, selon les notes de cours?",
+      correctAnswer: [
+        "Contact direct et indirect et gouttelettes",
+        "Contact direct, contact indirect et gouttelettes",
+        "Contact direct et indirect-gouttelettes",
+        "Contact direct, indirect et gouttelettes"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les trois portes d'entrée du SARM lorsque son réservoir est le système respiratoire?",
+      correctAnswer: [
+        "Nez, bouche, plaie",
+        "Nez-bouche-plaie",
+        "Nez, bouche et plaie",
+        "Le nez, la bouche et la plaie"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quel facteur de risque nutritionnel est associé au SARM?",
+      correctAnswer: [
+        "Malnutrition",
+        "La malnutrition",
+        "Dénutrition",
+        "La dénutrition"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les deux équipements de protection individuelle indiqués dans les notes de cours pour le SARM lorsque son réservoir est le système respiratoire?",
+      correctAnswer: [
+        "Gants et blouse",
+        "Blouse et gants",
+        "Gants et jaquette",
+        "Jaquette et gants"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les sites de prélèvement pour la culture de dépistage du SARM lorsque son réservoir est le système respiratoire, selon les notes de cours?",
+      correctAnswer: [
+        "Nasal et ailes",
+        "Nez et ailes du nez",
+        "Narine et ailes du nez",
+        "Narines et ailes du nez",
+        "Prélèvement nasal et ailes du nez"
+      ],
+      type: "text"
+    },
+
+    // ERV
+
+    {
+      question: "Quels sont les deux systèmes pouvant constituer le réservoir de l'ERV?",
+      correctAnswer: [
+        "Système urinaire et digestif",
+        "Système digestif et urinaire",
+        "Système urinaire ou digestif",
+        "Système digestif ou urinaire",
+        "Urinaire et digestif",
+        "Digestif et urinaire"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les deux portes de sortie de l'ERV?",
+      correctAnswer: [
+        "Urine et selles",
+        "Urines et selles",
+        "Selles et urine",
+        "Selles et urines",
+        "Urine / selles",
+        "Urine ou selles"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les modes de transmission de l'ERV?",
+      correctAnswer: [
+        "Contact direct et indirect",
+        "Contact indirect et direct",
+        "Contacts directs et indirects",
+        "Contact direct et contact indirect"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les trois portes d'entrée de l'ERV?",
+      correctAnswer: [
+        "Bouche, anus, méat urinaire",
+        "Bouche-anus-méat urinaire",
+        "Bouche, anus et méat urinaire",
+        "La bouche, l'anus et le méat urinaire"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelle maladie chronique métabolique constitue un facteur de risque de l'ERV selon les notes de cours?",
+      correctAnswer: [
+        "Diabète",
+        "Le diabète",
+        "Diabète sucré"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les deux équipements de protection individuelle indiqués pour l'ERV?",
+      correctAnswer: [
+        "Gants et blouse",
+        "Blouse et gants",
+        "Gants et jaquette",
+        "Jaquette et gants"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quel est le site de prélèvement pour la culture de dépistage de l'ERV?",
+      correctAnswer: [
+        "Rectum",
+        "Le rectum",
+        "Rectal",
+        "Prélèvement rectal",
+        "Écouvillonnage rectal"
+      ],
+      type: "text"
+    },
+
+    // C. difficile
+
+    {
+      question: "Quel est le réservoir du C. difficile?",
+      correctAnswer: [
+        "Système digestif",
+        "Le système digestif",
+        "Appareil digestif",
+        "Tube digestif",
+        "Intestin"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelle est la porte de sortie du C. difficile?",
+      correctAnswer: [
+        "Selles",
+        "Les selles",
+        "Matières fécales",
+        "Fèces"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les modes de transmission du C. difficile?",
+      correctAnswer: [
+        "Contact direct et indirect",
+        "Contact indirect et direct",
+        "Contacts directs et indirects",
+        "Contact direct et contact indirect"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelles sont les deux portes d'entrée du C. difficile selon les notes de cours?",
+      correctAnswer: [
+        "Bouche et anus",
+        "Anus et bouche",
+        "Bouche-anus",
+        "Bouche, anus",
+        "La bouche et l'anus"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quelle classe de médicaments constitue un facteur de risque majeur d'infection au C. difficile?",
+      correctAnswer: [
+        "Antibiotique",
+        "Antibiotiques",
+        "Les antibiotiques",
+        "Antibiothérapie",
+        "Prise d'antibiotiques",
+        "Utilisation d'antibiotiques"
+      ],
+      type: "text"
+    },
+    {
+      question: "Quels sont les deux équipements de protection individuelle indiqués pour le C. difficile?",
+      correctAnswer: [
+        "Gants et blouse",
+        "Blouse et gants",
+        "Gants et jaquette",
+        "Jaquette et gants"
+      ],
+      type: "text"
+    }
+  ]
+},
      preventionInfections1: {
   subject: "Soins infirmiers",
   title: "Prévention et contrôle des infections - Terminologie",
