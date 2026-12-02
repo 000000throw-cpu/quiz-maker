@@ -1188,43 +1188,53 @@ mcgill3: {
       {
         question: "Nommez le A",
         correctAnswer: ["Pouls temporale","Temporale"],
-        type: "checkboxes",
+        type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le B",
         correctAnswer: ["Pouls carotidienne","Carotidienne"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le C",
         correctAnswer: ["Pouls apicale","Apicale"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le D",
         correctAnswer: ["Pouls brachiale","Brachiale"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le E",
         correctAnswer: ["Pouls radiale","Radiale"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le F",
         correctAnswer: ["Pouls ulnaire","Ulnaire"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le G",
         correctAnswer: ["Pouls fémorale","Fémorale"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le H",
         correctAnswer: ["Pouls tibiale postérieure","Tibiale postérieure"],
         type: "text",
+        image: "/images/pouls.png"
       },      {
         question: "Nommez le I",
         correctAnswer: ["Pouls pédieuse","Pédieuse"],
         type: "text",
+        image: "/images/pouls.png"
       },{
         question: "Nommez le J",
         correctAnswer: ["Pouls poplitée","Poplitée"],
         type: "text",
+        image: "/images/pouls.png"
       },
       
     ],
