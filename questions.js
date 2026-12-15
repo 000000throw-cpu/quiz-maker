@@ -38,6 +38,277 @@
     ======================================== */
 
 const quizBanks = {
+     const quiz = {
+  pdsp1: {
+    subject: "Soins infirmiers",
+    title: "Principes pour le déplacement sécuritaire de personnes",
+    description: "Faites le test",
+    questions: [
+      {
+        question:
+          "Je permet de comprendre comment les systèmes musculaire, squelettique et nerveux travaillent ensemble pour maintenir l'équilibre, la posture et l'alignement corporel.",
+        correctAnswer: ["Biomécanique"],
+        type: "text",
+      },
+      {
+        question:
+          "Je suis la force mécanique exercée parallèlement à la peau et causée par la force gravitationnelle descendante (pression) et la résistance (friction) entre la personne et une surface.",
+        correctAnswer: ["Cisaillement"],
+        type: "text",
+      },
+      {
+        question:
+          "Je suis la force mécanique exercée lorsque deux surfaces se déplacent l'une par rapport à l'autre.",
+        correctAnswer: ["Friction"],
+        type: "text",
+      },
+
+      {
+        question:
+          "Lors de l'assistance à l'alimentation d'un client ayant subi un AVC, l'infirmière observe plusieurs manifestations. Lesquelles constituent des signes de dysphagie?",
+        choices: [
+          "Une voix rauque présente depuis le réveil et qui demeure inchangée pendant le repas.",
+          "Une toux qui apparaît pendant la consommation des aliments.",
+          "Une modification de la voix qui devient mouillée après la déglutition.",
+          "Une mastication ralentie en raison d'une douleur dentaire localisée, sans difficulté à avaler.",
+        ],
+        correctAnswer: [1, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Lors de l'évaluation des capacités buccales d'une cliente atteinte d'une maladie neurologique, quelles observations peuvent indiquer une dysphagie?",
+        choices: [
+          "Des mouvements involontaires ou mal coordonnés de la langue et des lèvres.",
+          "Une difficulté à comprendre les consignes verbales malgré une articulation normale.",
+          "Une diminution de la perception du goût sans modification des mouvements buccaux.",
+          "Un langage imprécis, lent et faible accompagné d'un manque de coordination.",
+        ],
+        correctAnswer: [0, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Un client affirme ne ressentir aucune douleur lorsqu'il mange. Malgré cette affirmation, quelles manifestations observées par l'infirmière peuvent indiquer une dysphagie?",
+        choices: [
+          "Une augmentation du temps de mastication des aliments plus résistants.",
+          "Un ralentissement du processus de déglutition.",
+          "Une diminution de l'appétit sans difficulté à avaler.",
+          "Des régurgitations après avoir avalé des aliments.",
+        ],
+        correctAnswer: [1, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Une cliente présente des difficultés alimentaires sans épisode apparent d'étouffement. Quelles observations cliniques permettent néanmoins de soupçonner une dysphagie?",
+        choices: [
+          "Une anomalie du réflexe de vomissement.",
+          "Une sécheresse buccale isolée sans difficulté de déglutition.",
+          "Une voix qui devient mouillée durant ou immédiatement après la déglutition.",
+          "Une diminution du volume de la voix en fin de journée, sans changement associé aux repas.",
+        ],
+        correctAnswer: [0, 2],
+        type: "checkboxes",
+      },
+
+      {
+        question:
+          "Un client présente une autonomie partielle des membres supérieurs, mais possède une force suffisante dans les membres inférieurs. Lors de son repositionnement vers la tête du lit, quelles interventions permettent de diminuer la friction tout en favorisant sa participation?",
+        choices: [
+          "Lui demander de plier les genoux afin qu'il puisse participer au déplacement.",
+          "Lui demander de maintenir les jambes allongées afin de répartir son poids sur le matelas.",
+          "Lui demander d'écarter les bras sur le matelas afin d'augmenter sa stabilité.",
+          "Lui croiser les bras sur la poitrine s'il est incapable de tenir les ridelles.",
+        ],
+        correctAnswer: [0, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Une cliente dépendante présente une faiblesse musculaire importante et tolère difficilement la position horizontale. Quelles interventions permettent de diminuer la friction lors de son repositionnement?",
+        choices: [
+          "Abaisser complètement la tête du lit malgré l'inconfort de la cliente afin de faciliter le déplacement.",
+          "Utiliser un piqué pour faciliter le déplacement de la cliente plutôt que de la tirer directement sur le drap.",
+          "Abaisser la tête du lit autant que la cliente peut le tolérer.",
+          "Maintenir la tête du lit dans sa position initiale, puisque l'utilisation d'un piqué rend son inclinaison sans importance.",
+        ],
+        correctAnswer: [1, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Deux membres du personnel soignant repositionnent un client capable de soulever sa tête et de participer partiellement au déplacement. Quelles interventions respectent les principes visant à diminuer la friction?",
+        choices: [
+          "Demander au client de soulever sa tête seulement après le début du déplacement.",
+          "Synchroniser les mouvements des soignants avec ceux du client lors du déplacement.",
+          "Demander au client de soulever sa tête au moment du déplacement, selon ses capacités.",
+          "Effectuer le déplacement en deux mouvements décalés afin de répartir l'effort physique entre les soignants.",
+        ],
+        correctAnswer: [1, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Un client présentant une mobilité réduite est installé dans son fauteuil. Il est capable de se déplacer avec une marchette, mais nécessite parfois l'assistance du personnel. Quelles interventions favorisent son autonomie tout en prévenant les chutes?",
+        choices: [
+          "Placer la marchette à proximité de la porte pour dégager l'espace autour du fauteuil.",
+          "Placer la marchette à portée de main du client.",
+          "Laisser la cloche d'appel sur la table de chevet, même si le client doit se lever pour l'atteindre.",
+          "S'assurer que les moyens de communication sont accessibles sans que le client ait à se déplacer.",
+        ],
+        correctAnswer: [1, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Une cliente âgée présente une diminution de l'acuité visuelle et une légère instabilité à la marche. Avant de l'accompagner vers la salle de bain, quelles interventions l'infirmière doit-elle effectuer?",
+        choices: [
+          "S'assurer que la cliente porte ses lunettes, même si le trajet lui est familier.",
+          "Privilégier des pantoufles ouvertes à l'arrière pour faciliter les mouvements des pieds.",
+          "Vérifier que les chaussures sont bien ajustées, stables et antidérapantes.",
+          "Retirer les lunettes de la cliente si elle est accompagnée physiquement pendant le déplacement.",
+        ],
+        correctAnswer: [0, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Lors de sa tournée de nuit, l'infirmière constate qu'un client se lève régulièrement pour uriner. Quelles modifications de son environnement permettent de réduire le risque de chute?",
+        choices: [
+          "Maintenir la chambre dans l'obscurité et demander au client d'allumer la lumière après s'être levé.",
+          "Regrouper le matériel de soins près du lit, même s'il empiète légèrement sur l'espace de circulation.",
+          "Maintenir une luminosité suffisante pour permettre au client de repérer son trajet.",
+          "Dégager complètement le trajet entre le lit et la salle de bain.",
+        ],
+        correctAnswer: [2, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Un client présentant un risque élevé de chute doit être transféré de son lit à son fauteuil roulant. Quelles interventions respectent les principes de prévention des chutes?",
+        choices: [
+          "Enclencher uniquement les freins du fauteuil roulant puisque le client quitte son lit.",
+          "Enclencher les freins du lit et du fauteuil roulant avant le transfert.",
+          "Appliquer systématiquement une contention dès qu'un risque élevé de chute est identifié.",
+          "Respecter la prescription médicale concernant les ridelles et les mesures de contention lorsqu'elles sont indiquées.",
+        ],
+        correctAnswer: [1, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Dans le corridor d'une unité de soins, l'infirmière remarque plusieurs chariots de matériel ainsi qu'une petite accumulation d'eau près d'une chambre. Quelles interventions respectent les principes de prévention des chutes?",
+        choices: [
+          "Signaler immédiatement la zone humide, même si elle se trouve à l'écart du trajet habituel des clients.",
+          "Répartir les chariots de chaque côté du corridor afin de mieux distribuer l'espace occupé.",
+          "Disposer les chariots du même côté du corridor afin de maintenir un passage dégagé.",
+          "Attendre le passage du personnel d'entretien avant de signaler la zone humide si aucun client ne circule.",
+        ],
+        correctAnswer: [0, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Lors d'une formation sur les méthodes de déplacement des clients, une infirmière explique l'importance de maîtriser les principes de la biomécanique. Quel énoncé décrit le plus précisément leur objectif préventif?",
+        choices: [
+          "Prévenir principalement les blessures musculosquelettiques du personnel soignant lors des déplacements nécessitant un effort physique important.",
+          "Prévenir les blessures du client en compensant ses limitations physiques par les capacités du personnel soignant.",
+          "Prévenir les blessures de l'infirmière, de ses collègues et des clients lors des déplacements.",
+          "Réduire les efforts physiques du personnel soignant en privilégiant systématiquement les déplacements assistés.",
+        ],
+        correctAnswer: [2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Un client ayant une mobilité réduite reçoit régulièrement l'aide de sa famille pour effectuer ses déplacements. Quelle intervention de l'infirmière correspond le mieux à son rôle d'enseignement des principes de la biomécanique?",
+        choices: [
+          "Enseigner les méthodes de déplacement sécuritaire aux membres de l'équipe soignante, au client et aux membres de sa famille.",
+          "Enseigner les techniques de déplacement uniquement aux personnes qui fournissent une assistance physique au client.",
+          "Enseigner les principes de la biomécanique au personnel soignant et limiter l'enseignement à la famille aux consignes de prévention des chutes.",
+          "Enseigner au client et à sa famille les méthodes de déplacement seulement lorsque le client est suffisamment autonome pour les effectuer.",
+        ],
+        correctAnswer: [0],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Une cliente présente une mobilité réduite, mais affirme être capable de se lever seule. Avant de procéder à la réfection de son lit, quelles interventions l'infirmière doit-elle privilégier?",
+        choices: [
+          "Choisir une réfection de lit inoccupé en se fiant à l'autonomie rapportée par la cliente.",
+          "Évaluer les capacités de mobilisation de la cliente afin de déterminer le type de réfection approprié.",
+          "Fermer les rideaux uniquement si la réfection nécessite d'exposer une partie du corps de la cliente.",
+          "Assurer l'intimité de la cliente, peu importe le type de réfection effectué.",
+        ],
+        correctAnswer: [1, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "À la fin de la réfection d'un lit occupé, l'infirmière vérifie les conditions de confort et de sécurité du client. Quelles interventions sont appropriées?",
+        choices: [
+          "Vérifier que les draps sont propres, secs et exempts de plis, même si le client ne manifeste aucun inconfort.",
+          "Maintenir le lit à la hauteur du pubis de l'infirmière si d'autres soins sont prévus prochainement.",
+          "Abaisser le lit, vérifier les freins, évaluer la nécessité des ridelles et placer la cloche d'appel à portée du client.",
+          "Tolérer quelques plis dans les draps s'ils ne se trouvent pas directement sous les proéminences osseuses du client.",
+        ],
+        correctAnswer: [0, 2],
+        type: "checkboxes",
+      },
+
+      {
+        question:
+          "Lors de la réfection d'un lit occupé, l'infirmière constate que les draps sont souillés par de l'urine. Quelles interventions respectent les principes d'asepsie médicale?",
+        choices: [
+          "Retirer les draps sans gants en manipulant uniquement les parties sèches.",
+          "Porter des gants lors de la manipulation de la lingerie souillée.",
+          "Procéder immédiatement au changement de la literie.",
+          "Attendre les prochains soins d'hygiène si la personne ne ressent aucun inconfort.",
+        ],
+        correctAnswer: [1, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "L'infirmière prépare le matériel nécessaire à la réfection du lit d'un client. Quelles pratiques permettent de limiter les risques de contamination de la literie propre?",
+        choices: [
+          "Apporter uniquement la quantité de lingerie nécessaire à la réfection du lit.",
+          "Prévoir suffisamment de lingerie supplémentaire pour les prochaines réfections.",
+          "Déposer la literie propre sur une surface propre dans l'environnement du client.",
+          "Déposer temporairement la literie propre sur les draps souillés avant de les retirer.",
+        ],
+        correctAnswer: [0, 2],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Lors du retrait de la literie souillée, quelles interventions permettent de limiter la dispersion des microorganismes et la contamination de l'uniforme?",
+        choices: [
+          "Secouer légèrement les draps afin de faciliter leur pliage.",
+          "Maintenir les draps contre son uniforme en orientant les surfaces souillées vers l'intérieur.",
+          "Manipuler les draps sans les secouer, même lorsqu'ils sont visiblement propres.",
+          "Maintenir la lingerie souillée à distance de son uniforme pendant toute la manipulation.",
+        ],
+        correctAnswer: [2, 3],
+        type: "checkboxes",
+      },
+      {
+        question:
+          "Pendant la réfection d'un lit, l'infirmière constate que le panier à linge souillé se trouve à l'extérieur de la chambre. Quelles interventions respectent les principes d'asepsie?",
+        choices: [
+          "Déposer temporairement les draps souillés au sol, en orientant la surface contaminée vers l'intérieur.",
+          "S'assurer que le panier à linge est accessible avant de retirer la literie souillée.",
+          "Secouer les draps au-dessus du panier afin de faciliter leur dépôt.",
+          "Transporter la lingerie souillée directement jusqu'au panier en la maintenant éloignée de son uniforme.",
+        ],
+        correctAnswer: [1, 3],
+        type: "checkboxes",
+      },
+    ],
+  },
+},
+
      preventionInfections2: {
   subject: "Soins infirmiers",
   title: "Prévention et contrôle des infections - Microorganismes",
