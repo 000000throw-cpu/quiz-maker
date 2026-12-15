@@ -38,7 +38,6 @@
     ======================================== */
 
 const quizBanks = {
-     const quiz = {
   pdsp1: {
     subject: "Soins infirmiers",
     title: "Principes pour le déplacement sécuritaire de personnes",
@@ -307,7 +306,7 @@ const quizBanks = {
       },
     ],
   },
-},
+
 
      preventionInfections2: {
   subject: "Soins infirmiers",
