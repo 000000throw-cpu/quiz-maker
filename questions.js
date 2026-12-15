@@ -43,6 +43,30 @@ const quizBanks = {
     title: "Principes pour le déplacement sécuritaire de personnes",
     description: "Faites le test",
     questions: [
+         
+{
+  question: "Un client atteint de dysphagie présente principalement des difficultés à contrôler les liquides lors de la déglutition. Quelle adaptation alimentaire est la plus appropriée selon son évaluation clinique?",
+  choices: [
+    "Réduire la quantité de liquide offerte sans modifier sa consistance.",
+    "Épaissir les liquides selon le degré de consistance recommandé.",
+    "Privilégier les liquides clairs plutôt que les liquides opaques.",
+    "Modifier la texture des aliments solides sans adapter la consistance des liquides."
+  ],
+  correctAnswer: [1],
+  type: "checkboxes"
+},
+{
+  question: "Une cliente atteinte de dysphagie tolère les liquides, mais présente des difficultés à former et à avaler le bol alimentaire. Quelle adaptation de sa diète répond le plus directement à cette difficulté?",
+  choices: [
+    "Réduire la taille des portions tout en conservant la texture habituelle des aliments.",
+    "Épaissir systématiquement les liquides sans modifier les aliments solides.",
+    "Augmenter la fréquence des repas en diminuant leur volume.",
+    "Modifier la texture des aliments selon les capacités de déglutition de la cliente."
+  ],
+  correctAnswer: [3],
+  type: "checkboxes"
+},
+
       {
         question:
           "Je permet de comprendre comment les systèmes musculaire, squelettique et nerveux travaillent ensemble pour maintenir l'équilibre, la posture et l'alignement corporel.",
