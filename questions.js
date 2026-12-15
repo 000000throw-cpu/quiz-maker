@@ -217,7 +217,7 @@ const quizBanks = {
           "Réduire les efforts physiques du personnel soignant en privilégiant systématiquement les déplacements assistés.",
         ],
         correctAnswer: [2],
-        type: "checkboxes",
+        type: "radio",
       },
       {
         question:
@@ -229,7 +229,7 @@ const quizBanks = {
           "Enseigner au client et à sa famille les méthodes de déplacement seulement lorsque le client est suffisamment autonome pour les effectuer.",
         ],
         correctAnswer: [0],
-        type: "checkboxes",
+        type: "radio",
       },
       {
         question:
