@@ -85,7 +85,12 @@ const quizBanks = {
         correctAnswer: ["Friction"],
         type: "text",
       },
-
+      {
+        question:
+          "Je suis  la disposition équilibrée des différentes parties du corps les unes par rapport aux autres, sur les plans vertical et horizontal.",
+        correctAnswer: ["alignement corporel"],
+        type: "text",
+      },
       {
         question:
           "Lors de l'assistance à l'alimentation d'un client ayant subi un AVC, l'infirmière observe plusieurs manifestations. Lesquelles constituent des signes de dysphagie?",
