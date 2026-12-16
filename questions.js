@@ -40,7 +40,7 @@
 const quizBanks = {
   pdsp1: {
     subject: "Soins infirmiers",
-    title: "Principes pour le déplacement sécuritaire de personnes",
+    title: "PDSP",
     description: "Faites le test",
     questions: [
          
@@ -338,7 +338,7 @@ const quizBanks = {
 
 EC1: {
   subject: "Soins infirmiers",
-  title: "Évaluation clinique 1 - Test 1",
+  title: "Évaluation clinique 1",
   description: "Faites le test",
   questions: [
     {
