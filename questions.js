@@ -419,17 +419,19 @@ EC1: {
       correctAnswer: 2,
       type: "radio"
     },
-    {
-      question: "Quel changement lié au vieillissement diminue la production de sueur?",
-      choices: [
-        "La diminution des fonctions des glandes sudoripares",
-        "Le ralentissement du métabolisme basal",
-        "La diminution du processus de contrôle vasomoteur",
-        "L'augmentation des fonctions des glandes sudoripares"
-      ],
-      correctAnswer: 0,
-      type: "radio"
-    },
+    
+{
+  question: "Quel changement lié au vieillissement influence la température corporelle selon les notions du cours?",
+  choices: [
+    "La diminution des fonctions des glandes sudoripares",
+    "L'accélération du métabolisme basal",
+    "L'amélioration du processus de contrôle vasomoteur",
+    "L'augmentation de l'activité des glandes sudoripares"
+  ],
+  correctAnswer: 0,
+  type: "radio"
+},
+
     {
       question: "Quel changement lié au vieillissement affecte le contrôle du débit sanguin cutané?",
       choices: [
