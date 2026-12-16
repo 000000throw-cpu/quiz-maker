@@ -335,338 +335,332 @@ const quizBanks = {
       },
     ],
   },
+
 EC1: {
-    subject: "Soins infirmiers",
-    title: "Évaluation clinique 1",
-    description: "Faites le test",
-    questions: [
-      {
-        question: "Definissez le PQRSTU",
-        correctAnswer: [
-          "Provoquer",
-          "Pallier",
-          "Qualité",
-          "Quantité",
-          "Région",
-          "Irradiation",
-          "Signes et symptômes" || "Signe et symptôme",
-          "Temps" || "durée",
-          "Understanding",
-        ],
-        type: "text-multiple",
-      },
-      {
-        question: "Definissez l'AMPLE",
-        correctAnswer: [
-          "Allergie",
-          "Médicament",
-          "Passé médical",
-          "Last meal",
-          "Événement" || "Environnement",
-        ],
-        type: "text-multiple",
-      },
+  subject: "Soins infirmiers",
+  title: "Évaluation clinique 1 - Test 1",
+  description: "Faites le test",
+  questions: [
+    {
+      question: "Définissez le PQRSTU.",
+      correctAnswer: [
+        "Provoquer",
+        "Pallier",
+        "Qualité",
+        "Quantité",
+        "Région",
+        "Irradiation",
+        "Signes et symptômes" || "Signe et symptôme",
+        "Temps" || "durée",
+        "Understanding"
+      ],
+      type: "text-multiple"
+    },
+    {
+      question: "Définissez l'AMPLE.",
+      correctAnswer: [
+        "Allergie",
+        "Médicament",
+        "Passé médical",
+        "Last meal",
+        "Événement" || "Environnement"
+      ],
+      type: "text-multiple"
+    },
 
-      {
-        question:
-          "Lors de l'évaluation de la température corporelle chez un nouveau-né et une personne âgée, quelles particularités physiologiques l'infirmière doit-elle prendre en considération?",
-        choices: [
-          "Le nouveau-né possède un système de thermorégulation immature, ce qui le rend plus sensible aux variations de température.",
-          "La personne âgée produit davantage de chaleur corporelle en raison du ralentissement de son métabolisme.",
-          "Le nouveau-né maintient plus facilement sa température corporelle grâce à son rapport élevé entre la surface corporelle et le poids.",
-          "La personne âgée peut présenter une température corporelle habituelle plus basse et une capacité de thermorégulation diminuée.",
-        ],
-        correctAnswer: [0, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Une cliente ménopausée présente des variations de température corporelle à différents moments de la journée, sans signe d'infection. Quelles explications physiologiques sont exactes?",
-        choices: [
-          "Le rythme circadien entraîne généralement une température corporelle plus élevée au réveil qu'en fin de journée.",
-          "Les variations hormonales associées à la ménopause peuvent perturber la thermorégulation et provoquer des bouffées de chaleur.",
-          "Le rythme circadien entraîne généralement une température corporelle plus basse tôt le matin et plus élevée en fin d'après-midi.",
-          "La diminution des œstrogènes entraîne nécessairement une augmentation permanente de la température corporelle.",
-        ],
-        correctAnswer: [1, 2],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Un client revient d'une séance de physiothérapie effectuée dans une pièce chaude et humide. L'infirmière constate une augmentation de sa température corporelle. Quels mécanismes peuvent expliquer cette variation?",
-        choices: [
-          "L'augmentation de l'activité musculaire entraîne une production accrue de chaleur métabolique.",
-          "La vasodilatation cutanée empêche la dissipation de la chaleur corporelle vers l'environnement.",
-          "L'humidité élevée de l'environnement favorise l'évaporation de la sueur et augmente ainsi la température corporelle.",
-          "La température ambiante élevée et l'humidité peuvent limiter la dissipation de la chaleur corporelle.",
-        ],
-        correctAnswer: [0, 3],
-        type: "checkboxes",
-      },
+    // FACTEURS INFLUENÇANT LA TEMPÉRATURE
 
-      {
-        question:
-          "Lors de la prise des signes vitaux d'une personne âgée, l'infirmière constate que sa température corporelle habituelle est inférieure à celle d'un jeune adulte. Quel changement physiologique lié au vieillissement explique le plus directement cette diminution de la production de chaleur au repos?",
-        choices: [
-          "La diminution de l'activité des glandes sudoripares.",
-          "La diminution de la capacité de vasodilatation cutanée.",
-          "Le ralentissement du métabolisme basal.",
-          "La diminution de la capacité de vasoconstriction cutanée.",
-        ],
-        correctAnswer: 2,
-        type: "radio",
-      },
-      {
-        question:
-          "Lors d'une période de chaleur intense, une personne âgée éprouve de la difficulté à évacuer sa chaleur corporelle par évaporation. Quel changement physiologique explique le plus directement cette situation?",
-        choices: [
-          "La diminution des fonctions des glandes sudoripares.",
-          "Le ralentissement du métabolisme basal.",
-          "La diminution de la réponse vasoconstrictrice.",
-          "La diminution de la réponse vasodilatatrice.",
-        ],
-        correctAnswer: 0,
-        type: "radio",
-      },
-      {
-        question:
-          "Une personne âgée est exposée à des variations importantes de température ambiante. Son organisme éprouve de la difficulté à ajuster le débit sanguin cutané afin de conserver ou de dissiper la chaleur. Quel changement physiologique est principalement responsable de cette difficulté?",
-        choices: [
-          "Le ralentissement des réactions métaboliques responsables de la production de chaleur.",
-          "La diminution de l'activité sécrétoire des glandes sudoripares.",
-          "La diminution de la capacité de production de chaleur par les muscles.",
-          "La diminution du processus de contrôle vasomoteur.",
-        ],
-        correctAnswer: 3,
-        type: "radio",
-      },
-      {
-        question:
-          "Lors de la prise des signes vitaux, l'infirmière constate une augmentation de la fréquence du pouls d'un client. Quelles situations peuvent expliquer cette augmentation par une réponse physiologique de l'organisme?",
-        choices: [
-          "Une augmentation de la température corporelle lors d'un épisode de fièvre.",
-          "Une hémorragie entraînant une diminution du volume sanguin circulant.",
-          "L'administration d'un médicament bêtabloquant.",
-          "Une augmentation de l'activité du système nerveux parasympathique.",
-          "Un exercice physique entraînant une augmentation des besoins en oxygène des muscles.",
-        ],
-        correctAnswer: [0, 1, 4],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "L'infirmière constate une augmentation transitoire du pouls chez un client hospitalisé. Quelles situations peuvent expliquer cette variation par une activation du système nerveux sympathique?",
-        choices: [
-          "Le passage de la position debout à la position couchée chez un client stable.",
-          "Une douleur aiguë accompagnée d'une réaction de stress.",
-          "Une diminution de l'anxiété à la suite d'une intervention de relaxation.",
-          "Le passage rapide de la position couchée à la position debout.",
-          "L'administration d'un médicament ralentissant la fréquence cardiaque.",
-        ],
-        correctAnswer: [1, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Lors de l'évaluation du pouls d'un client présentant des troubles respiratoires et recevant plusieurs médicaments, quelles affirmations concernant les facteurs influençant la fréquence cardiaque sont exactes?",
-        choices: [
-          "Une hypoxémie modérée peut provoquer une augmentation compensatoire de la fréquence cardiaque.",
-          "Les médicaments bêtabloquants augmentent la fréquence cardiaque en inhibant les effets du système nerveux sympathique.",
-          "Certains bronchodilatateurs peuvent entraîner une augmentation de la fréquence cardiaque.",
-          "Une diminution de la température corporelle lors d'une hypothermie entraîne généralement une accélération soutenue du pouls.",
-          "Une anxiété associée à une difficulté respiratoire peut contribuer à l'augmentation de la fréquence cardiaque.",
-        ],
-        correctAnswer: [0, 2, 4],
-        type: "checkboxes",
-      },
+    {
+      question: "Quels groupes d'âge sont mentionnés dans les facteurs influençant la température corporelle?",
+      choices: [
+        "Les nouveau-nés",
+        "Les enfants d'âge scolaire",
+        "Les adolescents",
+        "Les personnes âgées"
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs liés aux variations biologiques influencent la température corporelle selon le cours?",
+      choices: [
+        "La fréquence des repas",
+        "Les variations hormonales liées à la ménopause",
+        "Le rythme circadien",
+        "La fréquence des mictions"
+      ],
+      correctAnswer: [1, 2],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs liés aux activités et au milieu de vie influencent la température corporelle selon le cours?",
+      choices: [
+        "L'exercice physique",
+        "Le moment choisi pour la prise du pouls",
+        "Le site de mesure de la pression artérielle",
+        "L'environnement"
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
 
-      {
-        question:
-          "Lors de l'évaluation respiratoire d'un client, l'infirmière constate une augmentation de la fréquence respiratoire. Quelles situations peuvent expliquer cette augmentation par une modification des besoins métaboliques ou une stimulation du système nerveux sympathique?",
-        choices: [
-          "Un exercice physique augmentant les besoins en oxygène des muscles.",
-          "L'administration d'un opioïde à effet dépresseur respiratoire.",
-          "Une douleur aiguë provoquant une réaction de stress.",
-          "Une diminution de l'activité métabolique pendant le repos.",
-          "Une anxiété importante entraînant une hyperventilation.",
-        ],
-        correctAnswer: [0, 2, 4],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Un client ayant des antécédents de tabagisme présente une difficulté respiratoire accentuée lorsqu'il est en décubitus dorsal. Quelles affirmations expliquent correctement l'influence de ces facteurs sur la respiration?",
-        choices: [
-          "Le tabagisme chronique peut augmenter la résistance des voies respiratoires et diminuer l'efficacité des échanges gazeux.",
-          "Le décubitus dorsal favorise généralement davantage l'expansion pulmonaire que la position assise.",
-          "Le tabagisme chronique améliore la capacité de diffusion de l'oxygène en stimulant la ventilation pulmonaire.",
-          "La position semi-Fowler peut faciliter l'expansion pulmonaire en réduisant la pression des organes abdominaux sur le diaphragme.",
-          "La position du corps influence uniquement la fréquence respiratoire, sans modifier l'amplitude respiratoire.",
-        ],
-        correctAnswer: [0, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Lors de l'évaluation respiratoire de plusieurs clients hospitalisés, quelles affirmations concernant l'influence des médicaments, des blessures neurologiques et de la fonction hématologique sont exactes?",
-        choices: [
-          "Une anémie peut diminuer la capacité de transport de l'oxygène et provoquer une augmentation compensatoire de la fréquence respiratoire.",
-          "Les opioïdes peuvent diminuer la fréquence et l'amplitude respiratoires en déprimant les centres respiratoires.",
-          "Une lésion du tronc cérébral influence principalement les échanges gazeux alvéolaires sans perturber le rythme respiratoire.",
-          "Une concentration normale d'oxygène mesurée par saturométrie exclut une diminution de la capacité sanguine à transporter l'oxygène causée par une anémie.",
-          "Une blessure neurologique touchant les centres respiratoires peut entraîner une modification de la fréquence, de l'amplitude ou du rythme respiratoire.",
-        ],
-        correctAnswer: [0, 1, 4],
-        type: "checkboxes",
-      },
+    // TEMPÉRATURE CHEZ LES PERSONNES ÂGÉES
 
-      {
-        question:
-          "Lors de l'évaluation de la pression artérielle d'une femme âgée ménopausée présentant de l'obésité, quelles affirmations expliquent correctement l'influence de ces facteurs sur sa pression artérielle?",
-        choices: [
-          "Le vieillissement augmente l'élasticité des artères, ce qui favorise une élévation de la pression systolique.",
-          "La diminution de l'élasticité artérielle associée au vieillissement peut entraîner une augmentation de la pression systolique.",
-          "La diminution des œstrogènes associée à la ménopause peut contribuer à une augmentation de la pression artérielle.",
-          "L'obésité diminue les besoins en irrigation sanguine des tissus, ce qui réduit la charge de travail du cœur.",
-          "L'obésité peut favoriser une augmentation du volume sanguin circulant et de la pression artérielle.",
-        ],
-        correctAnswer: [1, 2, 4],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "L'infirmière constate une augmentation temporaire de la pression artérielle chez un client. Quelles affirmations expliquent correctement l'influence des émotions, de la douleur et du tabagisme sur cette variation?",
-        choices: [
-          "La douleur aiguë peut stimuler le système nerveux sympathique et augmenter la pression artérielle.",
-          "L'anxiété augmente la pression artérielle principalement en stimulant le système nerveux parasympathique.",
-          "La nicotine diminue la résistance vasculaire périphérique en provoquant une vasodilatation.",
-          "La consommation de nicotine peut augmenter temporairement la pression artérielle en stimulant le système nerveux sympathique.",
-          "Le stress aigu augmente la pression artérielle en diminuant simultanément le débit cardiaque et la résistance vasculaire périphérique.",
-        ],
-        correctAnswer: [0, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Un client hypertendu prend des médicaments et pratique régulièrement une activité physique. Quelles affirmations concernant l'influence de ces facteurs sur la pression artérielle sont exactes?",
-        choices: [
-          "Lors d'un exercice aérobique, la pression systolique diminue généralement en raison de la vasodilatation musculaire.",
-          "La pratique régulière d'une activité physique peut contribuer à diminuer la pression artérielle au repos.",
-          "Les médicaments vasoconstricteurs peuvent augmenter la pression artérielle en augmentant la résistance vasculaire périphérique.",
-          "Les médicaments diurétiques diminuent la pression artérielle en augmentant le volume sanguin circulant.",
-          "Lors d'un exercice aérobique, l'augmentation du débit cardiaque peut entraîner une élévation temporaire de la pression systolique.",
-        ],
-        correctAnswer: [1, 2, 4],
-        type: "checkboxes",
-      },
+    {
+      question: "Quel facteur diminue la production de chaleur au repos chez la personne âgée?",
+      choices: [
+        "La diminution des fonctions des glandes sudoripares",
+        "La diminution du contrôle vasomoteur",
+        "Le ralentissement du métabolisme basal",
+        "L'augmentation du métabolisme basal"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Quel changement lié au vieillissement diminue la production de sueur?",
+      choices: [
+        "La diminution des fonctions des glandes sudoripares",
+        "Le ralentissement du métabolisme basal",
+        "La diminution du processus de contrôle vasomoteur",
+        "L'augmentation des fonctions des glandes sudoripares"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+    {
+      question: "Quel changement lié au vieillissement affecte le contrôle du débit sanguin cutané?",
+      choices: [
+        "Le ralentissement du métabolisme basal",
+        "La diminution des fonctions des glandes sudoripares",
+        "L'amélioration du contrôle vasomoteur",
+        "La diminution du processus de contrôle vasomoteur"
+      ],
+      correctAnswer: 3,
+      type: "radio"
+    },
 
-      {
-        question:
-          "Un client présente une diminution progressive de sa température corporelle à la suite d'une exposition prolongée au froid. Quelle combinaison de signes vitaux est la plus caractéristique d'une hypothermie modérée à sévère?",
-        choices: [
-          "Une diminution de la fréquence cardiaque et une augmentation de la fréquence respiratoire.",
-          "Une augmentation de la fréquence cardiaque et une diminution de la fréquence respiratoire.",
-          "Une diminution simultanée des fréquences cardiaque et respiratoire.",
-          "Une augmentation simultanée des fréquences cardiaque et respiratoire.",
-        ],
-        correctAnswer: 2,
-        type: "radio",
-      },
-      {
-        question:
-          "Lors de la surveillance neurologique d'un client en hypothermie, quelle manifestation clinique indique une détérioration de son état de conscience?",
-        choices: [
-          "Une somnolence progressive accompagnée d'une diminution de la réponse aux stimuli verbaux.",
-          "Un ralentissement des mouvements volontaires accompagné d'une vigilance intacte.",
-          "Une difficulté à articuler les mots accompagnée d'une orientation intacte.",
-          "Une diminution de la force musculaire accompagnée d'une compréhension adéquate des consignes.",
-        ],
-        correctAnswer: 0,
-        type: "radio",
-      },
+    // FACTEURS INFLUENÇANT LE POULS
 
-      {
-        question:
-          "Une cliente présente une température corporelle élevée, une peau chaude et une diaphorèse importante, sans frissons. Quelles interventions infirmières sont les plus appropriées concernant la literie et les couvertures?",
-        choices: [
-          "Conserver la literie humide afin de favoriser la perte de chaleur par évaporation.",
-          "Couvrir la cliente uniquement avec un drap afin de faciliter la dissipation de la chaleur.",
-          "Ajouter une couverture légère afin de prévenir une diminution trop rapide de la température corporelle.",
-          "Remplacer la literie humide par une literie propre et sèche.",
-          "Attendre la normalisation de la température corporelle avant de procéder au changement de literie.",
-        ],
-        correctAnswer: [1, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "L'infirmière souhaite favoriser la perte de chaleur corporelle chez un client présentant une hyperthermie, tout en évitant de provoquer des frissons. Quelles interventions physiques sont appropriées selon la situation clinique?",
-        choices: [
-          "Donner un bain à l'eau tiède afin de favoriser le transfert de chaleur.",
-          "Donner un bain à l'eau très froide afin de provoquer une vasoconstriction cutanée.",
-          "Appliquer des sacs de glace directement sur la peau afin de maximiser les échanges thermiques.",
-          "Appliquer des sacs de glace recouverts de serviettes aux extrémités distales plutôt qu'aux régions riches en gros vaisseaux sanguins.",
-          "Appliquer des sacs de glace recouverts de serviettes aux aisselles et aux aines.",
-        ],
-        correctAnswer: [0, 4],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Un client conscient présente une température corporelle élevée et une transpiration abondante. Il ne présente aucune restriction hydrique ni difficulté de déglutition. Quelles interventions favorisent la dissipation de la chaleur et préviennent les complications associées aux pertes hydriques?",
-        choices: [
-          "Limiter les apports liquidiens afin de réduire la production de sueur.",
-          "Utiliser un ventilateur pour augmenter la circulation d'air autour du client.",
-          "Maintenir une température ambiante élevée afin de favoriser la vasodilatation cutanée.",
-          "Encourager un apport hydrique d'au moins deux litres par jour, selon ses besoins et son état clinique.",
-          "Interrompre la circulation d'air dès l'apparition de diaphorèse, même en l'absence de frissons.",
-        ],
-        correctAnswer: [1, 3],
-        type: "checkboxes",
-      },
+    {
+      question: "Quels facteurs peuvent augmenter la fréquence du pouls?",
+      choices: [
+        "Une augmentation de la température corporelle",
+        "Une hémorragie",
+        "Un médicament qui ralentit la fréquence cardiaque",
+        "La diminution de l'activité physique après un effort",
+        "L'exercice physique"
+      ],
+      correctAnswer: [0, 1, 4],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles situations peuvent entraîner une augmentation temporaire du pouls?",
+      choices: [
+        "Le retour au repos après un exercice",
+        "Une douleur ou une anxiété",
+        "La diminution de l'anxiété après un stress",
+        "Le passage de la position couchée à la position debout",
+        "La prise d'un médicament qui ralentit le pouls"
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels éléments sont des facteurs influençant le pouls selon les notes de cours?",
+      choices: [
+        "Les troubles respiratoires",
+        "L'amplitude du pouls",
+        "Les médicaments",
+        "Le site de palpation du pouls",
+        "Les émotions"
+      ],
+      correctAnswer: [0, 2, 4],
+      type: "checkboxes"
+    },
 
-      {
-        question:
-          "Un client présente des épisodes récurrents d'hypotension orthostatique, particulièrement après les repas et durant les journées chaudes. Il ne présente aucune restriction liquidienne. Quels conseils l'infirmière devrait-elle lui transmettre?",
-        choices: [
-          "Maintenir un apport hydrique maximal de deux litres par jour, même en présence de pertes liquidiennes importantes.",
-          "Réduire la taille des portions alimentaires et éviter les repas copieux.",
-          "Privilégier les bains chauds afin de stimuler la circulation sanguine périphérique.",
-          "Augmenter ses apports liquidiens au-delà de deux litres par jour en présence de pertes liquidiennes supplémentaires, selon ses besoins.",
-          "Éviter la consommation d'alcool et l'exposition à une chaleur importante.",
-        ],
-        correctAnswer: [1, 3, 4],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "Une cliente souffrant d'hypotension orthostatique éprouve régulièrement des étourdissements lorsqu'elle se lève le matin. Quelles interventions devrait-elle effectuer avant de passer à la position debout afin de favoriser le retour veineux et l'adaptation cardiovasculaire?",
-        choices: [
-          "S'asseoir sur le bord du lit, prendre une pause et mobiliser ses jambes et ses pieds.",
-          "Maintenir ses membres inférieurs immobiles en position assise afin de stabiliser sa pression artérielle.",
-          "Effectuer les exercices de mobilisation des chevilles uniquement après avoir adopté la position debout.",
-          "Effectuer des mouvements de flexion-extension des chevilles et d'ouverture-fermeture des mains en position assise.",
-          "Passer directement de la position couchée à la position debout, puis attendre avant de commencer à marcher.",
-        ],
-        correctAnswer: [0, 3],
-        type: "checkboxes",
-      },
-      {
-        question:
-          "L'infirmière prépare un enseignement destiné à un client présentant une hypotension orthostatique chronique. Quelles recommandations devraient être intégrées à ses habitudes de vie afin de réduire la fréquence des épisodes?",
-        choices: [
-          "Privilégier les périodes prolongées en position couchée afin de diminuer les variations de pression artérielle.",
-          "Dormir ou se reposer en position semi-assise.",
-          "Porter des bas de contention adaptés à sa situation après avoir consulté un professionnel de la santé.",
-          "Maintenir régulièrement une station debout prolongée et immobile afin d'améliorer progressivement sa tolérance orthostatique.",
-          "Éviter l'alitement prolongé ainsi que les périodes prolongées en position debout.",
-        ],
-        correctAnswer: [1, 2, 4],
-        type: "checkboxes",
-      },
-    ],
-  },
+    // FACTEURS INFLUENÇANT LA RESPIRATION
 
+    {
+      question: "Quels facteurs liés à l'activité et aux émotions peuvent augmenter la fréquence respiratoire?",
+      choices: [
+        "L'exercice physique",
+        "Le retour au repos après un effort",
+        "Une douleur aiguë",
+        "La diminution de l'anxiété",
+        "Une anxiété importante"
+      ],
+      correctAnswer: [0, 2, 4],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels éléments sont des facteurs influençant la respiration selon le cours?",
+      choices: [
+        "Le tabagisme",
+        "La symétrie des mouvements thoraciques observés",
+        "Le rythme respiratoire observé",
+        "La position du corps",
+        "L'amplitude respiratoire mesurée"
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels facteurs liés à l'état de santé et aux traitements influencent la respiration selon le cours?",
+      choices: [
+        "La fonction hématologique",
+        "Les médicaments",
+        "Le site de prise de la température",
+        "La durée du comptage des respirations",
+        "Les blessures neurologiques"
+      ],
+      correctAnswer: [0, 1, 4],
+      type: "checkboxes"
+    },
+
+    // FACTEURS INFLUENÇANT LA PRESSION ARTÉRIELLE
+
+    {
+      question: "Quels facteurs liés aux caractéristiques de la personne influencent la pression artérielle selon le cours?",
+      choices: [
+        "Le groupe sanguin",
+        "L'âge",
+        "La ménopause",
+        "La latéralité (droitier ou gaucher)",
+        "L'obésité"
+      ],
+      correctAnswer: [1, 2, 4],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles situations peuvent augmenter temporairement la pression artérielle?",
+      choices: [
+        "Le stress, les émotions et la douleur aiguë",
+        "La diminution du stress après une période d'anxiété",
+        "La diminution de la douleur après un traitement efficace",
+        "Le tabagisme (consommation de nicotine)",
+        "Le retour au repos après un effort physique"
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels énoncés sur les médicaments et l'exercice physique sont exacts?",
+      choices: [
+        "Un exercice physique entraîne toujours une diminution immédiate de la pression systolique.",
+        "L'exercice physique régulier peut diminuer la pression artérielle au repos.",
+        "Certains médicaments peuvent augmenter la pression artérielle.",
+        "Tous les médicaments diminuent la pression artérielle.",
+        "L'exercice physique peut augmenter temporairement la pression systolique."
+      ],
+      correctAnswer: [1, 2, 4],
+      type: "checkboxes"
+    },
+
+    // SIGNES ET SYMPTÔMES DE L'HYPOTHERMIE
+
+    {
+      question: "Quel changement des signes vitaux est caractéristique d'une hypothermie modérée à sévère?",
+      choices: [
+        "Fréquence cardiaque basse et fréquence respiratoire élevée",
+        "Fréquence cardiaque élevée et fréquence respiratoire basse",
+        "Fréquence cardiaque basse et fréquence respiratoire basse",
+        "Fréquence cardiaque élevée et fréquence respiratoire élevée"
+      ],
+      correctAnswer: 2,
+      type: "radio"
+    },
+    {
+      question: "Quel changement de l'état de conscience est associé à l'hypothermie modérée à sévère?",
+      choices: [
+        "Une diminution de l'état de conscience",
+        "Une augmentation de l'état d'éveil",
+        "Une vigilance conservée malgré un ralentissement des mouvements",
+        "Une vigilance accrue accompagnée d'une agitation"
+      ],
+      correctAnswer: 0,
+      type: "radio"
+    },
+
+    // INTERVENTIONS POUR DIMINUER L'HYPERTHERMIE
+
+    {
+      question: "Quelles interventions concernant la literie contribuent à diminuer l'hyperthermie?",
+      choices: [
+        "Conserver la literie humide pour favoriser le refroidissement.",
+        "Ne couvrir la personne qu'avec un drap, sauf en présence de frissons.",
+        "Ajouter une couverture même en l'absence de frissons.",
+        "S'assurer que la literie est sèche et la changer au besoin.",
+        "Changer la literie seulement lorsque la température revient à la normale."
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles méthodes physiques de refroidissement sont enseignées dans le cours?",
+      choices: [
+        "Donner un bain à l'eau tiède lorsque cette intervention est appropriée.",
+        "Donner un bain à l'eau chaude.",
+        "Appliquer des sacs de glace directement sur la peau.",
+        "Appliquer des sacs de glace recouverts de serviettes uniquement aux mains et aux pieds.",
+        "Appliquer des sacs de glace recouverts de serviettes aux aisselles et aux aines, si indiqué."
+      ],
+      correctAnswer: [0, 4],
+      type: "checkboxes"
+    },
+    {
+      question: "Quelles interventions liées à l'hydratation et à la circulation d'air contribuent à diminuer l'hyperthermie?",
+      choices: [
+        "Limiter la consommation de liquide malgré la diaphorèse.",
+        "Utiliser un ventilateur pour augmenter la circulation d'air, lorsque approprié.",
+        "Augmenter la température de la pièce.",
+        "Inciter la personne à boire au moins deux litres de liquide par jour, si son état clinique le permet et en l'absence de restriction liquidienne.",
+        "Éviter la circulation d'air même en l'absence de frissons."
+      ],
+      correctAnswer: [1, 3],
+      type: "checkboxes"
+    },
+
+    // CONSEILS POUR L'HYPOTENSION ORTHOSTATIQUE
+
+    {
+      question: "Quels conseils donner à une personne souffrant d'hypotension orthostatique?",
+      choices: [
+        "Limiter les apports liquidiens à deux litres par jour, même en cas de pertes liquidiennes.",
+        "Si les épisodes surviennent surtout après les repas, limiter les portions et éviter les repas copieux.",
+        "Privilégier les bains chauds.",
+        "S'hydrater adéquatement : boire au moins deux litres de liquide par jour ou plus en cas de pertes liquidiennes, sauf en présence d'une restriction liquidienne prescrite.",
+        "Éviter la forte chaleur et la consommation d'alcool."
+      ],
+      correctAnswer: [1, 3, 4],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels conseils respecter avant de se lever en cas d'hypotension orthostatique?",
+      choices: [
+        "Faire une pause sur le bord du lit et remuer les jambes et les pieds avant de se lever.",
+        "Rester assis et garder les jambes et les pieds immobiles avant de se lever.",
+        "Faire les exercices de flexion-extension des chevilles uniquement après s'être levé.",
+        "Faire des exercices de flexion-extension des chevilles et d'ouverture-fermeture des mains en position assise avant de se lever.",
+        "Passer directement de la position couchée à la position debout, puis faire une pause."
+      ],
+      correctAnswer: [0, 3],
+      type: "checkboxes"
+    },
+    {
+      question: "Quels conseils concernant le repos, la mobilité et les bas de contention aident à prévenir l'hypotension orthostatique?",
+      choices: [
+        "Dormir ou se reposer à plat plutôt qu'en position semi-assise.",
+        "Dormir ou se reposer en position semi-assise.",
+        "Porter des bas de contention adaptés à sa situation après avoir consulté un professionnel de la santé.",
+        "Privilégier une station debout prolongée et immobile.",
+        "Éviter la station debout prolongée et l'alitement prolongé."
+      ],
+      correctAnswer: [1, 2, 4],
+      type: "checkboxes"
+    }
+  ]
+},
      preventionInfections2: {
   subject: "Soins infirmiers",
   title: "Prévention et contrôle des infections - Microorganismes",
