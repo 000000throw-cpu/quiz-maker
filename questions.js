@@ -337,7 +337,7 @@ const quizBanks = {
   },
 EC1: {
     subject: "Soins infirmiers",
-    title: "Évaluation clinique 1 ${(Test 1)}",
+    title: "Évaluation clinique 1",
     description: "Faites le test",
     questions: [
       {
