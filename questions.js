@@ -392,17 +392,19 @@ EC1: {
       correctAnswer: [1, 2],
       type: "checkboxes"
     },
-    {
-      question: "Quels facteurs liés aux activités et au milieu de vie influencent la température corporelle selon le cours?",
-      choices: [
-        "L'exercice physique",
-        "Le moment choisi pour la prise du pouls",
-        "Le site de mesure de la pression artérielle",
-        "L'environnement"
-      ],
-      correctAnswer: [0, 3],
-      type: "checkboxes"
-    },
+
+{
+  question: "Quels facteurs liés aux activités et au milieu de vie influencent la température corporelle selon le cours?",
+  choices: [
+    "L'exercice physique",
+    "La fréquence des repas",
+    " La durée des périodes de repos",
+    "L'environnement"
+  ],
+  correctAnswer: [0, 3],
+  type: "checkboxes"
+},
+
 
     // TEMPÉRATURE CHEZ LES PERSONNES ÂGÉES
 
