@@ -1777,6 +1777,61 @@ pdsp2: {
         }
     ],
   },
+     SS2: {
+  subject: "Soins infirmiers",
+  title: "Système de santé",
+  description: "Faites le test",
+  questions: [
+    {
+  question: "Que veux dire CISSS",
+  correctAnswer: ["centres intégrés de santé et de services sociaux"],
+  type: "text"
+    },
+    {
+  question: "Que veux dire CIUSSS",
+  correctAnswer: ["centres intégrés universitaires de santé et de services sociaux"],
+  type: "text"
+    },
+    {
+  question: "Que veux dire CLSC",
+  correctAnswer: ["Centres locaux de services communautaires"],
+  type: "text"
+    },
+    {
+  question: "Que veux dire CHSLD",
+  correctAnswer: ["Centres d'hébergement et de soins de longue durée"],
+  type: "text"
+    },
+    {
+  question: "Que veux dire CH",
+  correctAnswer: ["Centres hospitaliers"],
+  type: "text"
+    },
+    {
+  question: "Que veux dire CH",
+  correctAnswer: ["Centres hospitaliers"],
+  type: "text"
+    },
+    {
+    question: "Pour assurer la {{protection du public}}, l'infirmière doit posséder les {{connaissances}} et les {{compétences}} nécessaires à une {{pratique professionnelle}} prudente et diligente reconnue par un {{permis d'exercice}}.",
+    type: "fill-blank"
+    },
+    {
+  question: "Quel palier du système de santé alloue les budgets, prend les grandes décisions en matière de santé Québec et emplois de tous les gens qui travaillent au Québec?",
+  correctAnswer: ["Centrale"],
+  type: "text"
+    },
+    {
+  question: "Quel palier du système de santé donne les services a sa population? (CISSS et CIUSSS)",
+  correctAnswer: ["Locale"],
+  type: "text"
+    },
+    {
+  question: "Quels sont les 4 domaines d'activités de l'infirmière",
+  correctAnswer: ["Clinique", "Gestion", "Enseignement", "Recherche"],
+  type: "text"
+    },
+  ]},
      pharmacocinetique1: {
   subject: "Soins infirmiers",
   title: "Pharmacocinétique - Test 1",
