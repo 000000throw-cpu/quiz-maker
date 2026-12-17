@@ -665,6 +665,244 @@ EC1: {
     }
   ]
 },
+     pdsp2: {
+    subject: "Soins infirmiers",
+    title: "PDSP 2",
+    description: "Faites le test",
+    questions: [
+      
+{
+  question: "Lequel des éléments suivants constitue un facteur de risque extrinsèque des lésions de pression?",
+  choices: [
+    "La diminution de l'élasticité cutanée",
+    "L'altération de la sensibilité cutanée",
+    "Le cisaillement",
+    "La diminution de la perfusion tissulaire"
+  ],
+  correctAnswer: 2,
+  type: "radio"
+},
+{
+  question: "Lequel des facteurs de risque des lésions de pression est considéré comme extrinsèque?",
+  choices: [
+    "La friction",
+    "La fragilité cutanée",
+    "La diminution de la masse musculaire",
+    "L'altération de la circulation sanguine"
+  ],
+  correctAnswer: 0,
+  type: "radio"
+},
+{
+  question: "Parmi les facteurs suivants, lequel est un facteur de risque extrinsèque des lésions de pression?",
+  choices: [
+    "La déshydratation",
+    "La diminution de l'épaisseur de la peau",
+    "La dénutrition",
+    "L'humidité"
+  ],
+  correctAnswer: 3,
+  type: "radio"
+},
+
+{
+  question: "Lequel des éléments suivants constitue un facteur de risque intrinsèque des lésions de pression?",
+  choices: [
+    "La friction répétée de la peau",
+    "La perturbation des stimulus sensoriels",
+    "L'exposition prolongée à l'humidité",
+    "Le cisaillement des tissus"
+  ],
+  correctAnswer: 1,
+  type: "radio"
+},
+{
+  question: "Lequel des facteurs de risque des lésions de pression est considéré comme intrinsèque?",
+  choices: [
+    "La pression prolongée sur les tissus",
+    "Le frottement de la peau contre la literie",
+    "L'accumulation d'humidité à la surface de la peau",
+    "La perturbation de la fonction motrice"
+  ],
+  correctAnswer: 3,
+  type: "radio"
+},
+{
+  question: "Parmi les facteurs suivants, lequel constitue un facteur de risque intrinsèque des lésions de pression?",
+  choices: [
+    "L'altération du niveau de conscience",
+    "Le déplacement des tissus sous l'effet du cisaillement",
+    "La compression prolongée des tissus contre le matelas",
+    "La macération cutanée causée par une exposition prolongée à l'humidité"
+  ],
+  correctAnswer: 0,
+  type: "radio"
+},
+{
+  question: "Nommez le stade de lésion de pression: Peau sans bris (intacte) qui présente une zone bien définie d'érythème qui ne blanchit pas à la pression du doigt, habituellement située sur une proéminence osseuse.",
+  choices: [
+    "Stade 1",
+    "Stade 2",
+    "Stade 3",
+    "Stade 4",
+    "Stade indeterminé"
+  ],
+  correctAnswer: 0,
+  type: "radio"
+},
+      {
+  question: "Nommez le stade de lésion de pression: Perte tissulaire partielle de l'épiderme et du derme qui a l'aspect d'une plaie superficielle dont le lit est rouge rosé et humide.",
+  choices: [
+    "Stade 1",
+    "Stade 2",
+    "Stade 3",
+    "Stade 4",
+    "Stade indeterminé"
+  ],
+  correctAnswer: 1,
+  type: "radio"
+},
+      {
+  question: "Nommez le stade de lésion de pression: Perte tissulaire complète. Le tissu sous-cutané peut être visible, mais non les os, les tendons et les muscles.",
+  choices: [
+    "Stade 1",
+    "Stade 2",
+    "Stade 3",
+    "Stade 4",
+    "Stade indeterminé"
+  ],
+  correctAnswer: 2,
+  type: "radio"
+},
+      {
+  question: "Nommez le stade de lésion de pression: Perte tissulaire complète qui expose ou atteint des structures internes telles que le fascia, le muscle, le tendon, le ligament, le cartilage ou l'os.",
+  choices: [
+    "Stade 1",
+    "Stade 2",
+    "Stade 3",
+    "Stade 4",
+    "Stade indeterminé"
+  ],
+  correctAnswer: 3,
+  type: "radio"
+},
+      {
+  question: "Nommez le stade de lésion de pression: Perte tissulaire complète dont la base est recouverte de tissus nécrotiques humides (jaunes, beiges, gris, ou bruns) ou secs (bruns ou noirs) dans le lit de la plaie.",
+  choices: [
+    "Stade 1",
+    "Stade 2",
+    "Stade 3",
+    "Stade 4",
+    "Stade indeterminé"
+  ],
+  correctAnswer: 4,
+  type: "radio"
+},
+      
+{
+  question: "Quels énoncés respectent les principes directeurs encadrant l'utilisation des mesures de contrôle?",
+  choices: [
+    "Utiliser une mesure de contrôle dès qu'un risque pour la sécurité est prévisible, même s'il n'est pas imminent.",
+    "Utiliser une mesure de contrôle uniquement comme mesure de sécurité dans un contexte de risque imminent.",
+    "Utiliser une mesure de contrôle seulement en dernier recours.",
+    "Utiliser une mesure de contrôle avant les mesures de remplacement lorsque son efficacité est jugée supérieure."
+  ],
+  correctAnswer: [1, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels principes directeurs doivent être respectés lors de l'utilisation des mesures de contrôle?",
+  choices: [
+    "Utiliser la mesure de contrôle la moins contraignante possible.",
+    "Privilégier la mesure offrant le contrôle le plus efficace, même si une mesure moins contraignante est suffisante.",
+    "Assurer le confort de la personne et exercer une supervision attentive.",
+    "Assurer le confort de la personne et limiter la supervision aux moments où elle manifeste de l'inconfort."
+  ],
+  correctAnswer: [0, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels énoncés font partie des principes directeurs encadrant l'utilisation des mesures de contrôle?",
+  choices: [
+    "Confier exclusivement l'évaluation et le suivi des mesures de contrôle à l'équipe soignante.",
+    "Respecter les protocoles de l'établissement.",
+    "Respecter les procédures propres à l'unité de soins même lorsqu'elles diffèrent des protocoles de l'établissement.",
+    "S'assurer que l'utilisation des mesures de contrôle est évaluée et suivie par le conseil d'administration de l'établissement."
+  ],
+  correctAnswer: [1, 3],
+  type: "checkboxes"
+},
+
+{
+  question: "Quels équipements permettent de réduire les risques liés aux chutes chez le client?",
+  choices: [
+    "Des pantoufles à semelles antidérapantes",
+    "Des bas de contention",
+    "Des protecteurs de hanches",
+    "Des protecteurs de talons"
+  ],
+  correctAnswer: [0, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels équipements sont recommandés pour réduire les risques liés aux chutes selon les notions du cours?",
+  choices: [
+    "Un bracelet d'identification",
+    "Un bracelet de télésurveillance",
+    "Un coussin de positionnement",
+    "Une pince à long manche"
+  ],
+  correctAnswer: [1, 3],
+  type: "checkboxes"
+},
+
+{
+  question: "Quels énoncés décrivent l'importance du positionnement chez un client?",
+  choices: [
+    "Éliminer la nécessité de mobiliser régulièrement le client.",
+    "Éviter l'apparition des lésions de pression.",
+    "Maintenir la force musculaire.",
+    "Augmenter la force musculaire sans nécessiter d'activité physique."
+  ],
+  correctAnswer: [1, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels sont les bienfaits d'un positionnement adéquat chez un client?",
+  choices: [
+    "Augmenter l'amplitude pulmonaire.",
+    "Maintenir une fréquence respiratoire constante, peu importe l'état du client.",
+    "Compenser entièrement les effets de l'immobilité prolongée.",
+    "Éviter certaines complications, notamment la pneumonie et la phlébite."
+  ],
+  correctAnswer: [0, 3],
+  type: "checkboxes"
+},
+
+{
+  question: "Quelles interventions l'infirmière doit-elle effectuer lors d'un changement de position?",
+  choices: [
+    "Choisir le positionnement le plus approprié selon l'état du client afin de prévenir les lésions de pression.",
+    "Privilégier un positionnement standard selon le diagnostic, indépendamment de la condition actuelle du client.",
+    "Maintenir l'alignement des épaules et des hanches sans tenir compte de la position des pieds.",
+    "Assurer un bon alignement corporel des épaules, des hanches et des pieds, en utilisant un appareillage au besoin."
+  ],
+  correctAnswer: [0, 3],
+  type: "checkboxes"
+},
+{
+  question: "Quelles interventions l'infirmière doit-elle effectuer après avoir positionné un client?",
+  choices: [
+    "Déterminer le prochain changement de position uniquement selon l'horaire établi.",
+    "Vérifier le degré de bien-être et de confort du client dans sa nouvelle position.",
+    "Déterminer le moment du prochain changement de position selon l'état du client.",
+    "Considérer le positionnement comme confortable dès que l'alignement corporel est respecté, sans consulter le client."
+  ],
+  correctAnswer: [1, 2],
+  type: "checkboxes"
+},
+
+    ]},
      preventionInfections2: {
   subject: "Soins infirmiers",
   title: "Prévention et contrôle des infections - Microorganismes",
