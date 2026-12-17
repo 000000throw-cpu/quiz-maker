@@ -1775,6 +1775,19 @@ pdsp2: {
     description: "Questions générales sur l'examen clinique.",
     questions: [
          {
+    question: "Complétez le tableau sur les régions de l'abdomen.",
+    type: "fill-blank",
+    table: {
+        headers: ["", "", ""],
+        rows: [
+            ["{{Hypocondre droit}}", "{{Épigastre}}" , "{{Hypocondre gauche}}"],
+          ["{{Flanc droit}}", "{{Région périombilicale}}" , "{{Flanc gauche}}"],
+          ["{{Région illiaque droit}}", "{{Hypogastre}}" , "{{Région illiaque gauche}}"],
+            
+        ]
+    }
+},
+         {
     question: "Complétez le tableau sur l'IMC (kg/m²).",
     type: "fill-blank",
     table: {
