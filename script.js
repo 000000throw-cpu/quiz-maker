@@ -159,6 +159,54 @@
         image: question.image || null,
         imageAlt: question.imageAlt || question.question,
       };
+      if (question.type === "fill-blank" && question.table) {
+    const correctAnswers = [];
+
+    const rows = question.table.rows.map(row =>
+        row.map(cell => {
+            const parts = [];
+            const regex = /\{\{(.*?)\}\}/g;
+
+            let lastIndex = 0;
+            let match;
+
+            while ((match = regex.exec(cell)) !== null) {
+                parts.push({
+                    text: cell.slice(lastIndex, match.index)
+                });
+
+                const index = correctAnswers.length;
+
+                correctAnswers.push(
+                    match[1].split("|").map(answer => answer.trim())
+                );
+
+                parts.push({
+                    blankIndex: index
+                });
+
+                lastIndex = regex.lastIndex;
+            }
+
+            parts.push({
+                text: cell.slice(lastIndex)
+            });
+
+            return parts;
+        })
+    );
+
+    return {
+        ...imageData,
+        question: question.question,
+        type: "fill-blank",
+        table: {
+            headers: question.table.headers,
+            rows
+        },
+        correctAnswers
+    };
+}
       if (question.type === "fill-blank") {
         const parts = [];
         const correctAnswers = [];
@@ -963,7 +1011,148 @@
        FILL IN THE BLANKS QUESTIONS
     ======================================== */
 
+function renderFillBlankTable(question) {
+    const container = createElement("div", "fill-blank-question");
+    const wrapper = createElement("div", "fill-blank-table-wrapper");
+    const table = createElement("table", "fill-blank-table");
+
+    const answers = selections[currentQuestion];
+    const locked = submitted[currentQuestion];
+
+    // Table headers
+    const thead = document.createElement("thead");
+    const headerRow = document.createElement("tr");
+
+    question.table.headers.forEach(header => {
+        const th = createElement("th", "", header);
+        th.scope = "col";
+        headerRow.appendChild(th);
+    });
+
+    thead.appendChild(headerRow);
+    table.appendChild(thead);
+
+    // Table body
+    const tbody = document.createElement("tbody");
+
+    question.table.rows.forEach(row => {
+        const tr = document.createElement("tr");
+
+        row.forEach(cell => {
+            const td = document.createElement("td");
+
+            cell.forEach(part => {
+                if (part.blankIndex === undefined) {
+                    td.appendChild(
+                        document.createTextNode(part.text)
+                    );
+                    return;
+                }
+
+                const index = part.blankIndex;
+                const input = document.createElement("input");
+
+                input.type = "text";
+                input.className = "fill-blank-input";
+                input.placeholder = "Réponse...";
+                input.autocomplete = "off";
+                input.value = answers[index] || "";
+                input.disabled = locked;
+
+                input.setAttribute(
+                    "aria-label",
+                    `Réponse ${index + 1}`
+                );
+
+                input.addEventListener("input", () => {
+                    answers[index] = input.value;
+                });
+
+                // Answer feedback
+                if (locked) {
+                    const correct = question.correctAnswers[index].some(
+                        accepted =>
+                            normalizeAnswer(accepted) ===
+                            normalizeAnswer(answers[index] || "")
+                    );
+
+                    input.classList.add(
+                        correct ? "correct-answer" : "wrong-answer"
+                    );
+                }
+
+                td.appendChild(input);
+            });
+
+            tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+    });
+
+    table.appendChild(tbody);
+    wrapper.appendChild(table);
+    container.appendChild(wrapper);
+
+    // Feedback
+    const feedback = createElement("div", "text-feedback");
+
+    if (locked) {
+        const correct = isFillBlankCorrect(question, answers);
+
+        feedback.classList.add(
+            correct ? "correct-text" : "wrong-text"
+        );
+
+        feedback.textContent = correct
+            ? "✓ Bonne réponse! +1 point"
+            : "✕ Réponse incorrecte. 0 point.";
+
+        if (!correct) {
+            feedback.appendChild(
+                createElement(
+                    "p",
+                    "",
+                    "Bonnes réponses : " +
+                    question.correctAnswers
+                        .map(group => group.join(" / "))
+                        .join(", ")
+                )
+            );
+        }
+
+    } else {
+        const checkBtn = createElement(
+            "button",
+            "button check-answer-btn",
+            "Vérifier les réponses"
+        );
+
+        checkBtn.type = "button";
+        checkBtn.id = "check-answer";
+
+        checkBtn.addEventListener("click", () => {
+            if (answers.some(answer => !answer.trim())) {
+                showMessage("Veuillez remplir toutes les cases.");
+                return;
+            }
+
+            submitted[currentQuestion] = true;
+            renderQuiz();
+        });
+
+        container.appendChild(checkBtn);
+    }
+
+    container.appendChild(feedback);
+
+    return container;
+}
+
   function renderFillBlankQuestion(question) {
+    if (question.table) {
+    return renderFillBlankTable(question);
+}
     const container = createElement("div", "fill-blank-question");
     const sentence = createElement("div", "fill-blank-sentence");
 
