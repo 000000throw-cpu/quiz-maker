@@ -1850,12 +1850,12 @@ pdsp2: {
     {
   question: "Quels sont les champs d'exercise infirmier?",
   correctAnswer: ["Déterminer et assurer le plan de soins et de traitements infirmiers","Évaluer l'état de santé", "Prodiguer des soins"],
-  type: "text"
+  type: "text-multiple"
     },
     {
   question: "Quels sont les rôles de l'infirmier?",
   correctAnswer: ["Soignante","Éducatrice", "Coordonnatrice", "Collaboratrice"],
-  type: "text"
+  type: "text-multiple"
     },
   ]
   },
