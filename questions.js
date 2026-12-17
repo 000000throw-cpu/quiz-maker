@@ -1829,7 +1829,7 @@ pdsp2: {
     {
   question: "Quels sont les 4 domaines d'activités de l'infirmière",
   correctAnswer: ["Clinique", "Gestion", "Enseignement", "Recherche"],
-  type: "text"
+  type: "text-multiple"
     },
   ]},
      pharmacocinetique1: {
