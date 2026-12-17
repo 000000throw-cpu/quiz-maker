@@ -665,7 +665,7 @@ EC1: {
     }
   ]
 },
-     pdsp2: {
+pdsp2: {
     subject: "Soins infirmiers",
     title: "PDSP 2",
     description: "Faites le test",
@@ -899,6 +899,153 @@ EC1: {
     "Considérer le positionnement comme confortable dès que l'alignement corporel est respecté, sans consulter le client."
   ],
   correctAnswer: [1, 2],
+  type: "checkboxes"
+},
+       { 
+       question: "Nommez 4 saillies osseuses sujettes à une lésion de pression en décubitus dorsal sur le dos",
+       correctAnswer: [
+  "Os occipital" ||
+  "Omoplate" ||
+  "Apophyse épineuse" ||
+  "Coude" ||
+  "Crête iliaque" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Tendon d'Achille" ||
+  "Talon" ||
+  "Plante du pied",  "Os occipital" ||
+  "Omoplate" ||
+  "Apophyse épineuse" ||
+  "Coude" ||
+  "Crête iliaque" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Tendon d'Achille" ||
+  "Talon" ||
+  "Plante du pied",  "Os occipital" ||
+  "Omoplate" ||
+  "Apophyse épineuse" ||
+  "Coude" ||
+  "Crête iliaque" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Tendon d'Achille" ||
+  "Talon" ||
+  "Plante du pied",  "Os occipital" ||
+  "Omoplate" ||
+  "Apophyse épineuse" ||
+  "Coude" ||
+  "Crête iliaque" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Tendon d'Achille" ||
+  "Talon" ||
+  "Plante du pied"
+],
+       type: "text-multiple" 
+       },
+       { 
+       question: "Nommez 4 saillies osseuses sujettes à une lésion de pression en Fowler assis à 90°",
+       correctAnswer: [  "Omoplate" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Genou postérieur" ||
+  "Plante du pied",  "Omoplate" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Genou postérieur" ||
+  "Plante du pied",  "Omoplate" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Genou postérieur" ||
+  "Plante du pied",  "Omoplate" ||
+  "Sacrum" ||
+  "Ischion" ||
+  "Genou postérieur" ||
+  "Plante du pied"],
+       type: "text-multiple" 
+       },
+      { 
+       question: "Nommez 4 saillies osseuses sujettes à une lésion de pression en décubitus latéral sur le côté",
+       correctAnswer: [  "Oreille" ||
+  "Épaule" ||
+  "Épine iliaque antérieure" ||
+  "Trochanter" ||
+  "Cuisse" ||
+  "Genou interne" ||
+  "Genou externe" ||
+  "Jambe inférieure" ||
+  "Malléole interne" ||
+  "Malléole externe" ||
+  "Bordure latérale du pied" ||
+  "Genou postérieur",  "Oreille" ||
+  "Épaule" ||
+  "Épine iliaque antérieure" ||
+  "Trochanter" ||
+  "Cuisse" ||
+  "Genou interne" ||
+  "Genou externe" ||
+  "Jambe inférieure" ||
+  "Malléole interne" ||
+  "Malléole externe" ||
+  "Bordure latérale du pied" ||
+  "Genou postérieur",  "Oreille" ||
+  "Épaule" ||
+  "Épine iliaque antérieure" ||
+  "Trochanter" ||
+  "Cuisse" ||
+  "Genou interne" ||
+  "Genou externe" ||
+  "Jambe inférieure" ||
+  "Malléole interne" ||
+  "Malléole externe" ||
+  "Bordure latérale du pied" ||
+  "Genou postérieur",  "Oreille" ||
+  "Épaule" ||
+  "Épine iliaque antérieure" ||
+  "Trochanter" ||
+  "Cuisse" ||
+  "Genou interne" ||
+  "Genou externe" ||
+  "Jambe inférieure" ||
+  "Malléole interne" ||
+  "Malléole externe" ||
+  "Bordure latérale du pied" ||
+  "Genou postérieur"],
+       type: "text-multiple" 
+       },
+      
+{
+  question: "Quels éléments font partie des six facteurs de risque de lésions de pression étudiés dans le cours?",
+  choices: [
+    "La perfusion tissulaire",
+    "La perception sensorielle",
+    "L'élasticité cutanée",
+    "L'humidité"
+  ],
+  correctAnswer: [1, 3],
+  type: "checkboxes"
+},
+{
+  question: "Parmi les éléments suivants, lesquels font partie des six facteurs de risque de lésions de pression étudiés?",
+  choices: [
+    "L'activité",
+    "L'équilibre postural",
+    "La mobilité",
+    "La coordination musculaire"
+  ],
+  correctAnswer: [0, 2],
+  type: "checkboxes"
+},
+{
+  question: "Quels éléments correspondent aux six facteurs de risque de lésions de pression selon les notions du cours?",
+  choices: [
+    "L'intégrité cutanée",
+    "La nutrition",
+    "La circulation sanguine périphérique",
+    "La friction et le cisaillement"
+  ],
+  correctAnswer: [1, 3],
   type: "checkboxes"
 },
 
