@@ -1808,11 +1808,6 @@ pdsp2: {
   type: "text"
     },
     {
-  question: "Que veux dire CH",
-  correctAnswer: ["Centres hospitaliers"],
-  type: "text"
-    },
-    {
     question: "Pour assurer la protection du public, l'infirmière doit posséder les {{connaissances}} et les {{compétences}} nécessaires à une {{pratique professionnelle}} prudente et diligente reconnue par un {{permis d'exercice}}.",
     type: "fill-blank"
     },
