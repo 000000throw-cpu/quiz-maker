@@ -1782,7 +1782,7 @@ pdsp2: {
         rows: [
             ["{{Hypocondre droit}}", "{{Épigastre}}" , "{{Hypocondre gauche}}"],
           ["{{Flanc droit}}", "{{Région périombilicale}}" , "{{Flanc gauche}}"],
-          ["{{Région illiaque droit}}", "{{Hypogastre}}" , "{{Région illiaque gauche}}"],
+          ["{{Région illiaque droite}}", "{{Hypogastre}}" , "{{Région illiaque gauche}}"],
             
         ]
     }
@@ -1795,7 +1795,7 @@ pdsp2: {
         rows: [
             ["Inférieur à 18,5", "{{Poids insuffisant|Maigreur}}"],
             ["18,5 à 24,9", "{{Poids normal}}"],
-            ["25,0 à 29,9", "{{Poids normal|Surpoids}}"]
+            ["25,0 à 29,9", "{{Embonpoint|Surpoids}}"],
             ["30,0 à 34,9", "{{Obésité Classe I|Obésité Classe 1|Obésité I|Obésité 1}}"],
             ["35,0 à 39,9", "{{Obésité Classe II|Obésité Classe 2|Obésité II|Obésité 2}}"],
             ["40,0 et plus", "{{Obésité Classe III|Obésité Classe 3|Obésité III|Obésité 3}}"]
