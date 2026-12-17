@@ -40,7 +40,7 @@
 const quizBanks = {
   pdsp1: {
     subject: "Soins infirmiers - Labo",
-    title: "PDSP",
+    title: "PDSP 1",
     description: "Faites le test",
     questions: [
          
@@ -338,7 +338,7 @@ const quizBanks = {
 
 EC1: {
   subject: "Soins infirmiers - Labo",
-  title: "Évaluation clinique 1",
+  title: "Examen clinique #1",
   description: "Faites le test",
   questions: [
     {
@@ -1048,8 +1048,109 @@ pdsp2: {
   correctAnswer: [1, 3],
   type: "checkboxes"
 },
-
     ]},
+     EC1etPDSP12Terminologie: {
+    subject: "Soins infirmiers",
+    title: "PDSP 1/2 et Examen clinique #1 -Terminologie",
+    description: "Questions de terminologie",
+    questions: [
+      
+{
+    question: "Je permets de comprendre comment les systèmes musculaire, squelettique et nerveux travaillent ensemble pour maintenir l'équilibre, la posture et l'alignement corporel. Qui suis-je?",
+    correctAnswer: ["Biomécanique", "La biomécanique"],
+    type: "text"
+}, {
+    question: "Je suis la disposition équilibrée des différentes parties du corps les unes par rapport aux autres, sur les plans vertical et horizontal. Qui suis-je?",
+    correctAnswer: ["Alignement corporel", "L'alignement corporel"],
+    type: "text"
+}, {
+    question: "Je suis la force mécanique exercée parallèlement à la peau et causée par la force gravitationnelle descendante (pression) et la résistance (friction) entre la personne et une surface. Qui suis-je?",
+    correctAnswer: ["Cisaillement", "Le cisaillement"],
+    type: "text"
+}, {
+    question: "Je suis la force mécanique exercée lorsque deux surfaces se déplacent l'une par rapport à l'autre. Qui suis-je?",
+    correctAnswer: ["Friction", "La friction"],
+    type: "text"
+}, {
+    question: "Je suis une difficulté à avaler ou un trouble de la déglutition. Qui suis-je?",
+    correctAnswer: ["Dysphagie", "La dysphagie"],
+    type: "text"
+}, {
+    question: "Je suis la sensation de bouche sèche liée à une baisse ou à une absence de production de salive. Qui suis-je?",
+    correctAnswer: ["Xérostomie", "La xérostomie"],
+    type: "text"
+},
+
+{
+    question: "Je suis un processus de défense qui vise à renforcer le système immunitaire en augmentant la température corporelle. Qui suis-je?",
+    correctAnswer: ["Fièvre", "La fièvre", "Pyrexie", "La pyrexie"],
+    type: "text"
+}, {
+    question: "Je suis une élévation anormale et incontrôlée de la température corporelle centrale au-delà de 38 °C. Qui suis-je?",
+    correctAnswer: ["Hyperthermie", "L'hyperthermie"],
+    type: "text"
+}, {
+    question: "Je corresponds à une température corporelle centrale inférieure à 35 °C. Qui suis-je?",
+    correctAnswer: ["Hypothermie", "L'hypothermie"],
+    type: "text"
+}, {
+    question: "Je corresponds à une fréquence cardiaque inférieure à 60 battements/min. Qui suis-je?",
+    correctAnswer: ["Bradycardie", "La bradycardie"],
+    type: "text"
+}, {
+    question: "Je corresponds à une fréquence cardiaque supérieure à 100 battements/min. Qui suis-je?",
+    correctAnswer: ["Tachycardie", "La tachycardie"],
+    type: "text"
+}, {
+    question: "Je suis une anomalie du rythme cardiaque caractérisée notamment par un rythme irrégulier. Qui suis-je?",
+    correctAnswer: ["Arythmie", "L'arythmie", "Arythmie cardiaque"],
+    type: "text"
+}, {
+    question: "Je corresponds à une fréquence respiratoire inférieure à 12 respirations/min. Qui suis-je?",
+    correctAnswer: ["Bradypnée", "La bradypnée"],
+    type: "text"
+}, {
+    question: "Je corresponds à une fréquence respiratoire supérieure à 20 respirations/min. Qui suis-je?",
+    correctAnswer: ["Tachypnée", "La tachypnée"],
+    type: "text"
+}, {
+    question: "Je suis une difficulté respiratoire qui survient lorsque la personne est en position allongée et qui est soulagée lorsqu'elle s'assoit ou se lève. Qui suis-je?",
+    correctAnswer: ["Orthopnée", "L'orthopnée"],
+    type: "text"
+}, {
+    question: "Je suis une sensation subjective et désagréable de difficulté ou de gêne à respirer. Qui suis-je?",
+    correctAnswer: ["Dyspnée", "La dyspnée"],
+    type: "text"
+}, {
+    question: "Je suis un arrêt momentané et de durée variable de la respiration. Qui suis-je?",
+    correctAnswer: ["Apnée", "L'apnée"],
+    type: "text"
+}, {
+    question: "Je suis une respiration normale sur les plans de la fréquence et de l'amplitude. Qui suis-je?",
+    correctAnswer: ["Eupnée", "L'eupnée"],
+    type: "text"
+}, {
+    question: "Je corresponds à une pression artérielle systolique inférieure à 100 mmHg ou à une pression artérielle diastolique inférieure à 60 mmHg. Qui suis-je?",
+    correctAnswer: ["Hypotension", "L'hypotension", "Hypotension artérielle", "L'hypotension artérielle"],
+    type: "text"
+}, {
+    question: "Je corresponds à une pression artérielle systolique supérieure à 139 mmHg ou à une pression artérielle diastolique supérieure à 89 mmHg. Qui suis-je?",
+    correctAnswer: ["Hypertension", "L'hypertension", "Hypertension artérielle", "L'hypertension artérielle", "HTA"],
+    type: "text"
+}, {
+    question: "Je suis une diminution de la pression artérielle systolique d'au moins 20 mmHg ou de la pression artérielle diastolique d'au moins 10 mmHg lors du passage de la position couchée à la position assise ou debout. Qui suis-je?",
+    correctAnswer: ["Hypotension orthostatique", "L'hypotension orthostatique"],
+    type: "text"
+}, {
+    question: "Que signifie l'acronyme PDSP?",
+    correctAnswer: [
+        "Principes pour le déplacement sécuritaire de personnes",
+        "Les principes pour le déplacement sécuritaire de personnes"
+    ],
+    type: "text"
+},
+    ]
+  },
      preventionInfections2: {
   subject: "Soins infirmiers - Labo",
   title: "Prévention et contrôle des infections - Microorganismes",
