@@ -1050,7 +1050,7 @@ pdsp2: {
 },
     ]},
      EC1etPDSP12Terminologie: {
-    subject: "Soins infirmiers",
+    subject: "Soins infirmiers - Labo",
     title: "PDSP 1/2 et Examen clinique #1 -Terminologie",
     description: "Questions de terminologie",
     questions: [
@@ -1454,6 +1454,41 @@ pdsp2: {
   title: "Prévention et contrôle des infections - Terminologie",
   description: "Identifier les termes associés à la prévention et au contrôle des infections à partir de leurs définitions.",
   questions: [
+                {
+      question: "Que veux dire BGNMR",
+      correctAnswer: [
+        "bacilles à Gram négatif multirésistants", "bacilles Gram négatif multirésistants"
+      ],
+      type: "text"
+    },
+           {
+      question: "Que veux dire MPOC",
+      correctAnswer: [
+        "maladie pulmonaire obstructive chronique",
+      ],
+      type: "text"
+    },
+    {
+      question: "Que veux dire C. difficile",
+      correctAnswer: [
+        "Clostridium difficile",
+      ],
+      type: "text"
+    },
+    {
+      question: "Que veux dire ERV",
+      correctAnswer: [
+        "Entérocoque résistant à la vancomycine",
+      ],
+      type: "text"
+    },
+    {
+      question: "Que veux dire SARM",
+      correctAnswer: [
+        "Staphylocoque aureus résistant à la méthiciline",
+      ],
+      type: "text"
+    },
     {
       question: "Je fais partie de l'un des quatre grands types suivants : bactéries, virus, mycètes et parasites. Je suis susceptible de provoquer une infection. Qui suis-je?",
       correctAnswer: [
