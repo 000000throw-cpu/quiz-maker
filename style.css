@@ -1157,3 +1157,78 @@ body {
   *, *::before, *::after { transition: none !important; }
   #quiz-list .quiz-selection-card:hover { transform: none; }
 }
+
+/* ========================================
+   FILL IN THE BLANK TABLE
+======================================== */
+
+.fill-blank-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+    border: 1px solid #ded8cc;
+    border-radius: 10px;
+}
+
+.fill-blank-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: left;
+}
+
+.fill-blank-table th {
+    padding: 18px;
+    background-color: #f4f7fc;
+    color: #172033;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.fill-blank-table td {
+    padding: 16px;
+    font-size: 15px;
+    line-height: 1.5;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.fill-blank-table th,
+.fill-blank-table td {
+    border-bottom: 1px solid #ded8cc;
+    border-right: 1px solid #ded8cc;
+}
+
+.fill-blank-table tr:last-child td {
+    border-bottom: none;
+}
+
+.fill-blank-table th:last-child,
+.fill-blank-table td:last-child {
+    border-right: none;
+}
+
+.fill-blank-table .fill-blank-input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 4px 0;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .fill-blank-table {
+        min-width: 420px;
+    }
+
+    .fill-blank-table th,
+    .fill-blank-table td {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
