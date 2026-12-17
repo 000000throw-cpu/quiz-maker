@@ -512,7 +512,7 @@
 
     if (question.type === "fill-blank") {
       // The sentence is rendered with input fields below.
-      questionText.remove();
+      if (!question.table) questionText.remove();
 
       container.appendChild(renderFillBlankQuestion(question));
 
