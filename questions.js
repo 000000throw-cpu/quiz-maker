@@ -1827,6 +1827,39 @@ pdsp2: {
   type: "text-multiple"
     },
   ]},
+      PI:{
+    subject: "Soins infirmiers",
+  title: "Système de santé",
+  description: "Faites le test",
+  questions: [
+    {
+  question: "Qui est responsable d’établir les normes de soins, les règles et les règlements?",
+  correctAnswer: ["OIIQ"],
+  type: "text"
+    },
+    {
+  question: "Quel est le type de profession où il faut être membre professionnel pour porter le titre, mais on a pas d'activités qui est réservé à notre profession. ex:psychologue, travailleur social, ergothérapeute,etc.",
+  correctAnswer: ["Profession à titre réservé"],
+  type: "text"
+    },
+    {
+  question: "Quel est le type de profession où on doit absolument être membre d’un ordre professionnel pour exercer les actes réservés qui sont prévus par la loi. ex:médecin, avocat, notaire, ingénieur, etc.",
+  correctAnswer: ["Profession à exercice exclusif"],
+  type: "text"
+    },
+    {
+  question: "Quels sont les champs d'exercise infirmier?",
+  correctAnswer: ["Déterminer et assurer le plan de soins et de traitements infirmiers","Évaluer l'état de santé", "Prodiguer des soins"],
+  type: "text"
+    },
+    {
+  question: "Quels sont les rôles de l'infirmier?",
+  correctAnswer: ["Soignante","Éducatrice", "Coordonnatrice", "Collaboratrice"],
+  type: "text"
+    },
+  ]
+  },
+     
      pharmacocinetique1: {
   subject: "Soins infirmiers",
   title: "Pharmacocinétique - Test 1",
