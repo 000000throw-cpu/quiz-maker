@@ -1,5 +1,9 @@
 /* ========================================
      QUESTION TYPES
+     -Fill
+     { question:
+          "Les protéases pancréatiques actives dégradent les {{polypeptides|polypeptide}} en {{peptides|peptide}} dans l'{{intestin grêle}}.",
+        type: "fill-blank" },
      -Text
      { question: "Je suis un groupe de cellules ayant une forme et une fonction commune.",
        correctAnswer: "Tissu",
