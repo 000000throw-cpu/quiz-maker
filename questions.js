@@ -42,6 +42,105 @@
     ======================================== */
 
 const quizBanks = {
+     CU131: {
+  subject: "Corps Humain (Exam final)",
+  title: "Theme 13: Le metaboilisme des glucides, lipides et proteines",
+  description: "Faites le test",
+  questions: [
+    { question:
+          "Le métabolisme est l'ensemble des {{réactions|réaction} {{chimiques|chimique}} qui se déroulent à l'intérieur de chaque {{cellule}} d'un être vivant et lui permettent notamment de se {{maintenir}} en {{vie}}, de se {{reproduire}}, de se {{développer}} et de répondre aux {{stimuli}} de son environnement.",
+        type: "fill-blank" },
+    {
+      question: "Je suis l'ensemble des réactions biochimiques et enzymatiques par lesquelles un organisme vivant fabrique des molécules complexes à partir de molécules simples, en consommant de l'énergie. Qui suis-je?",
+      correctAnswer: "anabolisme",
+      type: "text"
+    },
+    {
+      question: "Je suis l’ensemble des réactions biochimiques par lesquelles un organisme dégrade des molécules complexes pour en tirer de l’énergie (sous forme d’ATP ou de chaleur) et des briques de base. Qui suis-je?",
+      correctAnswer: "anabolisme",
+      type: "text"
+    },
+    {
+      question: "Quels sont les fonctions des nutriments?",
+      correctAnswer: ["Production d'ATP", "Unités constitutives", "Réserves de nutriments"],
+      type: "text-multiple"
+    },
+    {
+      question: "Je suis la période d'absorption et de traitement des nutriments qui suit un repas et 4 heures après. Qui suis-je?",
+      correctAnswer: "état postprandial",
+      type: "text"
+    },
+    {
+      question: "Je suis la période pendant laquelle l'organisme est privé de nourriture (et parfois de boisson), généralement à partir d'environ 4 heures après le dernier repas",
+      correctAnswer: "état de jeûne",
+      type: "text"
+    },
+    {
+      question: "La fonction de la respiration cellulaire est {{C6H12O6}} + 6{{O2}} -> 6{{CO2}} + 30-32{{ATP}} + {{chaleur}} + 6{{H20}}",
+      type: "fill-blank"
+    },
+    {
+      question: "Quels sont les fonctions des glucides?",
+      correctAnswer: ["Source d'énergie immédiate", "Unités constitutives", "Faire des réserves"],
+      type: "text-multiple"
+    },
+    {
+      question: "Quels sont les fonctions des triglycérides?",
+      correctAnswer: ["Source d'énergie", "Unités constitutives"],
+      type: "text-multiple"
+    },
+    {
+      question: "Quels sont les fonctions du cholesterol?",
+      correctAnswer: ["Faire des stéroïdes", "Stabilise la membrane cellulaire"],
+      type: "text-multiple"
+    },
+    {
+      question: "Quels sont les fonctions des protéines?",
+      correctAnswer: ["Structurer","Transporter","Réguler","Enzyme" || "Enzymes","Immunitée","Contracter"],
+      type: "text-multiple"
+    },
+    {
+      question: "Les vitamines jouent un rôle de {{coenzymes}}. Ils accélèrent la vitesse des {{réactions}} {{chimiques}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La désamination faite par les {{hépatocytes}} est la dégradation des {{acides aminés}} en résidus d’{{acides aminés}} et en {{groupements aminés}}. Ces derniers seront convertis en {{ammoniac}}, qui est très toxique, alors il est converti en {{urée}}. Par la suite, cette dernière sera excrétée par les {{reins}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La lipolyse est la dégradation de/d' {{triglycérides|triglycéride}} en {{glycérol}} et {{acides gras}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}} en état {{{de jeûne}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La glycogénolyse est la dégradation de/d' {{glycogène}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}} en état {{{de jeûne}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La néoglucogenèse est la transformation de/d' {{glycérol}}, {{acides aminés|acide aminé}} et {{acide lactique}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} en état {{{de jeûne}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La cétogenèse est la dégradation de/d' {{acides gras}} en excès en {{corps cétoniques}}. Ceci est fait par les {{hépatocytes}} en état {{{de jeûne}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La protéolyse est la dégradation de/d' {{protéines|protéine}} en {{acides aminés|acide aminé}}. Ceci est fait par les {{toutes les cellules}} en état {{de jeûne}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La lipogenèse est la transformation de/d' {{acides aminés|acide aminé}} et {{glucides|glucide}} en excès en {{glycérol}} et {{acides gras}} pour etre synthétisé en {{triglycérides|triglycéride}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}}} en état {{postprnadial}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La glycogenèse est la synthèse de/d' {{glucides|glucide}} en {{glycogène}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}}} en état {{postprnadial}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La synthèse des proteines est fait par {{toutes les cellules}} en état en état {{postprnadial}}.",
+      type: "fill-blank"
+    },
+  ]
+},
   pdsp1: {
     subject: "Soins infirmiers - Labo",
     title: "PDSP 1",
