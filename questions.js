@@ -57,7 +57,7 @@ const quizBanks = {
     },
     {
       question: "Je suis l’ensemble des réactions biochimiques par lesquelles un organisme dégrade des molécules complexes pour en tirer de l’énergie (sous forme d’ATP ou de chaleur) et des briques de base. Qui suis-je?",
-      correctAnswer: "anabolisme",
+      correctAnswer: "catabolisme",
       type: "text"
     },
     {
@@ -108,19 +108,19 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La lipolyse est la dégradation de/d' {{triglycérides|triglycéride}} en {{glycérol}} et {{acides gras}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}} en état {{{de jeûne}}.",
+      question: "La lipolyse est la dégradation de/d' {{triglycérides|triglycéride}} en {{glycérol}} et {{acides gras}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}} en état {{de jeûne}}.",
       type: "fill-blank"
     },
     {
-      question: "La glycogénolyse est la dégradation de/d' {{glycogène}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}} en état {{{de jeûne}}.",
+      question: "La glycogénolyse est la dégradation de/d' {{glycogène}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}} en état {{de jeûne}}.",
       type: "fill-blank"
     },
     {
-      question: "La néoglucogenèse est la transformation de/d' {{glycérol}}, {{acides aminés|acide aminé}} et {{acide lactique}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} en état {{{de jeûne}}.",
+      question: "La néoglucogenèse est la transformation de/d' {{glycérol}}, {{acides aminés|acide aminé}} et {{acide lactique}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} en état {{de jeûne}}.",
       type: "fill-blank"
     },
     {
-      question: "La cétogenèse est la dégradation de/d' {{acides gras}} en excès en {{corps cétoniques}}. Ceci est fait par les {{hépatocytes}} en état {{{de jeûne}}.",
+      question: "La cétogenèse est la dégradation de/d' {{acides gras}} en excès en {{corps cétoniques}}. Ceci est fait par les {{hépatocytes}} en état {{de jeûne}}.",
       type: "fill-blank"
     },
     {
