@@ -104,7 +104,7 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La désamination faite par les {{hépatocytes}} est la dégradation des {{acides aminés}} en résidus d’{{acides aminés}} et en {{groupements aminés}}. Ces derniers seront convertis en {{ammoniac}}, qui est très toxique, alors il est converti en {{urée}}. Par la suite, cette dernière sera excrétée par les {{reins}}.",
+      question: "La désamination faite par les {{hépatocytes}} est la dégradation des {{acides aminés}} en résidus d’{{acides aminés}} et en {{groupements aminés|groupement aminés|groupement aminé}}. Ces derniers seront convertis en {{ammoniac}}, qui est très toxique, alors il est converti en {{urée}}. Par la suite, cette dernière sera excrétée par les {{reins}}.",
       type: "fill-blank"
     },
     {
