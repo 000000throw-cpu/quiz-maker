@@ -128,15 +128,15 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La lipogenèse est la transformation de/d' {{acides aminés|acide aminé}} et {{glucides|glucide}} en excès en {{glycérol}} et {{acides gras}} pour etre synthétisé en {{triglycérides|triglycéride}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}}} en état {{postprnadial}}.",
+      question: "La lipogenèse est la transformation de/d' {{acides aminés|acide aminé}} et {{glucides|glucide}} en excès en {{glycérol}} et {{acides gras}} pour etre synthétisé en {{triglycérides|triglycéride}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}}} en état {{postprandial}}.",
       type: "fill-blank"
     },
     {
-      question: "La glycogenèse est la synthèse de/d' {{glucides|glucide}} en {{glycogène}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}}} en état {{postprnadial}}.",
+      question: "La glycogenèse est la synthèse de/d' {{glucides|glucide}} en {{glycogène}}. Ceci est fait par les {{hépatocytes}} et les {{myocytes}}} en état {{postprandial}}.",
       type: "fill-blank"
     },
     {
-      question: "La synthèse des proteines est fait par {{toutes les cellules}} en état en état {{postprnadial}}.",
+      question: "La synthèse des proteines est fait par {{toutes les cellules}} en état en état {{postprandial}}.",
       type: "fill-blank"
     },
   ]
