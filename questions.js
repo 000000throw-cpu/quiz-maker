@@ -48,7 +48,7 @@ const quizBanks = {
   description: "Faites le test",
   questions: [
     { question:
-          "Le métabolisme est l'ensemble des {{réactions|réaction} {{chimiques|chimique}} qui se déroulent à l'intérieur de chaque {{cellule}} d'un être vivant et lui permettent notamment de se {{maintenir}} en {{vie}}, de se {{reproduire}}, de se {{développer}} et de répondre aux {{stimuli}} de son environnement.",
+          "Le métabolisme est l'ensemble des {{réactions|réaction}} {{chimiques|chimique}} qui se déroulent à l'intérieur de chaque {{cellule}} d'un être vivant et lui permettent notamment de se {{maintenir}} en {{vie}}, de se {{reproduire}}, de se {{développer}} et de répondre aux stimuli de son environnement.",
         type: "fill-blank" },
     {
       question: "Je suis l'ensemble des réactions biochimiques et enzymatiques par lesquelles un organisme vivant fabrique des molécules complexes à partir de molécules simples, en consommant de l'énergie. Qui suis-je?",
@@ -76,7 +76,7 @@ const quizBanks = {
       type: "text"
     },
     {
-      question: "La fonction de la respiration cellulaire est {{C6H12O6}} + 6{{O2}} -> 6{{CO2}} + 30-32{{ATP}} + {{chaleur}} + 6{{H20}}",
+      question: "La fonction de la respiration cellulaire est {{C6H12O6}} + 6{{O2}} -> 6{{CO2}} + 30-32{{ATP}} + {{chaleur}} + 6{{H2O}}",
       type: "fill-blank"
     },
     {
