@@ -76,7 +76,7 @@ const quizBanks = {
       type: "text"
     },
     {
-      question: "La fonction de la respiration cellulaire est {{C6H12O6}} + 6{{O2}} -> 6{{CO2}} + 30-32{{ATP}} + {{chaleur}} + 6{{H2O}}",
+      question: "La formule de la respiration cellulaire est {{C6H12O6}} + 6{{O2}} -> 6{{CO2}} + 30-32{{ATP}} + {{chaleur}} + 6{{H2O}}",
       type: "fill-blank"
     },
     {
@@ -116,7 +116,7 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La néoglucogenèse est la transformation de/d' {{glycérol}}, {{acides aminés|acide aminé}} et {{acide lactique}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} en état {{de jeûne}}.",
+      question: "La néoglucogenèse est la transformation de/d' {{glycérol}}, {{acides aminés|acide aminé}} ou {{acide lactique}} en {{glucides|glucide}}. Ceci est fait par les {{hépatocytes}} en état {{de jeûne}}.",
       type: "fill-blank"
     },
     {
@@ -128,7 +128,7 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La lipogenèse est la transformation de/d' {{acides aminés|acide aminé}} et {{glucides|glucide}} en excès en {{glycérol}} et {{acides gras}} pour etre synthétisé en {{triglycérides|triglycéride}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}}} en état {{postprandial}}.",
+      question: "La lipogenèse est la transformation de/d' {{acides aminés|acide aminé}} ou {{glucides|glucide}} en excès en {{glycérol}} et {{acides gras}} pour etre synthétisé en {{triglycérides|triglycéride}}. Ceci est fait par les {{hépatocytes}} et les {{adipocytes}}} en état {{postprandial}}.",
       type: "fill-blank"
     },
     {
@@ -136,11 +136,84 @@ const quizBanks = {
       type: "fill-blank"
     },
     {
-      question: "La synthèse des proteines est fait par {{toutes les cellules}} en état en état {{postprandial}}.",
+      question: "La protéogenèse est la synthèse de/d' {{acides aminés|acide aminé}} en {{protéines|protéine}} par {{toutes les cellules}} en état en état {{postprandial}}.",
       type: "fill-blank"
     },
   ]
 },
+       CU141: {
+  subject: "Corps Humain (Exam final)",
+  title: "Theme 14: Le diabete",
+  description: "Faites le test",
+  questions: [
+    {
+      question: "Je suis le combustible utilisé en état postprandial pour la production d'ATP par la plupart des cellules.. Qui suis-je?",
+      correctAnswer: "Glucide" || "glucides",
+      type: "text"
+    },
+    {
+      question: "Je suis le combustible utilisé en état de jeûne pour la production d'ATP par la plupart des cellules. Qui suis-je?",
+      correctAnswer: ["Acides gras" || "Acide gras", "corps cétoniques", "corp cétonique"],
+      type: "text-multiple"
+    },
+    {
+      question: "Je suis le combustible utilisé en état postprandial pour la production d'ATP par les cellules nerveuses. Qui suis-je?",
+      correctAnswer: ["Glucide" || "glucides","corps cétoniques", "corp cétonique"],
+      type: "text-multiple"
+    },
+    {
+      question: "Je suis l'hormone qui sera produite en état postprandial pour contrôler la glycémie. Qui suis-je?",
+      correctAnswer: ["Glucagon"],
+      type: "text"
+    },
+    {
+      question: "Je suis l'hormone qui sera produite en état de jeûne pour contrôler la glycémie. Qui suis-je?",
+      correctAnswer: ["Insuline"],
+      type: "text"
+    },
+    {
+      question: "Je suis le type de cellule qui produit l'hormone en état postprandial. Qui suis-je?",
+      correctAnswer: ["Cellules alpha","Cellule alpha"],
+      type: "text"
+    },
+    {
+      question: "Je suis l'hormone qui sera produite en état de jeûne pour contrôler la glycémie. Qui suis-je?",
+      correctAnswer: ["Cellules bêta","Cellule bêta"],
+      type: "text"
+    },
+    {
+      question: "La présence d'insuline dans le sang en état postprandial declénche la {{lipogenèse}}, {{glycogenèse}} et la {{sythèse des protéines}}. Cette présence inhibe la {{lipolyse}}, {{glycogénolyse}}, {{néoglucogenèse}}, {{protéolyse}} et {{cétogenèse}}.",
+      type: "fill-blank"
+    },
+    {
+      question: "La présence de glucagon dans le sang en état postprandial inhibe la {{lipolyse}}, {{glycogénolyse}}, {{néoglucogenèse}}, {{protéolyse}} et {{cétogenèse}}.",
+      type: "fill-blank"
+    },
+    {
+    question: "L'insuline augmente le nombre de transporteurs {{GLUT}} à la surface des cellules ({{myocytes}}) et des cellules ({{adipocytes}}). L'insuline se fixe à son {{récepteur}} situé sur la {{membrane plasmique|membrane}} de la cellule. Cette fixation déclenche une cascade de réactions {{intracellulaires}}. Les {{vésicules intracellulaires|vésicules}} contenant les transporteurs GLUT4 se déplacent vers la {{membrane plasmique}}. Ces vésicules fusionnent avec ceci par {{exocytose}}. Les transporteurs GLUT4 s'insèrent alors dans la {{membrane plasmique}}. L'entrée du {{glucose}} dans la cellule augmente par {{diffusion facilitée}}, ce qui contribue à {{diminuer|abaisser|réduire}} la glycémie.",
+    type: "fill-blank"
+},
+    {
+    question: "Régulation de la glycémie en état postprandia.",
+    type: "fill-blank",
+    table: {
+        headers: ["Éléments de la boucle", "Régulation hormonale "],
+        rows: [
+            ["Stimulus", "Ingestion d’aliments " ],["Déséquilibre", "{{Glycemie augmente}}" ],["Récepteur", "{{Cellules bêta du pancréas}} détectent" ],["Message d’entrée ", "aucun" ],["Centre de régulation", "{{Cellules bêta du pancréas}} qui analysent et sécrètent" ],["Message de sortie", "{{Insuline}}" ],["Effecteurs + actions", "{{Glycogenèse}}, {{Lipogenèse}} et la {{Diffusion facilitée du glucose}} sont declenché." ],["Réponse", "{{glycémie baisse}}" ],
+        ]
+    }
+},
+    {
+    question: "Régulation de la glycémie  en état de jeûne.",
+    type: "fill-blank",
+    table: {
+        headers: ["Éléments de la boucle", "Régulation hormonale "],
+        rows: [
+            ["Stimulus", "Ne pas manger (+ de 4h)" ],["Déséquilibre", "{{Glycemie baisse}}" ],["Récepteur", "{{Cellules alpha du pancréas}} détectent" ],["Message d’entrée ", "aucun" ],["Centre de régulation", "{{Cellules alpha du pancréas}} qui analysent et sécrètent" ],["Message de sortie", "{{Glucagon}}" ],["Effecteurs + actions", "{{Lipolyse}}, {{Glycogenolyse}} et la {{ Néoglucogenèse}} sont declenché." ],["Réponse", "{{glycémie augmente}}" ],
+        ]
+    }
+},
+  ]},
   pdsp1: {
     subject: "Soins infirmiers - Labo",
     title: "PDSP 1",
